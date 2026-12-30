@@ -18,3 +18,18 @@ Pour un système affine compatible sur F₂, avec matrice A = [A_X A_Y], le nomb
 Publier les protocoles reproductibles après contrôle des droits et des dépendances. Comparer les coûts de bout en bout, y compris le routage, la mémoire et les contrôles. Les économies d'appels ne sont pas des économies électriques mesurées.
 
 Luciole est un scénario de test statistique et contextuel, pas un projet indépendant.
+
+## Compléments des dossiers cumulatifs
+
+| Banc historique | Résultat rapporté | Périmètre |
+|---|---|---|
+| Cycle 613 | Cache exact, rejet de preuve corrompue, reconstruction sans partage | Compression spécialisée |
+| Cycle 615 | 1 024 graphes, 34 classes, 990 réutilisations | Aucun gain temporel mesuré |
+| Boucle endogène IRIS28 | 0/5 puis 5/5 exactes | Banc Windows ciblé, retrait possible |
+| MERA | 20/20 | Banc historique ciblé |
+| L05.1 | 12/18 puis 18/18 sur 51C69 | Linux, pas validation Windows |
+| SIE1 | 72 576 échéances, 864 séries | Reproductibilité synthétique |
+| SME2 | 0,0369 contre 0,0726 avec relations correctes | Liens faux dégradants ; couverture nominale 90 %, observée 25,3–75 % |
+| Coopération V14 | Erreur 0,505 ; 418 candidats contre 810 en direct | Synthétique, distinct du banc R55 |
+
+Ces résultats proviennent des dossiers de référence privés des 26 et 29 décembre. Aucun nouveau banc n'a été exécuté. Les mesures de candidats, appels et réutilisations ne sont pas des mesures de watts.
