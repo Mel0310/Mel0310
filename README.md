@@ -101,3 +101,16 @@ Les documents publics seront ajoutés progressivement après vérification, sans
 Critical inquiry, plural perspectives, human agency and revision in light of evidence. The research investigates how these principles can become executable methods, including the detection of bias, contradictory evidence and limits of applicability.
 
 Esprit critique, pluralité des perspectives, liberté de jugement et révision face aux preuves. Les résultats négatifs sont conservés au même titre que les réussites.
+
+
+## Scientific research / Recherche scientifique
+
+- [Scientific foundations / Fondements scientifiques](research/scientific-foundations.md)
+- [Contextual adaptation / Adaptation contextuelle](research/contextual-adaptation.md)
+- [Knowledge continuity / Continuité des connaissances](research/knowledge-continuity.md)
+- [Historical memory / Mémoire historique](research/historical-memory.md)
+- [Research limitations / Limites scientifiques](research/research-limitations.md)
+
+IRIS1414 investigates how intelligent systems can adapt reasoning and computational strategies to changing contexts without losing previously validated capabilities.
+
+IRIS1414 étudie comment adapter le raisonnement et les stratégies de calcul aux changements de contexte sans perdre les capacités précédemment validées.
