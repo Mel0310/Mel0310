@@ -24,5 +24,3 @@ Cette chronologie reste partielle et ne recrée pas artificiellement des commits
 ## Genèse conceptuelle complémentaire
 
 Les dossiers historiques décrivent en 2024 les influences, réseaux neuronaux et boucles de rétroaction ; en 2025 la formalisation par équations différentielles, Bayes et géométrie informationnelle ; en janvier 2026 HyperNet, TGIE et les trajectoires multidimensionnelles ; en décembre 2026 la consolidation des matrices, SIE, SME, MERA et de la coopération MathLab.
-
-Eco-R, Euro-dette SRL, Multisociaty et IRIS Sanctuaire figurent également dans le patrimoine historique V21. Leur rôle exact et leur implémentation restent à vérifier. Cette chronologie documentaire ne prouve pas une implémentation continue depuis 2024.
