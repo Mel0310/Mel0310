@@ -18,7 +18,7 @@ Artificial intelligence · Mathematics · Algorithmic reasoning
 
 ## Selected research highlights / Résultats scientifiques marquants
 
-[Detailed research highlights — results, counterexamples and limitations](research/research-highlights.md)
+[🇫🇷 Résultats scientifiques détaillés, contre-exemples et limites](research/research-highlights.fr.md) · [🇬🇧 English version](research/research-highlights.md)
 
 | Research direction / Axe | Historical result / Résultat historique |
 |---|---|
