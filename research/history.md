@@ -1,0 +1,22 @@
+# Chronologie et provenance / History and provenance
+
+- Depuis 2024 : origine conceptuelle de la confrontation rétrograde, selon l'historique du projet ; pièces anciennes à consolider.
+- 15–19 décembre 2026 : historique Git local OBSCURA, 24 commits attribués à Codex dans les métadonnées. L'intégrité Git a été contrôlée localement selon le journal fourni.
+- 25 décembre : cycles de recherche MathLab, résultats auxiliaires et réfutations.
+- 26–29 décembre : tests de raisonnement contextuel, corrections, non-régression et audits de raccordement.
+- 27–28 décembre : traces de consultation LeftToSolve et de coopération scientifique.
+- 29 décembre : audits R48/R55 et patrimoine R62.
+
+## Références d'archives
+Empreintes consignées lors de l'audit historique (archives privées non distribuées) :
+- MathLab_Unified_PNP_cycle2 : SHA-256 9bb7cc492f05189f83e21b55f500700b8f7622cc750c3b1324a795783616ff1d
+- IRIS_R62_SOURCES : SHA-256 09414319e28ed3b2feca9412d50244627bf3b2efd871bfc31aa7655193efabb6
+
+OBSCURA : premier commit local 0dffc68110045401c434a6f35f369f19112d4def ; dernier aef66d4288093b24f702d9e4e9de042a5371b3ac.
+
+## Attribution
+Melvin Michiels dirige le projet et sa démarche conceptuelle. Des assistants IA ont participé aux implémentations et audits. Les dates Git et empreintes ne prouvent pas à elles seules la paternité intellectuelle.
+
+Sources externes : [Open Math Agents](https://github.com/lefttosolve2/open-math-agents), [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures). La PR #224529 est créditée à @yxchen-leo dans la preuve officielle consultée ; elle n'est pas revendiquée comme contribution de Melvin. Les travaux locaux doivent être comparés séparément.
+
+Cette chronologie reste partielle et ne recrée pas artificiellement des commits anciens.
