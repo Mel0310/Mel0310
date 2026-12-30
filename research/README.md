@@ -10,3 +10,7 @@ Documentation publique d'un programme de recherche indépendant dirigé par Melv
 Ce dossier documentaire ne distribue pas les moteurs privés. Il ne revendique ni une intelligence générale autonome, ni la résolution de P contre NP ou de Collatz.
 
 English: This portfolio documents an experimental research programme, separating design objectives, implemented mechanisms, historical observations and independently reproducible results. Private source code is not distributed.
+
+## Philosophical foundations / Fondements philosophiques
+
+[From philosophical principles to executable cognitive architecture](philosophy.md) — operational demonstrations, human agency, critical inquiry and conditional knowledge.
