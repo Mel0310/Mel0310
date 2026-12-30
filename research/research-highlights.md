@@ -2,6 +2,8 @@
 
 Updated / Mise à jour : 2026-12-30.
 
+[🇫🇷 Version française intégrale](research-highlights.fr.md)
+
 This register summarizes historical experiments and mathematical work. Reported tests are not newly reproduced here; private archives and source code are not included. / Ce registre synthétise les expériences historiques et les travaux mathématiques. Les tests rapportés ne sont pas rejoués ici ; les archives et moteurs privés ne sont pas publiés.
 
 ## 1. From critical inquiry to executable reasoning / De l'esprit critique au raisonnement exécutable
