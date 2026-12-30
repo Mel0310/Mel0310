@@ -33,3 +33,21 @@ Luciole est un scénario de test statistique et contextuel, pas un projet indép
 | Coopération V14 | Erreur 0,505 ; 418 candidats contre 810 en direct | Synthétique, distinct du banc R55 |
 
 Ces résultats proviennent des dossiers de référence privés des 26 et 29 décembre. Aucun nouveau banc n'a été exécuté. Les mesures de candidats, appels et réutilisations ne sont pas des mesures de watts.
+
+## 70Q-OBSCURA et FAE — efficacité expérimentale / Experimental efficiency
+
+| Expérience | Résultat historique rapporté | Limite |
+|---|---|---|
+| 70Q-OBSCURA | 105 000 → 42 000 évaluations de groupes de variables (−60 %) | Banc synthétique |
+| 70Q-OBSCURA | Erreur quadratique moyenne : 1,667516 → 1,683570 (+0,96 % relatif) | Sélection fixe et conditionnelle identiques ; adaptation contextuelle non démontrée |
+| FAE V3 fractal | 88 573 → 65 appels, résultat identique rapporté | Démonstrateur visuel ; aucune mesure énergétique |
+
+70Q rapporte 21 000 prévisions par méthode. La réduction concerne les évaluations de groupes, pas la consommation électrique ni la précision sur les marchés réels. Les résultats restent bornés à leurs protocoles respectifs.
+
+| Experiment | Reported historical result | Limitation |
+|---|---|---|
+| 70Q-OBSCURA | 105,000 → 42,000 variable-group evaluations (60% fewer) | Synthetic benchmark |
+| 70Q-OBSCURA | Mean squared error: 1.667516 → 1.683570 (+0.96% relative) | Fixed and conditional selections identical; contextual adaptation not demonstrated |
+| FAE V3 fractal | 88,573 → 65 calls, identical output reported | Visual demonstrator; no energy measurement |
+
+These are reported historical results, not a new independent replication. The 70Q benchmark reports 21,000 predictions per method. Evaluation counts do not measure electricity consumption or real-market forecasting accuracy.
