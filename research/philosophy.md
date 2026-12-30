@@ -44,3 +44,19 @@ Les validations ultérieures de raisonnement local, de révision contextuelle et
 IRIS1414 investigates how philosophical principles can become executable cognitive mechanisms: retrograde confrontation, plural perspectives, bias examination, revisable knowledge, conditional cooperation, human agency and computational efficiency. Historical experiments include negative results and conditional benefits. The project distinguishes operational demonstrations on bounded tasks from universal philosophical or scientific claims.
 
 This document is a public synthesis, not a complete transcription of private historical conversations. Earlier philosophical sources remain to be consolidated.
+
+## Architecture de la connaissance et contrôle humain
+
+Les dossiers de synthèse des 26 et 29 décembre distinguent six espaces : raisonnement indépendant, patrimoine validé, exploration, recherche externe, confrontation et certification. Leur séparation matérialise la distinction entre ce qui est connu, supposé, observé et démontré.
+
+La confrontation rétrograde ne consiste pas seulement à opposer deux opinions : elle recherche les conditions nécessaires et suffisantes, les contradictions, les contre-exemples et le noyau commun. Une synthèse peut rester conditionnelle ou conduire à l'abstention.
+
+La pluralité des interprétations ne signifie pas que toutes se valent. Les résultats doivent être contrôlés dans leur domaine, et une preuve mathématique ne valide pas à elle seule une causalité sociale ou économique. Le contrôle humain, la préservation du sens original, la réversibilité des corrections et l'indépendance des systèmes sont des principes de conception.
+
+L'objectif social est de rendre la résolution de problèmes et la compréhension des interactions collectives plus accessibles. Les simulations ne sont ni des faits observés ni des pensées réelles attribuables aux personnes.
+
+## Operational demonstrations / Applications documentées
+
+Les dossiers rapportent une boucle endogène passant de 0/5 à 5/5 réponses exactes sur un banc ciblé, avec possibilité de retrait ; une compression structurelle de 1 024 graphes en 34 classes avec 990 réutilisations ; et des contrôles de rejet de certificats corrompus. Ces expériences illustrent l'apprentissage réversible, la mutualisation conditionnelle et la séparation entre confiance et preuve. Elles ne démontrent ni apprentissage universel ni gain énergétique.
+
+Sources : synthèses privées du 26 décembre 2026, sections 1 et 5, et du 29 décembre 2026, sections 1, 3 et 4. Résultats historiques rapportés, non rejoués pour cette publication.
