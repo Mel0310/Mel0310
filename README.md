@@ -17,6 +17,10 @@ Artificial intelligence · Mathematics · Algorithmic reasoning
 
 </div>
 
+## Research documentation / Documentation scientifique
+
+[Research portfolio](research/README.md) · [Architecture](research/architecture.md) · [Methodology](research/methodology.md) · [Evidence](research/evidence.md) · [History](research/history.md)
+
 ## English
 
 I develop experimental systems at the intersection of artificial intelligence, mathematics and algorithmic reasoning. My research explores how local computational engines, symbolic methods and structured knowledge can cooperate while reducing unnecessary reliance on language models.
