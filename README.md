@@ -93,3 +93,11 @@ Les documents publics seront ajoutés progressivement après vérification, sans
 ## Philosophical foundations / Fondements philosophiques
 
 [From philosophical principles to executable cognitive architecture](research/philosophy.md) — operational demonstrations, human agency, critical inquiry and conditional knowledge.
+
+## Research philosophy / Philosophie de recherche
+
+**Antidogmatisme conséquentiel — La réalité prime sur la théorie.**
+
+Critical inquiry, plural perspectives, human agency and revision in light of evidence. The research investigates how these principles can become executable methods, including the detection of bias, contradictory evidence and limits of applicability.
+
+Esprit critique, pluralité des perspectives, liberté de jugement et révision face aux preuves. Les résultats négatifs sont conservés au même titre que les réussites.
