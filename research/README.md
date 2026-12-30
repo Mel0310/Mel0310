@@ -14,3 +14,12 @@ English: This portfolio documents an experimental research programme, separating
 ## Philosophical foundations / Fondements philosophiques
 
 [From philosophical principles to executable cognitive architecture](philosophy.md) — operational demonstrations, human agency, critical inquiry and conditional knowledge.
+
+
+## Scientific research / Recherche scientifique
+
+- [Scientific foundations / Fondements scientifiques](scientific-foundations.md)
+- [Contextual adaptation / Adaptation contextuelle](contextual-adaptation.md)
+- [Knowledge continuity / Continuité des connaissances](knowledge-continuity.md)
+- [Historical memory / Mémoire historique](historical-memory.md)
+- [Research limitations / Limites scientifiques](research-limitations.md)
