@@ -2,12 +2,7 @@
 
 # IRIS1414 · Research Ecosystem
 
-```text
-╔══════════════════════════════════════════════╗
-║       IRIS1414 // COGNITIVE RESEARCH         ║
-║       EXPLORE · CONFRONT · VERIFY · LEARN     ║
-╚══════════════════════════════════════════════╝
-```
+![IRIS1414 Matrix Cognitive System](assets/matrix-banner.svg)
 
 **Melvin Michiels — Independent Research & Development**
 
