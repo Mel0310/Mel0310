@@ -16,6 +16,25 @@ Artificial intelligence · Mathematics · Algorithmic reasoning
 
 [Research portfolio](research/README.md) · [Architecture](research/architecture.md) · [Methodology](research/methodology.md) · [Evidence](research/evidence.md) · [History](research/history.md)
 
+## Selected research highlights / Résultats scientifiques marquants
+
+[Detailed research highlights — results, counterexamples and limitations](research/research-highlights.md)
+
+| Research direction / Axe | Historical result / Résultat historique |
+|---|---|
+| Retrograde confrontation / Confrontation rétrograde | 80/80 trials across five tested framings (51C66) |
+| Strategic learning / Apprentissage stratégique | 72/72 reported checks (51C67) |
+| Mathematical transfer / Transfert mathématique | Cycle 617: 960 task-instance answers, 300 disjoint base classes |
+| Mathematical foundations / Fondements mathématiques | Affine rank identity, SAT and Collatz-related investigations |
+| Scientific reproducibility / Reproductibilité | SIE1: 72,576 synthetic forecast horizons, 864 series |
+| Falsification / Réfutation | SME2 cross-links can worsen results; retrograde search can cost more than direct search |
+
+**Research question:** Can independent computational engines learn when to reuse a method, confront competing hypotheses and preserve validated knowledge without unnecessary computation?
+
+**Question de recherche :** Des moteurs indépendants peuvent-ils apprendre quand réutiliser une méthode, confronter des hypothèses concurrentes et préserver les connaissances validées sans calculs inutiles ?
+
+These are historical, bounded results, not newly replicated benchmarks or claims of general mathematical breakthroughs. / Ces résultats historiques sont bornés à leurs protocoles ; ils ne constituent ni un nouveau rejeu ni une revendication de résolution des grands problèmes ouverts.
+
 ## English
 
 I develop experimental systems at the intersection of artificial intelligence, mathematics and algorithmic reasoning. My research explores how local computational engines, symbolic methods and structured knowledge can cooperate while reducing unnecessary reliance on language models.
