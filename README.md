@@ -94,3 +94,7 @@ Les documents publics seront ajoutés progressivement après vérification, sans
 **Explore · Confront · Verify · Learn**
 
 </div>
+
+## Philosophical foundations / Fondements philosophiques
+
+[From philosophical principles to executable cognitive architecture](research/philosophy.md) — operational demonstrations, human agency, critical inquiry and conditional knowledge.
