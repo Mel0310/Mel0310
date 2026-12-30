@@ -20,3 +20,9 @@ Melvin Michiels dirige le projet et sa démarche conceptuelle. Des assistants IA
 Sources externes : [Open Math Agents](https://github.com/lefttosolve2/open-math-agents), [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures). La PR #224529 est créditée à @yxchen-leo dans la preuve officielle consultée ; elle n'est pas revendiquée comme contribution de Melvin. Les travaux locaux doivent être comparés séparément.
 
 Cette chronologie reste partielle et ne recrée pas artificiellement des commits anciens.
+
+## Genèse conceptuelle complémentaire
+
+Les dossiers historiques décrivent en 2024 les influences, réseaux neuronaux et boucles de rétroaction ; en 2025 la formalisation par équations différentielles, Bayes et géométrie informationnelle ; en janvier 2026 HyperNet, TGIE et les trajectoires multidimensionnelles ; en décembre 2026 la consolidation des matrices, SIE, SME, MERA et de la coopération MathLab.
+
+Eco-R, Euro-dette SRL, Multisociaty et IRIS Sanctuaire figurent également dans le patrimoine historique V21. Leur rôle exact et leur implémentation restent à vérifier. Cette chronologie documentaire ne prouve pas une implémentation continue depuis 2024.
