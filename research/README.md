@@ -42,3 +42,5 @@ English: This portfolio documents an experimental research programme, separating
 - [Journal Infini: temporal memory, prediction and learning](journal-infini.md)
 
 - [Origins and local AI milestone, October–December 2026](origins-and-local-ai.md)
+
+- [Bridge validation and Matrix history regression timeline](bridge-regression-timeline.md)
