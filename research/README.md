@@ -31,3 +31,6 @@ English: This portfolio documents an experimental research programme, separating
 - [December 31 language and metacognition update](2026-12-31-progress.md)
 
 - [Language learning, metacognition and scientific transfer](language-learning-and-transfer.md)
+
+- [MERA, HyperNet and ecosystem cooperation](ecosystem-cooperation.md)
+- [XOR, affine reasoning and strategic transfer](xor-research.md)
