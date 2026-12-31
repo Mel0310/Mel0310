@@ -46,3 +46,5 @@ English: This portfolio documents an experimental research programme, separating
 - [Bridge validation and Matrix history regression timeline](bridge-regression-timeline.md)
 
 - [SHA-256 provenance and regression audit](sha256-provenance.md)
+
+- [Conversational capabilities and spontaneous engine selection](conversational-capabilities.md)
