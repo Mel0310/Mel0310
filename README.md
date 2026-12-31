@@ -133,3 +133,8 @@ Esprit critique, pluralité des perspectives, liberté de jugement et révision 
 IRIS1414 investigates how intelligent systems can adapt reasoning and computational strategies to changing contexts without losing previously validated capabilities.
 
 IRIS1414 étudie comment adapter le raisonnement et les stratégies de calcul aux changements de contexte sans perdre les capacités précédemment validées.
+
+
+## IRIS1414 research update — 31 December 2026
+
+[Research progress / Avancées scientifiques du 31 décembre](research/2026-12-31-progress.md): experimental semantic and relational routing, multiperspective reasoning, historical knowledge recovery, metacognition and computational efficiency. Reported results and unresolved limitations are distinguished from independently replicated evidence.
