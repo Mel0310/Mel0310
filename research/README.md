@@ -36,3 +36,5 @@ English: This portfolio documents an experimental research programme, separating
 - [XOR, affine reasoning and strategic transfer](xor-research.md)
 
 - [Historical capabilities and regression evidence, December 19–31](historical-capabilities.md)
+
+- [OBSCURA foundations, December 15–19](2026-12-15-to-19-foundations.md)
