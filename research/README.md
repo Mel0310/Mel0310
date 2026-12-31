@@ -34,3 +34,5 @@ English: This portfolio documents an experimental research programme, separating
 
 - [MERA, HyperNet and ecosystem cooperation](ecosystem-cooperation.md)
 - [XOR, affine reasoning and strategic transfer](xor-research.md)
+
+- [Historical capabilities and regression evidence, December 19–31](historical-capabilities.md)
