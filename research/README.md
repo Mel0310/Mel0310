@@ -23,3 +23,9 @@ English: This portfolio documents an experimental research programme, separating
 - [Knowledge continuity / Continuité des connaissances](knowledge-continuity.md)
 - [Historical memory / Mémoire historique](historical-memory.md)
 - [Research limitations / Limites scientifiques](research-limitations.md)
+
+
+## December 29–31 research audit / Audit cumulatif
+
+- [Mathematical research, cooperation, efficiency and evidence gaps](2026-12-29-to-31-audit.md)
+- [December 31 language and metacognition update](2026-12-31-progress.md)
