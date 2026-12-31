@@ -40,3 +40,5 @@ English: This portfolio documents an experimental research programme, separating
 - [OBSCURA foundations, December 15–19](2026-12-15-to-19-foundations.md)
 
 - [Journal Infini: temporal memory, prediction and learning](journal-infini.md)
+
+- [Origins and local AI milestone, October–December 2026](origins-and-local-ai.md)
