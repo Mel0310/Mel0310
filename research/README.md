@@ -48,3 +48,5 @@ English: This portfolio documents an experimental research programme, separating
 - [SHA-256 provenance and regression audit](sha256-provenance.md)
 
 - [Conversational capabilities and spontaneous engine selection](conversational-capabilities.md)
+
+- [Bounded adaptive autonomy](bounded-autonomy.md)
