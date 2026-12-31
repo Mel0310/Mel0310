@@ -1,7 +1,6 @@
 # IRIS1414 — Research portfolio / Portfolio scientifique
 
 Documentation publique d'un programme de recherche indépendant dirigé par Melvin Michiels, avec assistance d'outils IA pour la conception, l'implémentation et l'audit.
-
 - [Architecture et patrimoine](architecture.md)
 - [Méthodologie](methodology.md)
 - [Résultats et limites](evidence.md)
@@ -15,38 +14,24 @@ English: This portfolio documents an experimental research programme, separating
 
 [From philosophical principles to executable cognitive architecture](philosophy.md) — operational demonstrations, human agency, critical inquiry and conditional knowledge.
 
-
 ## Scientific research / Recherche scientifique
-
 - [Scientific foundations / Fondements scientifiques](scientific-foundations.md)
 - [Contextual adaptation / Adaptation contextuelle](contextual-adaptation.md)
 - [Knowledge continuity / Continuité des connaissances](knowledge-continuity.md)
 - [Historical memory / Mémoire historique](historical-memory.md)
 - [Research limitations / Limites scientifiques](research-limitations.md)
 
-
 ## December 29–31 research audit / Audit cumulatif
-
 - [Mathematical research, cooperation, efficiency and evidence gaps](2026-12-29-to-31-audit.md)
 - [December 31 language and metacognition update](2026-12-31-progress.md)
-
 - [Language learning, metacognition and scientific transfer](language-learning-and-transfer.md)
-
 - [MERA, HyperNet and ecosystem cooperation](ecosystem-cooperation.md)
 - [XOR, affine reasoning and strategic transfer](xor-research.md)
-
 - [Historical capabilities and regression evidence, December 19–31](historical-capabilities.md)
-
 - [OBSCURA foundations, December 15–19](2026-12-15-to-19-foundations.md)
-
 - [Journal Infini: temporal memory, prediction and learning](journal-infini.md)
-
 - [Origins and local AI milestone, October–December 2026](origins-and-local-ai.md)
-
 - [Bridge validation and Matrix history regression timeline](bridge-regression-timeline.md)
-
 - [SHA-256 provenance and regression audit](sha256-provenance.md)
-
 - [Conversational capabilities and spontaneous engine selection](conversational-capabilities.md)
-
 - [Bounded adaptive autonomy](bounded-autonomy.md)
