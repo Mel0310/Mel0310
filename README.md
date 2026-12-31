@@ -31,7 +31,7 @@ Artificial intelligence · Mathematics · Algorithmic reasoning
 
 **Research question:** Can independent computational engines learn when to reuse a method, confront competing hypotheses and preserve validated knowledge without unnecessary computation?
 
-**Question de recherche :** Des moteurs indépendants peuvent-ils apprendre quand réutiliser une méthode, confronter des hypothèses concurrentes et préserver les connaissances validées sans calculs inutiles ?
+**Question de recherche :** Les moteurs de calcul indépendants peuvent-ils apprendre quand réutiliser une méthode, confronter des hypothèses concurrentes et préserver les connaissances validées sans calculs inutiles ?
 
 These are historical, bounded results, not newly replicated benchmarks or claims of general mathematical breakthroughs. / Ces résultats historiques sont bornés à leurs protocoles ; ils ne constituent ni un nouveau rejeu ni une revendication de résolution des grands problèmes ouverts.
 
@@ -113,14 +113,11 @@ Les documents publics seront ajoutés progressivement après vérification, sans
 
 [From philosophical principles to executable cognitive architecture](research/philosophy.md) — operational demonstrations, human agency, critical inquiry and conditional knowledge.
 
-## Research philosophy / Philosophie de recherche
-
 **Antidogmatisme conséquentiel — La réalité prime sur la théorie.**
 
 Critical inquiry, plural perspectives, human agency and revision in light of evidence. The research investigates how these principles can become executable methods, including the detection of bias, contradictory evidence and limits of applicability.
 
 Esprit critique, pluralité des perspectives, liberté de jugement et révision face aux preuves. Les résultats négatifs sont conservés au même titre que les réussites.
-
 
 ## Scientific research / Recherche scientifique
 
@@ -133,7 +130,6 @@ Esprit critique, pluralité des perspectives, liberté de jugement et révision 
 IRIS1414 investigates how intelligent systems can adapt reasoning and computational strategies to changing contexts without losing previously validated capabilities.
 
 IRIS1414 étudie comment adapter le raisonnement et les stratégies de calcul aux changements de contexte sans perdre les capacités précédemment validées.
-
 
 ## IRIS1414 research update — 31 December 2026
 
