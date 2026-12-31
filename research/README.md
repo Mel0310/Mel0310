@@ -44,3 +44,5 @@ English: This portfolio documents an experimental research programme, separating
 - [Origins and local AI milestone, October–December 2026](origins-and-local-ai.md)
 
 - [Bridge validation and Matrix history regression timeline](bridge-regression-timeline.md)
+
+- [SHA-256 provenance and regression audit](sha256-provenance.md)
