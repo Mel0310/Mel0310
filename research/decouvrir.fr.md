@@ -8,6 +8,14 @@ Une réponse plausible n'est pas forcément vraie, et résoudre un problème ne 
 
 Un modèle de langage peut aider à comprendre une phrase ; un calculateur spécialisé peut fournir un résultat exact ; une méthode de vérification peut contrôler ce résultat. Ces rôles ne sont pas interchangeables.
 
+## Que signifie « autonomie » ?
+
+Un outil qui calcule sans modèle de langage n'est pas nécessairement capable de choisir une autre méthode lorsque la première échoue. IRIS étudie précisément cette seconde capacité : décider quels outils utiliser, confronter les résultats, apprendre des essais passés, puis reprendre une difficulté mémorisée dans un cadre défini.
+
+En janvier 2027, un essai L17.5 rapporte deux équations que la version initiale ne traitait pas. La candidate a combiné deux méthodes existantes, vérifié ses solutions, puis réutilisé la configuration sur la deuxième équation, sans appel à un modèle de langage. Le test global de la candidate n'a toutefois pas été validé. Ce n'est ni une création de nouveau moteur, ni une intelligence générale autonome.
+
+[Les expériences et leurs limites](bounded-autonomy.fr.md).
+
 ## D'où vient cette démarche ?
 
 Selon les archives historiques du projet, les réflexions commencent en 2024 autour des influences, des réseaux et des boucles de rétroaction. Elles se prolongent en 2025 par des outils mathématiques, puis en 2026 par des prototypes d'analyse, des laboratoires et des expériences d'IA locale. Cette généalogie reste partielle : les sources anciennes doivent encore être consolidées. [Chronologie documentée](history.md).
