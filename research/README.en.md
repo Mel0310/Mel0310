@@ -12,6 +12,10 @@ Ce dossier documentaire ne distribue pas les moteurs privés. Il ne revendique n
 
 English: This portfolio documents an experimental research programme, separating design objectives, implemented mechanisms, historical observations and independently reproducible results. Private source code is not distributed.
 
+## Central research direction: bounded cognitive autonomy
+
+[Experiments, chronology and limits](bounded-autonomy.md) · [Version française](bounded-autonomy.fr.md). Execution without an LLM, adaptive strategy selection, deferred exploration and reuse of existing engine compositions; January 1 L17.4/L17.5 evidence and unsuccessful overall L17.5 candidate validation.
+
 ## Philosophical foundations / Fondements philosophiques
 
 [From philosophical principles to executable cognitive architecture](philosophy.md) — operational demonstrations, human agency, critical inquiry and conditional knowledge.
