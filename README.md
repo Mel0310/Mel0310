@@ -1,147 +1,90 @@
 <div align="center">
 
-# IRIS1414 · Research Ecosystem
+# IRIS1414 · Écosystème de recherche
 
 ![IRIS1414 Matrix Cognitive System](assets/matrix-banner.svg)
 
-**Melvin Michiels — Independent Research & Development**
+**Melvin Michiels — Recherche et développement indépendants**
 
-Artificial intelligence · Mathematics · Algorithmic reasoning
+Intelligence artificielle · Mathématiques · Raisonnement algorithmique
 
-[English](#english) · [Français](#français)
+[🇫🇷 Français](#découvrir-le-projet) · [🇬🇧 English / Detailed bilingual overview](README.en.md)
 
 </div>
 
-## Research documentation / Documentation scientifique
+## Découvrir le projet
 
-[Research portfolio](research/README.md) · [Architecture](research/architecture.md) · [Methodology](research/methodology.md) · [Evidence](research/evidence.md) · [History](research/history.md)
+**Comment une intelligence artificielle peut-elle apprendre à raisonner, à vérifier ses réponses et à tirer parti de ses erreurs, plutôt que de solliciter systématiquement un modèle de langage ?**
 
-## Selected research highlights / Résultats scientifiques marquants
+Je développe des systèmes expérimentaux qui font coopérer des outils spécialisés : certains calculent, d'autres recherchent des preuves, examinent des hypothèses ou analysent des informations. Mon objectif est de rendre leurs décisions plus compréhensibles, de préserver les connaissances validées et de limiter les calculs inutiles.
 
-[🇫🇷 Résultats scientifiques détaillés, contre-exemples et limites](research/research-highlights.fr.md) · [🇬🇧 English version](research/research-highlights.md)
+[Comprendre le projet sans connaissances techniques](research/decouvrir.fr.md) · [Glossaire](research/glossaire.fr.md) · [Documentation scientifique](research/README.md)
 
-| Research direction / Axe | Historical result / Résultat historique |
+## Trois systèmes autonomes
+
+| Système | En quelques mots |
 |---|---|
-| Retrograde confrontation / Confrontation rétrograde | 80/80 trials across five tested framings (51C66) |
-| Strategic learning / Apprentissage stratégique | 72/72 reported checks (51C67) |
-| Mathematical transfer / Transfert mathématique | Cycle 617: 960 task-instance answers, 300 disjoint base classes |
-| Mathematical foundations / Fondements mathématiques | Affine rank identity, SAT and Collatz-related investigations |
-| Scientific reproducibility / Reproductibilité | SIE1: 72,576 synthetic forecast horizons, 864 series |
-| Falsification / Réfutation | SME2 cross-links can worsen results; retrograde search can cost more than direct search |
+| **IRIS1414 / Personal AI** | Une IA locale qui cherche à comprendre une demande, choisir les outils adaptés, réutiliser ses connaissances et corriger ses erreurs. |
+| **MathLab** | Un laboratoire de mathématiques : explorer, calculer, chercher des contre-exemples et vérifier des résultats. |
+| **OBSCURA** | Un observatoire expérimental pour mieux comprendre les interactions économiques, politiques, sociales et environnementales, confronter les modèles et expliciter l'incertitude. |
 
-**Research question:** Can independent computational engines learn when to reuse a method, confront competing hypotheses and preserve validated knowledge without unnecessary computation?
+**HyperNet** étudie les échanges conditionnels entre ces systèmes : chacun conserve son indépendance. Les recherches **LeftToSolve** permettent de confronter des pistes mathématiques à un corpus externe.
 
-**Question de recherche :** Les moteurs de calcul indépendants peuvent-ils apprendre quand réutiliser une méthode, confronter des hypothèses concurrentes et préserver les connaissances validées sans calculs inutiles ?
+[Architecture détaillée](research/architecture.md) · [Coopération scientifique](research/ecosystem-cooperation.fr.md)
 
-These are historical, bounded results, not newly replicated benchmarks or claims of general mathematical breakthroughs. / Ces résultats historiques sont bornés à leurs protocoles ; ils ne constituent ni un nouveau rejeu ni une revendication de résolution des grands problèmes ouverts.
+## Un exemple concret
 
-## English
+Dans un échange historique, IRIS répond à « Combien font septante-deux plus vingt-huit ? » par **100**, puis à « Et si tu multiplies le résultat précédent par sept ? » par **700**.
 
-I develop experimental systems at the intersection of artificial intelligence, mathematics and algorithmic reasoning. My research explores how local computational engines, symbolic methods and structured knowledge can cooperate while reducing unnecessary reliance on language models.
+L'intérêt n'est pas la difficulté du calcul : c'est l'interprétation de la demande, le contexte conservé et le choix d'un moteur de calcul local. Le fonctionnement dans la version actuelle doit être vérifié par des tests de non-régression.
 
-### Research ecosystem
+[Exemples et limites des capacités conversationnelles](research/conversational-capabilities.fr.md)
 
-| Project | Research focus |
-| --- | --- |
-| IRIS1414 | Local reasoning, adaptive routing and learning from errors |
-| MathLab | Mathematical discovery, symbolic computation and formal verification |
-| OBSCURA | Civic observation, analytical models and simulations |
-| HyperNet | Conditional knowledge exchange between independent systems |
-| LeftToSolve research | Exploration of open mathematical questions |
+## Une philosophie : la réalité prime sur la théorie
 
-### Research methodology
+- **Esprit critique :** chercher aussi pourquoi une hypothèse pourrait être fausse.
+- **Multiperspectivisme :** considérer plusieurs interprétations, sans supposer qu'elles se valent toutes.
+- **Apprentissage par les erreurs :** conserver les échecs et vérifier les corrections.
+- **Indépendance et contrôle humain :** ne pas imposer une conclusion ; examiner les preuves.
+- **Efficience :** mesurer les bénéfices et coûts des méthodes plutôt que présumer la supériorité de la complexité.
 
-- Retrograde confrontation: investigate both a proposition and its negation.
-- Thesis, antithesis and synthesis: compare competing explanations.
-- Multiperspectivism: test alternative representations and assumptions.
-- Evidence-driven learning: record errors, validate corrections and prevent regressions.
-- Computational efficiency: measure costs and benefits against reproducible baselines.
+[Fondements philosophiques](research/philosophy.md) · [Méthodologie](research/methodology.md)
 
-### Research areas
+## Quelques résultats historiques
 
-P versus NP, Collatz-related sequences, discrete mathematics, SAT, symbolic reasoning, formal verification with Lean and Z3, and local AI architectures.
+| Expérience | Ce qui a été rapporté | Ce que cela ne démontre pas |
+|---|---|---|
+| Confrontation 51C66 | 80/80 essais sous cinq cadrages | Robustesse universelle |
+| Apprentissage 51C67 | 72/72 contrôles | Apprentissage général |
+| Coopération V14 | 810 → 418 candidats, même erreur moyenne 0,505 | Gain énergétique mesuré |
+| MathLab cycle 617 | 960 réponses vérifiées, 300 classes disjointes | Avantage du transfert dans tous les cas |
+| OBSCURA SIE1 | 72 576 échéances synthétiques recalculées | Précision des prévisions réelles |
+| OBSCURA SME2 | Intervalles à 90 % : couverture observée de 25,3 à 75 % | Calibration suffisante |
 
-### Scientific transparency
+Ces observations sont historiques et bornées à leurs protocoles ; elles ne constituent pas une nouvelle réplication indépendante. Les preuves mathématiques sont distinguées des observations finies et des hypothèses.
 
-This is an evolving independent research portfolio. Proven statements, computational observations and open hypotheses are treated separately. Experimental benchmarks do not establish universal performance or energy savings. No solution to P versus NP or the Collatz conjecture is claimed.
+[Résultats scientifiques en français](research/research-highlights.fr.md) · [Résultats et limites](research/evidence.md) · [Validations à prioriser](research/validations.fr.md)
 
-Public materials will be added progressively after verification. Internal engines and private archives are not automatically published.
+## Actualités de recherche
 
----
+- **31 décembre 2026** — [Langage, métacognition et continuité des connaissances](research/2026-12-31-progress.fr.md).
+- **1er janvier 2027** — [Raccordements scientifiques expérimentaux](research/ecosystem-cooperation.fr.md) : six directions d'échange testées en isolation ; coopération et référence classique à égalité dans un nouveau banc synthétique. Le raccordement permanent reste à valider.
 
-## Français
+**OBSCURA : laboratoire public en construction.** Consolidation et sécurisation en cours ; aucun accès public définitif ni certification prédictive revendiqués.
 
-Je développe des systèmes expérimentaux à l'intersection de l'intelligence artificielle, des mathématiques et du raisonnement algorithmique. Mes recherches explorent la coopération entre moteurs locaux, méthodes symboliques et connaissances structurées, en limitant le recours inutile aux modèles de langage.
+## Aller plus loin
 
-### Écosystème de recherche
+- [Genèse conceptuelle depuis 2024](research/history.md#genèse-conceptuelle-complémentaire)
+- [Origines et histoire de l'IA locale](research/origins-and-local-ai.fr.md)
+- [Journal Infini : mémoire et apprentissage](research/journal-infini.fr.md)
+- [Recherches mathématiques et transfert](research/xor-research.fr.md)
+- [Tout le portfolio scientifique, classé par sujet](research/README.md)
+- [English / detailed bilingual overview](README.en.md)
 
-| Projet | Axe de recherche |
-| --- | --- |
-| IRIS1414 | Raisonnement local, routage adaptatif et apprentissage par les erreurs |
-| MathLab | Découverte mathématique, calcul symbolique et vérification formelle |
-| OBSCURA | Observation citoyenne, modèles analytiques et simulations |
-| HyperNet | Échange conditionnel de connaissances entre systèmes indépendants |
-| Recherches LeftToSolve | Exploration de problèmes mathématiques ouverts |
-
-### Philosophie de recherche
-
-- **Confrontation rétrograde** : examiner une proposition et sa négation.
-- **Thèse, antithèse, synthèse** : confronter les explications concurrentes.
-- **Multiperspectivisme** : tester plusieurs représentations et hypothèses.
-- **Apprentissage par les erreurs** : journaliser, corriger, vérifier et prévenir les régressions.
-- **Efficience computationnelle** : mesurer les bénéfices et les coûts avec des références reproductibles.
-
-### Domaines explorés
-
-P contre NP, suites liées à Collatz, mathématiques discrètes, SAT, raisonnement symbolique, vérification formelle avec Lean et Z3, architectures d'IA locale.
-
-### Transparence scientifique
-
-Ce portfolio de recherche indépendante est en construction. Les démonstrations, observations expérimentales et hypothèses ouvertes sont distinguées. Les benchmarks ne constituent pas une preuve de performance universelle ou d'économie énergétique. Aucune résolution de P contre NP ou de la conjecture de Collatz n'est revendiquée.
-
-Les documents publics seront ajoutés progressivement après vérification, sans publication automatique des moteurs internes ni des archives privées.
-
----
+Aucune résolution générale de P contre NP ou de Collatz, intelligence générale autonome, ni économie énergétique universelle n'est revendiquée. Les moteurs internes et archives privées ne sont pas publiés automatiquement.
 
 <div align="center">
 
-**Explore · Confront · Verify · Learn**
+**Explorer · Confronter · Vérifier · Apprendre**
 
 </div>
-
-## Philosophical foundations / Fondements philosophiques
-
-[From philosophical principles to executable cognitive architecture](research/philosophy.md) — operational demonstrations, human agency, critical inquiry and conditional knowledge.
-
-**Antidogmatisme conséquentiel — La réalité prime sur la théorie.**
-
-Critical inquiry, plural perspectives, human agency and revision in light of evidence. The research investigates how these principles can become executable methods, including the detection of bias, contradictory evidence and limits of applicability.
-
-Esprit critique, pluralité des perspectives, liberté de jugement et révision face aux preuves. Les résultats négatifs sont conservés au même titre que les réussites.
-
-## Scientific research / Recherche scientifique
-
-- [Scientific foundations / Fondements scientifiques](research/scientific-foundations.md)
-- [Contextual adaptation / Adaptation contextuelle](research/contextual-adaptation.md)
-- [Knowledge continuity / Continuité des connaissances](research/knowledge-continuity.md)
-- [Historical memory / Mémoire historique](research/historical-memory.md)
-- [Research limitations / Limites scientifiques](research/research-limitations.md)
-
-IRIS1414 investigates how intelligent systems can adapt reasoning and computational strategies to changing contexts without losing previously validated capabilities.
-
-IRIS1414 étudie comment adapter le raisonnement et les stratégies de calcul aux changements de contexte sans perdre les capacités précédemment validées.
-
-## IRIS1414 research update — 31 December 2026
-
-[Research progress / Avancées scientifiques du 31 décembre](research/2026-12-31-progress.md): experimental semantic and relational routing, multiperspective reasoning, historical knowledge recovery, metacognition and computational efficiency. Reported results and unresolved limitations are distinguished from independently replicated evidence.
-
-
-## Research update — 1 January 2027 / Avancées du 1er janvier 2027
-
-[Scientific cooperation and experimental reconnection / Coopération scientifique et raccordements](research/ecosystem-cooperation.md)
-
-The preparation of OBSCURA for public access led to experimental reconnection of IRIS, MathLab and OBSCURA: six communication directions tested in isolation, four local consultations without Qwen (approximately 301 ms mean), and a three-cycle adaptive scientific replay. A synthetic benchmark reduced error versus baseline by 67.7%, but did not outperform the classical comparator.
-
-La préparation de la publication d'OBSCURA a permis de retrouver et tester des ponts historiques entre IRIS, MathLab et OBSCURA. Les résultats expérimentaux concernent la coopération conditionnelle, la réfutation mathématique et l'adaptation des stratégies, sans démonstration d'autonomie générale ni de gain énergétique mesuré.
-
-**OBSCURA — Under construction / En construction.** The public laboratory is being consolidated and secured. Historical interface regressions and permanent scientific integration remain under investigation. A public URL will be added after verification; private engines and archives are not automatically published.

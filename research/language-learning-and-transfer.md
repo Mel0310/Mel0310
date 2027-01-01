@@ -1,5 +1,7 @@
 # IRIS1414 — Language learning and scientific transfer
 
+[🇫🇷 Version française intégrale](language-learning-and-transfer.fr.md) · [English index](README.en.md)
+
 Retrospective research note based on December 29–31 project discussions. All benchmark figures below are historical reported results, not independently replicated.
 
 ## Language learning

@@ -1,5 +1,7 @@
 # SHA-256 provenance and historical regression audit
 
+[🇫🇷 Version française intégrale](sha256-provenance.fr.md) · [English index](README.en.md)
+
 Source: archived December 31 audit transcript (Texte collé (2)(20261231-003401).txt), retrieved during this audit. Hashes transcribed from historical evidence, not recalculated in this session.
 
 | Archive | SHA-256 |

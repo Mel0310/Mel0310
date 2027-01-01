@@ -1,5 +1,7 @@
 # IRIS1414 — Historical capabilities and regression evidence
 
+[🇫🇷 Version française intégrale](historical-capabilities.fr.md) · [English index](README.en.md)
+
 Retrospective audit of project exchanges, December 19–31, 2026. Results below are reported historical tests, not independent replications or certification of the current deployment.
 
 ## Historical development

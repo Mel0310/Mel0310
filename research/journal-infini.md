@@ -1,5 +1,7 @@
 # Journal Infini — Temporal memory, prediction and learning
 
+[🇫🇷 Version française intégrale](journal-infini.fr.md) · [English index](README.en.md)
+
 Historical design recovered from project conversations of December 6, 15, 16 and 18, 2026. Archives from 2024 are incomplete. No independent execution or complete historical implementation audit is claimed.
 
 ## Origins

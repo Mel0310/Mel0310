@@ -1,5 +1,7 @@
 # OBSCURA — Foundations, December 15–19, 2026
 
+[🇫🇷 Version française intégrale](2026-12-15-to-19-foundations.fr.md) · [English index](README.en.md)
+
 Retrospective from dated project conversations, not independent replication. Historical private deployments are not public releases.
 
 ## 15–16 December

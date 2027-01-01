@@ -1,5 +1,7 @@
 # Bridge validation, integration regressions and Matrix history — December 23–31, 2026
 
+[🇫🇷 Version française intégrale](bridge-regression-timeline.fr.md) · [English index](README.en.md)
+
 Dated conversation evidence, not independent replay. Distinguish scientific cooperation, transport, interface context, persistent history and reasoning.
 
 - Dec 23: web-to-AI integration unfinished in V11.

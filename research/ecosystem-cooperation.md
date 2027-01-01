@@ -1,5 +1,7 @@
 # IRIS1414 — MERA, HyperNet and ecosystem cooperation
 
+[🇫🇷 Version française intégrale](ecosystem-cooperation.fr.md) · [English index](README.en.md)
+
 Architecture target, not a certified deployment topology. Personal AI, MathLab and OBSCURA remain autonomous; HyperNet mediates conditional exchanges rather than becoming a dependency of their mathematical kernels. MERA diagnoses failures, retrieves historical corrections, evaluates strategy and resource costs, and proposes bounded changes subject to regression checks. Journal Infini preserves observations, hypotheses, forecasts, errors and provenance. TGIE/HyperNet adaptive model selection is a research direction; full adaptation is not certified.
 
 ## Evidence

@@ -1,43 +1,49 @@
-# IRIS1414 — Research portfolio / Portfolio scientifique
+# Portfolio scientifique — IRIS1414
 
-Documentation publique d'un programme de recherche indépendant dirigé par Melvin Michiels, avec assistance d'outils IA pour la conception, l'implémentation et l'audit.
-- [Architecture et patrimoine](architecture.md)
-- [Méthodologie](methodology.md)
-- [Résultats et limites](evidence.md)
-- [Chronologie et provenance](history.md)
+Recherche indépendante dirigée par Melvin Michiels, avec assistance d'outils IA pour la conception, l'implémentation et l'audit.
 
-Ce dossier documentaire ne distribue pas les moteurs privés. Il ne revendique ni une intelligence générale autonome, ni la résolution de P contre NP ou de Collatz.
+[Accueil](../README.md) · [English index](README.en.md) · [Découvrir sans connaissances techniques](decouvrir.fr.md) · [Glossaire](glossaire.fr.md)
 
-English: This portfolio documents an experimental research programme, separating design objectives, implemented mechanisms, historical observations and independently reproducible results. Private source code is not distributed.
+Ce dossier distingue les objectifs, mécanismes implémentés, observations historiques et résultats reproductibles. Il ne distribue pas les moteurs privés.
 
-## Philosophical foundations / Fondements philosophiques
+## Comprendre l'approche
+| Document | English / bilingual reference |
+|---|---|
+| [Architecture et patrimoine](architecture.md) | [Bilingual title, French text](architecture.md) |
+| [Philosophie](philosophy.md) | [English summary](philosophy.md#english-summary) |
+| [Méthodologie](methodology.md) | [Original French document](methodology.md) |
+| [Fondements scientifiques](scientific-foundations.md#français) | [English](scientific-foundations.md#english) |
+| [Adaptation contextuelle](contextual-adaptation.md#français) | [English](contextual-adaptation.md#english) |
+| [Mémoire historique](historical-memory.md#français) | [English](historical-memory.md#english) |
+| [Journal Infini](journal-infini.fr.md) | [English](journal-infini.md) |
+| [Continuité des connaissances](knowledge-continuity.fr.md) | [English / bilingual original](knowledge-continuity.md) |
+| [Autonomie adaptative bornée](bounded-autonomy.fr.md) | [English](bounded-autonomy.md) |
 
-[From philosophical principles to executable cognitive architecture](philosophy.md) — operational demonstrations, human agency, critical inquiry and conditional knowledge.
+## Résultats et recherche
+| Document | English / bilingual reference |
+|---|---|
+| [Résultats scientifiques marquants](research-highlights.fr.md) | [English](research-highlights.md) |
+| [Résultats et limites](evidence.md) | [Bilingual excerpts](evidence.md) |
+| [Matrice des validations](validations.fr.md) | — |
+| [Limites scientifiques](research-limitations.md#français) | [English](research-limitations.md#english) |
+| [XOR, raisonnement affine et transfert](xor-research.fr.md) | [English](xor-research.md) |
+| [Apprentissage du langage et transfert](language-learning-and-transfer.fr.md) | [English](language-learning-and-transfer.md) |
+| [MERA, HyperNet et coopération](ecosystem-cooperation.fr.md) | [English](ecosystem-cooperation.md) |
+| [Capacités conversationnelles](conversational-capabilities.fr.md) | [English](conversational-capabilities.md) |
 
-## Scientific research / Recherche scientifique
-- [Scientific foundations / Fondements scientifiques](scientific-foundations.md)
-- [Contextual adaptation / Adaptation contextuelle](contextual-adaptation.md)
-- [Knowledge continuity / Continuité des connaissances](knowledge-continuity.md)
-- [Historical memory / Mémoire historique](historical-memory.md)
-- [Research limitations / Limites scientifiques](research-limitations.md)
+## Chronologie et audits
+| Document | English / bilingual reference |
+|---|---|
+| [Chronologie et provenance](history.md) | [Original French document](history.md) |
+| [Origines et IA locale](origins-and-local-ai.fr.md) | [English](origins-and-local-ai.md) |
+| [OBSCURA, 15–19 décembre](2026-12-15-to-19-foundations.fr.md) | [English](2026-12-15-to-19-foundations.md) |
+| [Audit du 29–31 décembre](2026-12-29-to-31-audit.fr.md) | [English](2026-12-29-to-31-audit.md) |
+| [Avancées du 31 décembre](2026-12-31-progress.fr.md) | [English](2026-12-31-progress.md) |
+| [Capacités historiques et régressions](historical-capabilities.fr.md) | [English](historical-capabilities.md) |
+| [Chronologie des raccordements](bridge-regression-timeline.fr.md) | [English](bridge-regression-timeline.md) |
+| [Provenance SHA-256](sha256-provenance.fr.md) | [English](sha256-provenance.md) |
 
-## December 29–31 research audit / Audit cumulatif
-- [Mathematical research, cooperation, efficiency and evidence gaps](2026-12-29-to-31-audit.md)
-- [December 31 language and metacognition update](2026-12-31-progress.md)
-- [Language learning, metacognition and scientific transfer](language-learning-and-transfer.md)
-- [MERA, HyperNet and ecosystem cooperation](ecosystem-cooperation.md)
-- [XOR, affine reasoning and strategic transfer](xor-research.md)
-- [Historical capabilities and regression evidence, December 19–31](historical-capabilities.md)
-- [OBSCURA foundations, December 15–19](2026-12-15-to-19-foundations.md)
-- [Journal Infini: temporal memory, prediction and learning](journal-infini.md)
-- [Origins and local AI milestone, October–December 2026](origins-and-local-ai.md)
-- [Bridge validation and Matrix history regression timeline](bridge-regression-timeline.md)
-- [SHA-256 provenance and regression audit](sha256-provenance.md)
-- [Conversational capabilities and spontaneous engine selection](conversational-capabilities.md)
-- [Bounded adaptive autonomy](bounded-autonomy.md)
+## Avancées du 1er janvier 2027
+[Coopération scientifique et raccordement expérimental](ecosystem-cooperation.fr.md) : six directions testées en isolation, consultations sans Qwen, boucle de recherche adaptative. OBSCURA reste en construction ; consolidation fonctionnelle et sécurité à valider.
 
-
-## 1 January 2027 / 1er janvier 2027
-
-- [Experimental scientific cooperation / Raccordements scientifiques expérimentaux](ecosystem-cooperation.md): six communication directions tested in isolation, local consultations without Qwen, adaptive research replay, benchmark results and limitations.
-- OBSCURA: public laboratory under construction / laboratoire public en construction; functional consolidation and security verification pending.
+Les traductions françaises conservent les chiffres, périmètres et limites des sources publiques. Aucun nouveau banc ni aucune certification scientifique n'est ajouté par la traduction.

@@ -1,5 +1,7 @@
 # IRIS1414 — Origins and local AI milestone
 
+[🇫🇷 Version française intégrale](origins-and-local-ai.fr.md) · [English index](README.en.md)
+
 Retrospective based on dated project conversations; original artifacts and logs remain to be independently verified.
 
 ## October 2026

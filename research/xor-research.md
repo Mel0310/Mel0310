@@ -1,5 +1,7 @@
 # IRIS1414 — XOR, affine reasoning and strategic transfer
 
+[🇫🇷 Version française intégrale](xor-research.fr.md) · [English index](README.en.md)
+
 Historical project discussions, December 24, 2026. Reported benchmarks require original protocols and independent reproduction.
 
 ## Step 34: affine reasoning

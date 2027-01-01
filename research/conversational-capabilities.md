@@ -1,5 +1,7 @@
 # Conversational capabilities and spontaneous engine selection
 
+[🇫🇷 Version française intégrale](conversational-capabilities.fr.md) · [English index](README.en.md)
+
 Historical conversation evidence, December 28–30, 2026. Not an independent replay.
 
 ## Observed capabilities

@@ -1,5 +1,7 @@
 # Bounded adaptive autonomy
 
+[🇫🇷 Version française intégrale](bounded-autonomy.fr.md) · [English index](README.en.md)
+
 Recovered historical reports, not a fresh independent replication.
 
 - MERA V2 Windows report (archived December 28 transcript): Collatz batches 512, 2048, 8192; direct 12.545/51.413/204.143 ms, mutualized 11.757/45.755/145.519 ms. Initial direct choice changed to mutualized on later batches; final measured difference 28.7%. A269304 direct/mutualized/sieve 5.867/0.592/0.059 ms at 512, 77.728/4.799/0.291 ms at 2048; direct and mutualized excluded at 8192, sieve 1.360 ms. Persistent memory and independent checks reported, no LLM, no automatic scientific promotion. Not evidence of optimal policy or energy savings.
