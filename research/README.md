@@ -35,3 +35,9 @@ English: This portfolio documents an experimental research programme, separating
 - [SHA-256 provenance and regression audit](sha256-provenance.md)
 - [Conversational capabilities and spontaneous engine selection](conversational-capabilities.md)
 - [Bounded adaptive autonomy](bounded-autonomy.md)
+
+
+## 1 January 2027 / 1er janvier 2027
+
+- [Experimental scientific cooperation / Raccordements scientifiques expérimentaux](ecosystem-cooperation.md): six communication directions tested in isolation, local consultations without Qwen, adaptive research replay, benchmark results and limitations.
+- OBSCURA: public laboratory under construction / laboratoire public en construction; functional consolidation and security verification pending.
