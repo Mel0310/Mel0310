@@ -134,3 +134,14 @@ IRIS1414 étudie comment adapter le raisonnement et les stratégies de calcul au
 ## IRIS1414 research update — 31 December 2026
 
 [Research progress / Avancées scientifiques du 31 décembre](research/2026-12-31-progress.md): experimental semantic and relational routing, multiperspective reasoning, historical knowledge recovery, metacognition and computational efficiency. Reported results and unresolved limitations are distinguished from independently replicated evidence.
+
+
+## Research update — 1 January 2027 / Avancées du 1er janvier 2027
+
+[Scientific cooperation and experimental reconnection / Coopération scientifique et raccordements](research/ecosystem-cooperation.md)
+
+The preparation of OBSCURA for public access led to experimental reconnection of IRIS, MathLab and OBSCURA: six communication directions tested in isolation, four local consultations without Qwen (approximately 301 ms mean), and a three-cycle adaptive scientific replay. A synthetic benchmark reduced error versus baseline by 67.7%, but did not outperform the classical comparator.
+
+La préparation de la publication d'OBSCURA a permis de retrouver et tester des ponts historiques entre IRIS, MathLab et OBSCURA. Les résultats expérimentaux concernent la coopération conditionnelle, la réfutation mathématique et l'adaptation des stratégies, sans démonstration d'autonomie générale ni de gain énergétique mesuré.
+
+**OBSCURA — Under construction / En construction.** The public laboratory is being consolidated and secured. Historical interface regressions and permanent scientific integration remain under investigation. A public URL will be added after verification; private engines and archives are not automatically published.
