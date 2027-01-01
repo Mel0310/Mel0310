@@ -18,6 +18,14 @@ Artificial intelligence · Mathematics · Algorithmic reasoning
 
 [Research portfolio](research/README.md) · [Architecture](research/architecture.md) · [Methodology](research/methodology.md) · [Evidence](research/evidence.md) · [History](research/history.md)
 
+## Bounded cognitive autonomy / Autonomie cognitive bornée
+
+IRIS1414 investigates more than local answers without a language model: **execution autonomy, adaptive method selection and bounded research autonomy**. The intended decision loop selects useful engines, recognizes limitations, composes existing methods when appropriate, verifies outputs, and resumes recorded open investigations under explicit budgets and stop conditions.
+
+Reported historical milestones include MERA V2 adaptive selection, 51C67 (72/72 checks), IRIS28.3 (50/50 isolated Linux trials without an LLM), and the January 1 L17.4/L17.5 reports on deferred exploration and method composition/reuse. L17.4 proposed consolidation in simulation; L17.5 solved two equations without an LLM, but the overall candidate validation remained negative. No general autonomy, independent goal formation, continuous unattended operation or automatic production promotion is established.
+
+**[Detailed evidence and limits in English](research/bounded-autonomy.md) · [Autonomie cognitive : expériences et limites en français](research/bounded-autonomy.fr.md)**
+
 ## Selected research highlights / Résultats scientifiques marquants
 
 [🇫🇷 Résultats scientifiques détaillés, contre-exemples et limites](research/research-highlights.fr.md) · [🇬🇧 English version](research/research-highlights.md)
