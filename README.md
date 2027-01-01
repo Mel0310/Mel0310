@@ -20,7 +20,27 @@ Je développe des systèmes expérimentaux qui font coopérer des outils spécia
 
 [Comprendre le projet sans connaissances techniques](research/decouvrir.fr.md) · [Glossaire](research/glossaire.fr.md) · [Documentation scientifique](research/README.md)
 
-## Trois systèmes autonomes
+## L'autonomie cognitive : au cœur d'IRIS1414
+
+**L'objectif n'est pas seulement de répondre sans modèle de langage, mais de savoir quand et comment agir dans un cadre défini.** IRIS étudie trois formes distinctes d'autonomie :
+
+- **D'exécution :** effectuer certains calculs, vérifications et traitements locaux sans appeler de LLM.
+- **De décision :** sélectionner les moteurs adaptés, comparer des stratégies, détecter une limite, composer des méthodes existantes et vérifier les résultats.
+- **De recherche :** mémoriser les problèmes non résolus, reprendre leur exploration lors d'un cycle ultérieur et proposer des corrections, sous contrôle de budget, d'arrêt et de validation.
+
+| Jalon historique | Observation rapportée | Limite |
+|---|---|---|
+| MERA V2, 28 décembre | Changement adaptatif de méthode sur Collatz et A269304 | Pas de stratégie optimale générale |
+| 51C67 | 72/72 contrôles d'apprentissage stratégique | Domaine expérimental borné |
+| IRIS28.3, 27 décembre | 50/50 essais Linux sans LLM dans des copies isolées ; reprise différée | File persistante non raccordée, pas de certification Windows |
+| L17.4, 1er janvier | Reprise d'un cycle scientifique, arrêt et budget ; six catégories de contrôle réussies | Consolidation simulée, aucune promotion |
+| L17.5, 1er janvier | Deux équations résolues par composition puis réutilisation de moteurs, zéro appel LLM | Validation globale de la candidate négative |
+
+Ces résultats proviennent de rapports historiques, notamment trois rapports originaux inspectés lors de l'audit du 1er janvier. Ils ne constituent pas une nouvelle réplication indépendante ni une preuve d'intelligence générale, d'auto-modification ou de fonctionnement continu sans surveillance.
+
+**[Autonomie cognitive : chronologie, expériences et limites](research/bounded-autonomy.fr.md)** · [English version](research/bounded-autonomy.md)
+
+## Trois systèmes indépendants et coopérants
 
 | Système | En quelques mots |
 |---|---|
@@ -68,6 +88,7 @@ Ces observations sont historiques et bornées à leurs protocoles ; elles ne con
 ## Actualités de recherche
 
 - **31 décembre 2026** — [Langage, métacognition et continuité des connaissances](research/2026-12-31-progress.fr.md).
+- **1er janvier 2027** — [Autonomie cognitive : reprise différée, composition et réutilisation de moteurs](research/bounded-autonomy.fr.md) : résultats L17.4/L17.5 et limites de validation.
 - **1er janvier 2027** — [Raccordements scientifiques expérimentaux](research/ecosystem-cooperation.fr.md) : six directions d'échange testées en isolation ; coopération et référence classique à égalité dans un nouveau banc synthétique. Le raccordement permanent reste à valider.
 
 **OBSCURA : laboratoire public en construction.** Consolidation et sécurisation en cours ; aucun accès public définitif ni certification prédictive revendiqués.
@@ -76,6 +97,7 @@ Ces observations sont historiques et bornées à leurs protocoles ; elles ne con
 
 - [Genèse conceptuelle depuis 2024](research/history.md#genèse-conceptuelle-complémentaire)
 - [Origines et histoire de l'IA locale](research/origins-and-local-ai.fr.md)
+- [Autonomie cognitive bornée et vérifiable](research/bounded-autonomy.fr.md)
 - [Journal Infini : mémoire et apprentissage](research/journal-infini.fr.md)
 - [Recherches mathématiques et transfert](research/xor-research.fr.md)
 - [Tout le portfolio scientifique, classé par sujet](research/README.md)
