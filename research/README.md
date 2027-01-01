@@ -6,6 +6,10 @@ Recherche indépendante dirigée par Melvin Michiels, avec assistance d'outils I
 
 Ce dossier distingue les objectifs, mécanismes implémentés, observations historiques et résultats reproductibles. Il ne distribue pas les moteurs privés.
 
+## Axe central : autonomie cognitive bornée
+
+[Autonomie cognitive : capacités, chronologie et limites](bounded-autonomy.fr.md) — sélection de moteurs, apprentissage stratégique, reprise différée, composition et réutilisation de méthodes ; rapports L17.4/L17.5 du 1er janvier et échec global de validation L17.5 conservé.
+
 ## Comprendre l'approche
 | Document | English / bilingual reference |
 |---|---|
