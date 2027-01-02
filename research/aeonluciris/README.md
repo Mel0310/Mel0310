@@ -21,3 +21,37 @@ S10.1 compare des stratégies de renouvellement sur des risques artificiels. La 
 [Document HTML de synthèse](index.html) — à télécharger et ouvrir localement si GitHub affiche le code source.
 
 Les expériences ne constituent ni un produit certifié ni une nouvelle primitive cryptographique. Les archives privées, données individuelles et secrets ne sont pas publiés. Le raccordement réel à IRIS1414 et MathLab reste à valider.
+
+## Architecture du programme
+
+ÆONLUCIRIS — Protection · Vigilance · Souveraineté numérique. Le but est de rendre la protection des données accessible, compréhensible et adaptable, sans obliger les utilisateurs à maîtriser la cryptographie.
+
+| Branche | Mission |
+|---|---|
+| AeonCrypt | Chiffrement et renouvellement des protections |
+| AeonVault | Préservation documentaire et scientifique, comparaison et intégrité |
+| AeonWatch | Veille défensive et adaptation aux menaces |
+| AeonCivic | Signalement citoyen et coopération institutionnelle, objectif conceptuel |
+| AeonGate | Authentification et gestion des accès |
+
+AeonMesh, AeonRecovery et AeonMirror sont des pistes transversales expérimentales : stockage distribué volontaire, récupération et étude de représentations alternatives. Elles ne constituent pas des produits indépendants certifiés.
+
+## Genèse et axes scientifiques
+
+Les recherches reprennent des idées de PRISM-X et SIRIUS-AEON 01 (avril 2025). FOGSHIELD-X, BLACKBOX-V et IRIS-SHIELD sont des références conceptuelles historiques dont les implémentations originales restent à documenter. Les reconstructions récentes ne prouvent pas le fonctionnement des anciens codes.
+
+- **Mathématiques et cryptographie (C, Q)** : permutations, nombre d'or, Fourier, matrices, transformations multicouches, fragmentation et seuils de reconstruction. Les transformations expérimentales n'apportent pas de gain de confidentialité démontré ; certaines sont beaucoup plus coûteuses que le chiffrement standard.
+- **Temps (T)** : distinguer ordre, horodatage et preuve indépendante. Les projections vers un futur lointain ne créent pas un verrou temporel. T13 améliore la détection rétrospective, mais ne détecte pas les erreurs communes. T14 étudie les quorums de domaines simulés, pas des horloges indépendantes réelles.
+- **Facteur humain (A, D, E)** : cadence, erreurs, corrections et confort. Les exercices A06–A09 totalisent 30 essais ; A14-F ajoute 16 essais selon un autre protocole. Les différences individuelles et les effets d'ordre restent à étudier. Une faute de frappe ne doit ni remplacer un secret ni bloquer définitivement un utilisateur.
+- **Documents (J, P)** : comparaison, empreintes, signatures, métadonnées et ancrage des versions. Une empreinte détecte une différence par rapport à une référence fiable ; elle ne désigne pas l'auteur.
+- **Stockage et récupération (H, Q, R, L)** : fragments chiffrés, reconstruction par quorum, archives hors ligne et moteur de secours. Les essais locaux ne démontrent pas la résistance à des pannes physiques indépendantes. Une empreinte seule ne permet pas de reconstruire un document perdu.
+- **Mémoire et coûts (X)** : renouveler une enveloppe de clé plutôt qu'un document entier lorsque cela convient au modèle de menace ; compacter le journal avant chiffrement sans tronquer les données chiffrées. La réduction des octets traités ne prouve ni gain énergétique ni sécurité supplémentaire.
+- **Veille et longévité (S)** : collecte de notices de vulnérabilité, vérification de leur applicabilité, comparaison de politiques de renouvellement sous risques simulés. Aucune date réelle de rupture cryptographique n'est prédite.
+
+## Coopération scientifique envisagée
+
+IRIS1414 doit contribuer à la sélection et à la confrontation des stratégies ; MathLab à leur validation mathématique ; AeonWatch à la veille défensive. Les systèmes restent indépendants, les transferts conditionnels et les changements de protection soumis à validation. Le raccordement opérationnel n'est pas démontré par S10.1.
+
+## Critères d'évaluation
+
+Sécurité, fiabilité et récupération, coût des ressources, simplicité d'utilisation, accessibilité et reproductibilité. Les résultats négatifs sont conservés au même titre que les réussites. Les noms de travail sont provisoires et leur disponibilité reste à vérifier.
