@@ -20,6 +20,30 @@ Je développe des systèmes expérimentaux qui font coopérer des outils spécia
 
 [Comprendre le projet sans connaissances techniques](research/decouvrir.fr.md) · [Glossaire](research/glossaire.fr.md) · [Documentation scientifique](research/README.md)
 
+## IRIS1414 dans l'histoire de l'intelligence artificielle
+
+De la maintenance de la vérité (1979) aux architectures cognitives, au métaraisonnement, aux solveurs adaptatifs et aux systèmes neuro-symboliques, de nombreux travaux ont étudié des mécanismes proches de ceux explorés par IRIS1414.
+
+| Quelques repères | Question commune |
+|---|---|
+| 1979–1994 · Doyle, Soar, Russell/Wefald, FORR | Comment réviser ses connaissances et choisir ses raisonnements ? |
+| 2008 · SATzilla | Comment sélectionner la méthode de résolution adaptée ? |
+| 2023–2025 · PAL, FrugalGPT, AlphaGeometry, The AI Scientist, RouteLLM | Comment associer calcul, langage, preuve, recherche et maîtrise des coûts ? |
+
+**La différence recherchée par IRIS1414** est d'articuler sélection locale de moteurs hétérogènes, confrontation des représentations, mémoire révisable, coopération conditionnelle et reprise scientifique bornée, en ne sollicitant un LLM que lorsqu'il est utile. Cette combinaison et ses bénéfices restent à comparer expérimentalement aux approches existantes.
+
+```mermaid
+flowchart LR
+    A["Comprendre"] --> B["Choisir la méthode"]
+    B --> C["Confronter et vérifier"]
+    C --> D["Mémoriser ou réviser"]
+    D -. "Adapter sous contrôle" .-> B
+```
+
+**[Positionnement scientifique : chronologie, schémas, sources et différences à éprouver](research/scientific-positioning.fr.md)** · [English version](research/scientific-positioning.md)
+
+Les rapprochements bibliographiques ne prouvent ni une filiation historique directe ni une nouveauté ou une supériorité générale.
+
 ## L'autonomie cognitive : au cœur d'IRIS1414
 
 **L'objectif n'est pas seulement de répondre sans modèle de langage, mais de savoir quand et comment agir dans un cadre défini.** IRIS étudie trois formes distinctes d'autonomie :
