@@ -2,7 +2,7 @@
 
 [🇫🇷 Version française intégrale](historical-capabilities.fr.md) · [English index](README.en.md)
 
-Retrospective audit of project exchanges, December 19–31, 2026. Results below are reported historical tests, not independent replications or certification of the current deployment.
+Retrospective audit of project exchanges, December 19–31, 2026. The register combines reported historical results and recovered original outputs, including December 27–28 records inspected on January 2. This is not a new independent replication or certification of current deployment.
 
 ## Historical development
 December 19–23: OBSCURA multidomain influence matrices, HyperNet/TGIE, SIE/SME, forecast calibration, abstention and negative cross-matrix results; MathLab hypothesis confrontation. V28/V29 reported 19 identities and respectively 47/51 refutations among 70 hypotheses. Exact original protocols pending.
@@ -23,7 +23,12 @@ December 27–31: semantic routing, language representations, external retrieval
 | V7.2 external research | 7 notices, 3 queries | User observed subject selection restriction and insufficient abstracts |
 | V7.2 OBSCURA | 3/3 historical checks | No production promotion |
 | C617 | 46/46, 384 evaluations, 90 transfers, 25.43% reported gain | Experimental copies, not full deployment |
-| LeftToSolve | Historical HTTPS retrieval and SHA-256 reported | Later unavailable; original artifacts pending |
+| Collatz confrontation | 2,114 matching parity words / affine classes at depth 16; two rejected hypotheses (original outputs) | Finite domain, not a general Collatz proof |
+| Lean certificate reuse | Four valid compiled certificates reused for four depth-8 classes, Windows Lean 4.37.1 | Independent recompilation, new batches and current routes still to check |
+| FAE cache | 22,393 → 928 calls with identical result (documented historical benchmark) | No universal end-to-end cost or energy advantage |
+| LeftToSolve | Dec 27–28: cached A269304 workflow, 6/6 sub-results, five engines without Qwen; direct HTTPS/API access confirmed on Dec 28 | Later unavailability does not erase the working history; automatic dynamic retrieval and current deployment remain to test |
+
+[Original December 27–28 outputs: evidence and scope](evidence.md#nuit-du-27-au-28-décembre-2026--certificats-lean-et-lefttosolve)
 
 ## Regression case studies
 December 30 audit reported different SHA-256 fingerprints for V6 and R25/G1 LeftToSolve modules. V6 reportedly retained three HTTP archives, date/stage collection, a 31,663-byte HTTP cache and difference tracking absent in R25/G1. Hash differences alone do not prove functional regression; behavioral replay required.
@@ -34,5 +39,5 @@ R10 isolated prototype failed A269304 and P versus NP requests; this does not es
 
 ## Restoration methodology
 Preserve original interfaces and independent ecosystems. Compare versions and exact prompts, log provenance, execution and rendering separately, retain negative results, verify hashes and replay tests before promotion. No hard-coded answers as a substitute for reasoning.
-IRIS-RCP structured revision/provenance protocol remains a proposal, not an implemented validated protocol. Earlier IrisQL/ALPHEUS/PRISM lineage, FAE/RBE/MPE/MEE and astrophysical Fermi hypotheses require separate source audits. No general complexity, financial forecasting or energy claims.
+IRIS-RCP structured revision/provenance protocol remains a proposal, not an implemented validated protocol. Earlier IrisQL/ALPHEUS/PRISM lineage, RBE/MPE/MEE and astrophysical Fermi hypotheses require separate source audits; FAE already has a documented reuse benchmark, while other variants and current integration still require audit. No general complexity, financial forecasting or energy claims.
 Private source and raw histories are not published.
