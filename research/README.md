@@ -51,3 +51,7 @@ Ce dossier distingue les objectifs, mécanismes implémentés, observations hist
 [Coopération scientifique et raccordement expérimental](ecosystem-cooperation.fr.md) : six directions testées en isolation, consultations sans Qwen, boucle de recherche adaptative. OBSCURA reste en construction ; consolidation fonctionnelle et sécurité à valider.
 
 Les traductions françaises conservent les chiffres, périmètres et limites des sources publiques. Aucun nouveau banc ni aucune certification scientifique n'est ajouté par la traduction.
+
+## ÆONLUCIRIS — Recherches en protection numérique
+
+**2 janvier 2027** — [Découvrir les recherches et résultats](aeonluciris/README.md) · [Document HTML à consulter localement](aeonluciris/index.html). Cryptographie expérimentale, intégrité documentaire, ergonomie et résilience. NR01 : 94 fichiers identiques ; S10.1 : 10 contrôles Windows. Les simulations ne constituent pas une certification de sécurité.
