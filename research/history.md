@@ -17,6 +17,14 @@ OBSCURA : premier commit local 0dffc68110045401c434a6f35f369f19112d4def ; dernie
 ## Attribution
 Melvin Michiels dirige le projet et sa démarche conceptuelle. Des assistants IA ont participé aux implémentations et audits. Les dates Git et empreintes ne prouvent pas à elles seules la paternité intellectuelle.
 
+### Contributions humaines et conceptuelles / Human and conceptual contributions
+
+Selon les échanges historiques et le témoignage de Melvin Michiels, **Bastien Blocteur**, ami et collaborateur, l'a accompagné dans ses premières réflexions et initiatives entrepreneuriales dès 2025, avec un soutien allant au-delà des projets.
+
+**Carlos Chapman** a également accompagné et suivi les travaux. Melvin lui attribue l'idée d'intégrer le multiperspectivisme dans sa propre démarche de recherche, devenue l'un des fondements méthodologiques d'IRIS1414. Il s'agit de reconnaître cette inspiration dans l'histoire du projet, et non de revendiquer l'invention générale du multiperspectivisme ou d'attribuer des résultats scientifiques précis sans preuve.
+
+[Remerciements de Melvin](../README.md#les-personnes-derrière-laventure) · [Fondements philosophiques](philosophy.md)
+
 Sources externes : [Open Math Agents](https://github.com/lefttosolve2/open-math-agents), [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures). La PR #224529 est créditée à @yxchen-leo dans la preuve officielle consultée ; elle n'est pas revendiquée comme contribution de Melvin. Les travaux locaux doivent être comparés séparément.
 
 Cette chronologie reste partielle et ne recrée pas artificiellement des commits anciens.
