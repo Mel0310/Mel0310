@@ -6,6 +6,7 @@
 - 25 décembre : cycles de recherche MathLab, résultats auxiliaires et réfutations.
 - 26–29 décembre : tests de raisonnement contextuel, corrections, non-régression et audits de raccordement.
 - 27–28 décembre : traces de consultation LeftToSolve et de coopération scientifique.
+- Nuit du 27–28 décembre, rapports techniques originaux relus le 2 janvier 2027 : confrontation Collatz (2 114 classes concordantes à profondeur 16), quatre certificats Lean 4.37.1 valables réutilisés pour quatre classes à profondeur 8 ; chaîne LeftToSolve A269304 avec cache MCP, patrimoine et moteurs spécialisés (6/6 sous-résultats dans une trace). Accès direct à GitHub et à l'API LeftToSolve constaté séparément le 28 au matin. [Détails et limites](evidence.md#nuit-du-27-au-28-décembre-2026--certificats-lean-et-lefttosolve).
 - 29 décembre : audits R48/R55 et patrimoine R62.
 
 ## Références d'archives
