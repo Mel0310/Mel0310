@@ -155,3 +155,7 @@ The preparation of OBSCURA for public access led to experimental reconnection of
 La préparation de la publication d'OBSCURA a permis de retrouver et tester des ponts historiques entre IRIS, MathLab et OBSCURA. Les résultats expérimentaux concernent la coopération conditionnelle, la réfutation mathématique et l'adaptation des stratégies, sans démonstration d'autonomie générale ni de gain énergétique mesuré.
 
 **OBSCURA — Under construction / En construction.** The public laboratory is being consolidated and secured. Historical interface regressions and permanent scientific integration remain under investigation. A public URL will be added after verification; private engines and archives are not automatically published.
+
+## ÆONLUCIRIS — Digital protection research
+
+January 2, 2027 — [Research overview and experimental results](research/aeonluciris/README.en.md). Document integrity, cryptographic agility, usability and resilience. Experimental findings are not security certification.
