@@ -795,6 +795,7 @@ alt="Bouclier Æ animé · Comparer, vérifier, protéger" />
 protéger</figcaption>
 </figure>
 <p><a href="#guide-pratique">Guide pratique</a> · <a
+href="#frappe-au-clavier-et-chiffrement">Frappe et montre</a> · <a
 href="#aeonwatch-s11">S11</a> · <a href="#carnet">Carnet</a></p>
 <p>Bilan du 2 janvier 2027 · Recherche expérimentale indépendante · Nom
 de travail provisoire.</p>
@@ -1958,6 +1959,19 @@ recherches combinent cryptographie standard, récupération, temporalité,
 ergonomie et veille défensive. Elles prolongent la méthodologie IRIS1414
 : confronter les stratégies, mesurer leurs coûts et conserver les
 réfutations.</p>
+<h3 id="la-montre-change-t-elle-le-rythme-de-frappe">La montre
+change-t-elle le rythme de frappe ?</h3>
+<p>Sur 16 essais de phrases, le temps médian entre caractères acceptés,
+résumé par essai, atteint <strong>120 ms avec montre et 115 ms sans
+montre</strong>. Les deux groupes ont une médiane de six erreurs.
+L’ordre et le confort ont varié. On ne peut donc pas isoler l’effet de
+la montre.</p>
+<p>Sur 16 autres essais, cette fois avec des codes fictifs, les 13
+erreurs se regroupent en six positions corrigées. Attendre la correction
+aurait réduit le nombre de mises à jour de la protection. Le gain de
+sécurité reste à démontrer.</p>
+<p><a href="#frappe-au-clavier-et-chiffrement">Voir le chronométrage,
+les conditions et les sept règles testées</a></p>
 <h2 id="résultats-et-limites">Résultats et limites</h2>
 <table>
 <colgroup>
@@ -2202,16 +2216,275 @@ provisoires et leur disponibilité reste à vérifier.</p>
 chiffres proviennent des bilans de laboratoire. Chaque expérience teste
 une propriété précise et les prototypes restent séparés du logiciel
 RC5.</p>
-<h2 id="une-faute-de-frappe-doit-elle-déclencher-une-mise-à-jour">Une
-faute de frappe doit-elle déclencher une mise à jour ?</h2>
-<p><strong>A06 à A09</strong> réunissent 30 essais de saisie de phrases
-et 231 erreurs comptabilisées. <strong>A14-F</strong> étudie séparément
-16 essais sur des codes fictifs. Ces exercices ne mesurent ni le
-vieillissement réel d’une personne, ni sa capacité à s’authentifier.</p>
-<p><strong>X01</strong> a simulé un événement par erreur. Renouveler
-l’enveloppe qui protège la clé du document a permis de conserver le même
-document chiffré. L’expérience suppose l’authentification déjà réussie.
-La faute ne sert pas de secret.</p>
+<h2 id="frappe-au-clavier-et-chiffrement">Frappe au clavier et
+chiffrement</h2>
+<p>Une personne tape-t-elle de la même façon quand elle porte une
+montre, change de position ou reprend une phrase déjà connue ? Pour
+ÆONLUCIRIS, la question pratique est de savoir ce qui se passerait si
+une correction déclenchait une opération de protection. Un simple
+changement de confort pourrait-il multiplier ces opérations ?</p>
+<h3 id="du-premier-essai-à-la-comparaison-avec-et-sans-montre">Du
+premier essai à la comparaison avec et sans montre</h3>
+<ul>
+<li><strong>A06</strong> — deux séries de trois essais pour observer la
+variation du rythme lors de la répétition d’une phrase.</li>
+<li><strong>A07</strong> — deux phrases de 76 caractères, présentées
+dans les ordres A–B–B–A et B–A–A–B. Inverser l’ordre permet d’examiner
+si la place d’une phrase dans la série compte.</li>
+<li><strong>A08</strong> — deux séries de quatre essais sur les phrases
+A–B–B–A. Le protocole propose d’alterner le port de la montre, en
+commençant une fois avec et une fois sans. Après chaque essai, le
+participant précise s’il portait effectivement la montre et s’il
+ressentait une gêne. La montre ne fournit aucune mesure.</li>
+<li><strong>A09</strong> — deux séries de quatre essais. Le participant
+décrit son confort avant et après la saisie et indique s’il a changé de
+position. La page recommande de travailler sans montre, mais une série
+entière a été déclarée avec montre.</li>
+</ul>
+<p>Les quatre protocoles totalisent <strong>30 essais de
+phrases</strong>. Seuls les 16 essais A08 et A09 renseignent le port de
+la montre. Le tableau utilise la déclaration de chaque essai. Dans la
+seconde série A08, trois essais ont été déclarés sans montre et un seul
+avec, malgré l’alternance prévue.</p>
+<h3 id="que-mesure-une-milliseconde-ici">Que mesure une milliseconde ici
+?</h3>
+<p>La page HTML utilise l’horloge du navigateur,
+<code>performance.now()</code>, au traitement de l’événement
+<code>keydown</code> dans la zone d’exercice. Elle ne mesure ni le
+contact physique du doigt ni la durée de maintien de la touche.</p>
+<ul>
+<li><strong>Durée A06–A09.</strong> Le premier caractère correct lance
+la mesure. Le dernier l’arrête. Le temps de lecture avant de commencer
+et les erreurs avant le premier caractère accepté sont exclus de la
+durée.</li>
+<li><strong>Intervalle.</strong> On soustrait l’instant du caractère
+accepté précédent à celui du suivant. Une erreur laisse le curseur au
+même endroit. Le temps passé à se corriger allonge donc
+l’intervalle.</li>
+<li><strong>Rythme et pauses.</strong> Chaque essai produit une médiane
+des intervalles. À partir de 1 000 ms, l’intervalle compte aussi comme
+pause. A09 additionne la durée entière de ces pauses et mesure la
+dispersion par la médiane des distances absolues à l’intervalle
+médian.</li>
+<li><strong>Erreur ou position ?</strong> Trois essais incorrects sur la
+même lettre comptent pour trois erreurs à une seule position. Dans A06,
+un essai concentre 85 des 231 erreurs comptées sur les 30 phrases. Ce
+total ne représente donc pas 231 lettres distinctes à corriger.</li>
+</ul>
+<p><strong>Exemple fictif, en millisecondes</strong></p>
+<table>
+<colgroup>
+<col style="width: 40%" />
+<col style="width: 30%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Instant</th>
+<th>Événement</th>
+<th>Ce que le logiciel compte</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td>Première lettre acceptée</td>
+<td>Départ</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">120</td>
+<td>Deuxième lettre acceptée</td>
+<td>Intervalle de 120 ms</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">230</td>
+<td>Erreur sur la troisième lettre</td>
+<td>Première tentative incorrecte</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">340</td>
+<td>Nouvelle erreur au même endroit</td>
+<td>Deux erreurs, une seule position</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">650</td>
+<td>Troisième lettre acceptée</td>
+<td>Intervalle de 530 ms depuis la précédente, correction en 420 ms
+depuis la première erreur</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1 750</td>
+<td>Quatrième lettre acceptée</td>
+<td>Intervalle de 1 100 ms et une pause</td>
+</tr>
+</tbody>
+</table>
+<p>La médiane de 120, 530 et 1 100 ms vaut <strong>530 ms</strong>. Le
+délai de correction de 420 ms est déjà compris dans cet intervalle. Seul
+le protocole A14-F détaille séparément ces délais de correction.</p>
+<h3 id="ce-que-montrent-les-essais-de-phrases">Ce que montrent les
+essais de phrases</h3>
+<p>Chaque essai pèse une fois. Le rythme du groupe est la médiane des
+intervalles médians de ses essais. Une valeur plus élevée correspond à
+un espacement plus long entre caractères acceptés.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Série</th>
+<th>Montre</th>
+<th style="text-align: right;">Essais</th>
+<th style="text-align: right;">Rythme</th>
+<th style="text-align: right;">Erreurs médianes par essai</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A08</td>
+<td>Avec</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">123 ms</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td>A08</td>
+<td>Sans</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">118 ms</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>A09</td>
+<td>Avec</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">119 ms</td>
+<td style="text-align: right;">8,5</td>
+</tr>
+<tr class="even">
+<td>A09</td>
+<td>Sans</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">113 ms</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="odd">
+<td>A08 et A09</td>
+<td>Avec</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">120 ms</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td>A08 et A09</td>
+<td>Sans</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">115 ms</td>
+<td style="text-align: right;">6</td>
+</tr>
+</tbody>
+</table>
+<p>Dans la première série A08, la phrase A passe de 130 ms avec montre à
+113 ms sans montre. Pour la phrase B, les valeurs sont de 123 et 118 ms.
+<strong>L’écart varie donc même à l’intérieur d’une série.</strong></p>
+<p>Dans A09, les trois essais terminés avec une gêne déclarée donnent
+une médiane de 11 erreurs, contre 4 pour les deux essais terminés
+confortablement et 6 pour les trois jugés acceptables. Le sens de la
+relation reste ouvert. Une position inconfortable pourrait gêner la
+frappe, et une succession d’erreurs pourrait aussi modifier le ressenti
+final.</p>
+<p>Ces mesures répétées chez une seule personne ne permettent pas
+d’attribuer les 5 ms d’écart global à la montre. L’ordre, la phrase, la
+posture, la fatigue et l’entraînement varient ensemble.</p>
+<h3 id="a14-f-quand-déclencher-une-opération">A14-F · Quand déclencher
+une opération ?</h3>
+<p>Pour 16 essais de codes fictifs, le chronomètre part de la première
+tentative de caractère prise en compte, même incorrecte. Il s’arrête au
+dernier caractère correct. Les intervalles restent calculés entre
+caractères acceptés. La page conserve les instants relatifs et positions
+des erreurs et des corrections sans exporter les lettres réellement
+tapées.</p>
+<p>Les six essais avec montre précèdent les dix sans montre. Les
+médianes des rythmes sont respectivement de 208,25 et 160,5 ms. L’effet
+éventuel de l’entraînement se confond ici avec le retrait de la montre.
+Les codes courts et les phrases restent analysés séparément.</p>
+<p>Les 13 erreurs concernent <strong>six positions corrigées</strong>.
+Le délai médian entre la première erreur d’une position et sa correction
+est de <strong>1 573 ms</strong>. Voici combien d’opérations chaque
+règle aurait demandées sur les mêmes essais terminés.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Règle simulée</th>
+<th style="text-align: right;">Déclenchements</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Aucune opération liée à la frappe</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>Chaque tentative incorrecte</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr class="odd">
+<td>Première erreur à chaque position</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td>Correction réussie de chaque position</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="odd">
+<td>Une fois par tranche fixe d’une seconde contenant une erreur</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr class="even">
+<td>Par groupe complet de huit erreurs dans un même essai</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>Chaque seconde complète de saisie</td>
+<td style="text-align: right;">54</td>
+</tr>
+</tbody>
+</table>
+<p>Attendre la correction ramène le nombre d’opérations de 13 à 6.
+Déclencher dès la première erreur de chaque position donne aussi 6
+opérations, mais plus tôt. Un essai abandonné avant correction pourrait
+départager ces règles. A14-F écarte les essais annulés.</p>
+<h3 id="trois-hypothèses-pour-protéger-les-données">Trois hypothèses
+pour protéger les données</h3>
+<ol type="1">
+<li><strong>Changer la représentation des caractères selon leur position
+et le contexte temporel.</strong> C13 a testé des transformations sur
+des octets fictifs. L’expérience ne vérifie pas ce qui se passe sur un
+clavier réel avant la réception de la frappe par le logiciel. Elle
+n’établit aucun gain de confidentialité.</li>
+<li><strong>Renouveler la protection qui entoure la clé du
+fichier.</strong> Le document est chiffré avec une clé. Une seconde
+opération protège cette clé dans une enveloppe. X01 a testé le
+renouvellement de cette enveloppe après une authentification supposée
+réussie. Dans le microbanc X02, renouveler l’enveloppe traitait 32
+octets contre 4 128 pour le renouvellement incluant le document fictif.
+Ces volumes excluent les frais de stockage et ne mesurent pas
+l’énergie.</li>
+<li><strong>Utiliser le rythme comme signal de gestion.</strong> Une
+hypothèse serait de regrouper les mises à jour lorsque les corrections
+se répètent. Il reste à comparer ce choix à un calendrier fixe, à budget
+égal, en mesurant délais, opérations inutiles et récupération après
+interruption. Le comportement de frappe ne doit pas conditionner à lui
+seul l’accès aux archives.</li>
+</ol>
+<p>Les exercices HTML n’ont chiffré aucun mot de passe. Ils ne valident
+ni une identité biométrique ni une clé issue des erreurs ou des
+millisecondes. Aucun de ces automatismes n’est annoncé comme fonction du
+coffre RC5.</p>
+<p><em>Sources internes vérifiées pour les mesures de frappe — pages
+HTML A06 à A09 et A14-F, tableau ESSAIS_A10 et bilan A14-F. Les
+résultats publiés sont agrégés. Les événements individuels restent
+privés.</em></p>
+<h3 id="comment-limiter-la-taille-du-journal">Comment limiter la taille
+du journal ?</h3>
 <p><strong>X08</strong> a rééchantillonné les essais dans quatre
 scénarios. Pour le scénario stable, voici ce que les méthodes conservent
 sous une limite commune de 4 096 octets pour le journal chiffré.</p>

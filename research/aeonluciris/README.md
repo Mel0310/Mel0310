@@ -2,7 +2,7 @@
 
 ![Bouclier Æ animé · Comparer, vérifier, protéger](aeonluciris.gif)
 
-[English](README.en.md) · [Guide pratique](#guide-pratique) · [Expériences](#questions-de-recherche) · [Bilan S11](#aeonwatch-s11) · [Télécharger le HTML autonome (ZIP)](https://raw.githubusercontent.com/Mel0310/Mel0310/main/research/aeonluciris/guide-html.zip)
+[English](README.en.md) · [Guide pratique](#guide-pratique) · [Frappe et montre](essais.md#frappe-au-clavier-et-chiffrement) · [Expériences](#questions-de-recherche) · [Bilan S11](#aeonwatch-s11) · [Télécharger le HTML autonome (ZIP)](https://raw.githubusercontent.com/Mel0310/Mel0310/main/research/aeonluciris/guide-html.zip)
 
 Bilan du 2 janvier 2027 · Recherche expérimentale indépendante · Nom de travail provisoire.
 
@@ -56,6 +56,14 @@ Le guide présente **AeonVault et AeonCrypt** comme utilisables dans le lanceur 
 ## Questions de recherche
 
 Comment protéger des documents, détecter leurs modifications et conserver leur lisibilité malgré les évolutions technologiques ? Les recherches combinent cryptographie standard, récupération, temporalité, ergonomie et veille défensive. Elles prolongent la méthodologie IRIS1414 : confronter les stratégies, mesurer leurs coûts et conserver les réfutations.
+
+### La montre change-t-elle le rythme de frappe ?
+
+Sur 16 essais de phrases, le temps médian entre caractères acceptés, résumé par essai, atteint **120 ms avec montre et 115 ms sans montre**. Les deux groupes ont une médiane de six erreurs. L’ordre et le confort ont varié. On ne peut donc pas isoler l’effet de la montre.
+
+Sur 16 autres essais, cette fois avec des codes fictifs, les 13 erreurs se regroupent en six positions corrigées. Attendre la correction aurait réduit le nombre de mises à jour de la protection. Le gain de sécurité reste à démontrer.
+
+[Voir le chronométrage, les conditions et les sept règles testées](essais.md#frappe-au-clavier-et-chiffrement)
 
 ## Résultats et limites
 | Expérience | Observation | Limite |

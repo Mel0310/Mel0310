@@ -24,6 +24,12 @@ The comparison covers extracted DOCX, PDF and TXT text. It excludes layout, imag
 
 The RC5 guide describes two available modules. **AeonVault** groups documents, compares versions, records observations, checks signed seals and exports reports. **AeonCrypt** makes a password-encrypted copy. AeonWatch, AeonCivic and AeonGate are planned modules in this launcher.
 
+## Does wearing a watch change typing rhythm?
+
+Across 16 phrase trials, the median of each trial’s median interval between accepted characters was 120 ms with a watch and 115 ms without. Both groups had a median of six errors. The watch was a reported condition, not a sensor. Trial order, comfort and practice prevent a causal conclusion.
+
+In 16 separate trials with fictional codes, 13 incorrect attempts occurred at six positions. Waiting for successful corrections would have triggered six updates. These counts describe workload. They do not demonstrate stronger encryption or validate biometric identification. [Timing example and full protocol in French](essais.md#frappe-au-clavier-et-chiffrement)
+
 ## Research results
 
 This experimental research investigates document integrity, recovery, cryptographic agility, usability and defensive monitoring. It extends the IRIS1414 methodology of comparing strategies, recording failures and checking results.
