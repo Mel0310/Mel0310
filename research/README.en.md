@@ -12,6 +12,10 @@ Ce dossier documentaire ne distribue pas les moteurs privés. Il ne revendique n
 
 English: This portfolio documents an experimental research programme, separating design objectives, implemented mechanisms, historical observations and independently reproducible results. Private source code is not distributed.
 
+## Scientific positioning
+
+[Comparative timeline, diagrams, methodological distinctions and testable hypotheses](scientific-positioning.md) · [Version française](scientific-positioning.fr.md). Twelve references from 1979 to 2025; cognitive architectures, metareasoning, adaptive solvers and recent hybrid systems. Historical parallels are separated from potential novelty and evidence.
+
 ## Central research direction: bounded cognitive autonomy
 
 [Experiments, chronology and limits](bounded-autonomy.md) · [Version française](bounded-autonomy.fr.md). Execution without an LLM, adaptive strategy selection, deferred exploration and reuse of existing engine compositions; January 1 L17.4/L17.5 evidence and unsuccessful overall L17.5 candidate validation.
