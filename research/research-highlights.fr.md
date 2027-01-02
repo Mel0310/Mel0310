@@ -1,6 +1,6 @@
 # Résultats scientifiques marquants
 
-[Mise à jour : 30 décembre 2026](research-highlights.md) · [English version](research-highlights.md)
+[Mise à jour : 2 janvier 2027](research-highlights.md) · [English version](research-highlights.md)
 
 Ce registre synthétise les expériences historiques et les travaux mathématiques. Les tests rapportés ne sont pas rejoués ici ; les archives et moteurs privés ne sont pas publiés.
 
@@ -27,6 +27,7 @@ La confrontation rétrograde n'est pas présumée supérieure : le moteur direct
 - **P contre NP :** classes de résidus affines, décomposition structurelle, SAT, expériences de Tseitin et de parité, réfutation d'invariants candidats. Voir [Résultats et limites](evidence.md) pour l'identité du rang. Le problème général reste ouvert.
 - **Collatz :** élimination finie de classes de résidus, expériences de collisions et de descente, suites associées. Un résultat historique à profondeur 20 rapporte environ 97,39 % d'élimination dans la classification testée ; ce n'est pas une preuve de convergence.
 - **LeftToSolve :** les travaux historiques comprennent A262922, A182560, A351871 et A269304, la vérification formelle et l'analyse exploratoire de suites. Le statut des contributions et de leur acceptation doit être vérifié auprès du projet d'origine avant de revendiquer une validation externe.
+- **Résultats de la nuit du 27–28 décembre vérifiés dans les sorties techniques originales :** Collatz, 2 114 classes concordantes à profondeur 16, deux hypothèses réfutées, quatre classes à profondeur 8 avec certificats Lean compilés valables réutilisés sous Windows ; A269304, 6/6 sous-résultats et cinq moteurs sans Qwen avec accès à l'énoncé depuis le cache MCP. Accès direct à l'API LeftToSolve confirmé séparément le 28 au matin. [Détail des preuves, domaines et limites](evidence.md#nuit-du-27-au-28-décembre-2026--certificats-lean-et-lefttosolve).
 - **Cycle 617 :** le vérificateur historique rapporte 960 réponses à des instances de tâches, 300 classes de base disjointes et des contrôles de régression et d'intégrité par rapport au cycle 615. Le transfert est conditionnel ; le solveur seul peut être plus rapide.
 - **MathLab V0.20 :** le nombre d'appels aux filtres est passé, selon les résultats rapportés, de 1 044 à 797 en théorie des nombres, de 464 à 437 en théorie des graphes et de 9 à 9 en SAT, sans divergence rapportée dans les exclusions. Aucun avantage universel du transfert n'en découle.
 
@@ -58,7 +59,7 @@ Les recherches sur les ressources distinguent la réutilisation exacte, la séle
 
 ## 5. Feuille de route pour la reproductibilité
 
-1. Retrouver les protocoles versionnés, manifestes et certificats originaux.
+1. Conserver les sorties originales retrouvées des 27–28 décembre et compléter les protocoles versionnés, manifestes et fichiers Lean/objets compilés à rejouer.
 2. Distinguer démonstrations, observations computationnelles finies, hypothèses réfutées et questions ouvertes.
 3. Rejouer les méthodes de référence indépendantes et les tests sur données réservées ; rapporter les échecs et les coûts totaux.
 4. Vérifier les contributions auprès des projets d'origine et les licences des tiers.
