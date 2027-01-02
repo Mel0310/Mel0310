@@ -6,6 +6,10 @@ Recherche indépendante dirigée par Melvin Michiels, avec assistance d'outils I
 
 Ce dossier distingue les objectifs, mécanismes implémentés, observations historiques et résultats reproductibles. Il ne distribue pas les moteurs privés.
 
+## Positionnement dans la littérature scientifique
+
+[Chronologie comparative, schémas, différences méthodologiques et hypothèses testables](scientific-positioning.fr.md) · [English version](scientific-positioning.md). Douze repères de 1979 à 2025, comparaison avec les architectures cognitives, le métaraisonnement, SATzilla et les systèmes hybrides récents ; distinction entre antécédents, originalité potentielle et résultats à reproduire.
+
 ## Axe central : autonomie cognitive bornée
 
 [Autonomie cognitive : capacités, chronologie et limites](bounded-autonomy.fr.md) — sélection de moteurs, apprentissage stratégique, reprise différée, composition et réutilisation de méthodes ; rapports L17.4/L17.5 du 1er janvier et échec global de validation L17.5 conservé.
