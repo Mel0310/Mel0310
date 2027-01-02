@@ -8,6 +8,16 @@ Bilan du 2 janvier 2027 · Recherche expérimentale indépendante · Nom de trav
 
 ÆONLUCIRIS aide à **vérifier et protéger des documents sur son ordinateur**. Son objectif est de permettre à chacun de repérer une modification, d’en garder une trace et de protéger une copie sans devoir maîtriser la cryptographie. D’après le guide 1.0 RC5, l’analyse reste locale.
 
+## Identité visuelle
+
+<p align="center">
+  <img src="assets/AEONLUCIRIS_Logo_Anime.gif" width="256" alt="Animation ÆONLUCIRIS : les huit nœuds, l'œil et le bouclier se forment, puis la devise apparaît." />
+</p>
+
+**Protéger. Préserver. Relier.** — L'animation symbolise la protection, la continuité et la coopération. Elle ne représente pas une mesure ou une certification de sécurité.
+
+[Animation originale MP4 (9,4 secondes, sans son)](assets/AEONLUCIRIS_Logo_Anime.mp4) · [Emblème statique PNG](assets/AEONLUCIRIS_Bouclier.png) · [Emblème vectoriel SVG](assets/AEONLUCIRIS_Bouclier.svg)
+
 ## Guide pratique
 
 <details open>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">ÆONLUCIRIS — emblème et bouclier</title>
+  <desc id="desc">Huit nœuds de coopération sur deux orbites concentriques, un œil elliptique et un véritable bouclier au centre.</desc>
+  <defs>
+    <linearGradient id="arc" x1="54" y1="66" x2="458" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#285b89"/><stop offset=".38" stop-color="#169ba9"/><stop offset=".72" stop-color="#4f6da9"/><stop offset="1" stop-color="#8869b8"/>
+    </linearGradient>
+    <linearGradient id="light" x1="106" y1="94" x2="407" y2="419" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a8e7f2"/><stop offset=".45" stop-color="#4781a9"/><stop offset="1" stop-color="#bea8f0"/>
+    </linearGradient>
+    <linearGradient id="iris" x1="102" y1="183" x2="410" y2="329" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#15375d"/><stop offset=".32" stop-color="#256f91"/><stop offset=".52" stop-color="#254969"/><stop offset=".8" stop-color="#464b86"/><stop offset="1" stop-color="#49356d"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="102" y1="183" x2="410" y2="329" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#89e0e9"/><stop offset=".33" stop-color="#f0fcff"/><stop offset=".56" stop-color="#88cde2"/><stop offset="1" stop-color="#b8a0ed"/>
+    </linearGradient>
+    <linearGradient id="shield_edge" x1="222" y1="207" x2="291" y2="304" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ecffff"/><stop offset=".27" stop-color="#8bdde7"/><stop offset=".6" stop-color="#bfd0ef"/><stop offset="1" stop-color="#9a7ce0"/>
+    </linearGradient>
+    <linearGradient id="shield_left" x1="223" y1="229" x2="256" y2="298" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#278e9a"/><stop offset=".58" stop-color="#225476"/><stop offset="1" stop-color="#132947"/>
+    </linearGradient>
+    <linearGradient id="shield_right" x1="256" y1="218" x2="290" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#253b68"/><stop offset=".65" stop-color="#384984"/><stop offset="1" stop-color="#6857a1"/>
+    </linearGradient>
+    <radialGradient id="node" cx=".35" cy=".29" r=".75">
+      <stop offset="0" stop-color="#e6ffff"/><stop offset=".38" stop-color="#73e0e7"/><stop offset="1" stop-color="#1b718f"/>
+    </radialGradient>
+    <radialGradient id="node_v" cx=".35" cy=".29" r=".75">
+      <stop offset="0" stop-color="#f4efff"/><stop offset=".35" stop-color="#c1b2f6"/><stop offset="1" stop-color="#6b4ba1"/>
+    </radialGradient>
+    <path id="shield" d="M256 207 Q269 219 291 223 L291 250 C291 275 277 294 256 306 C235 294 221 275 221 250 L221 223 Q243 219 256 207Z"/>
+    <clipPath id="shield_clip"><use href="#shield"/></clipPath>
+  </defs>
+  <!-- Fine, open orbital framework and eight mutual links. -->
+  <g stroke-linecap="round">
+    <circle cx="256" cy="256" r="200" stroke="#1b4264" stroke-width="4.4"/>
+    <circle cx="256" cy="256" r="200" stroke="url(#arc)" stroke-width="2.7"/>
+    <circle cx="256" cy="256" r="157" stroke="url(#arc)" stroke-width="2.4" opacity=".85"/>
+    <circle cx="256" cy="256" r="197.2" stroke="url(#light)" stroke-width=".8" opacity=".8"/>
+    <g stroke="url(#arc)" stroke-width="1.7" opacity=".71">
+      <path d="M256 56V198M256 314V456M56 256H198M314 256H456"/>
+      <path d="M114.579 114.579 214.988 214.988M297.012 297.012 397.421 397.421M397.421 114.579 297.012 214.988M214.988 297.012 114.579 397.421"/>
+    </g>
+    <!-- Small interface ticks at the four principal axes. -->
+    <g stroke="url(#light)" stroke-width="1.5" opacity=".9">
+      <path d="M249 99H263M249 413H263M99 249V263M413 249V263"/>
+    </g>
+  </g>
+  <!-- Eight network nodes, equal scale; no node has privileged geometry. -->
+  <g stroke="#1d3d60" stroke-width="2.1">
+    <g transform="translate(256 56)"><circle r="12" fill="#d9e8ef"/><circle r="8.5" fill="#edf8fa" stroke="url(#arc)" stroke-width="1.5"/><circle r="5.2" fill="url(#node)" stroke="none"/></g>
+    <g transform="translate(397.421 114.579)"><circle r="12" fill="#d9e8ef"/><circle r="8.5" fill="#edf8fa" stroke="url(#arc)" stroke-width="1.5"/><circle r="5.2" fill="url(#node)" stroke="none"/></g>
+    <g transform="translate(456 256)"><circle r="12" fill="#d9e8ef"/><circle r="8.5" fill="#edf8fa" stroke="url(#arc)" stroke-width="1.5"/><circle r="5.2" fill="url(#node)" stroke="none"/></g>
+    <g transform="translate(397.421 397.421)"><circle r="12" fill="#d9e8ef"/><circle r="8.5" fill="#edf8fa" stroke="url(#arc)" stroke-width="1.5"/><circle r="5.2" fill="url(#node_v)" stroke="none"/></g>
+    <g transform="translate(256 456)"><circle r="12" fill="#d9e8ef"/><circle r="8.5" fill="#edf8fa" stroke="url(#arc)" stroke-width="1.5"/><circle r="5.2" fill="url(#node_v)" stroke="none"/></g>
+    <g transform="translate(114.579 397.421)"><circle r="12" fill="#d9e8ef"/><circle r="8.5" fill="#edf8fa" stroke="url(#arc)" stroke-width="1.5"/><circle r="5.2" fill="url(#node_v)" stroke="none"/></g>
+    <g transform="translate(56 256)"><circle r="12" fill="#d9e8ef"/><circle r="8.5" fill="#edf8fa" stroke="url(#arc)" stroke-width="1.5"/><circle r="5.2" fill="url(#node)" stroke="none"/></g>
+    <g transform="translate(114.579 114.579)"><circle r="12" fill="#d9e8ef"/><circle r="8.5" fill="#edf8fa" stroke="url(#arc)" stroke-width="1.5"/><circle r="5.2" fill="url(#node)" stroke="none"/></g>
+  </g>
+  <!-- The eye is a true ellipse, faithful to the original sketch. -->
+  <ellipse cx="256" cy="256" rx="153" ry="73" stroke="url(#iris)" stroke-width="7.5"/>
+  <ellipse cx="256" cy="256" rx="153" ry="73" stroke="url(#shine)" stroke-width="2.0"/>
+  <circle cx="256" cy="256" r="58" stroke="#203b5c" stroke-width="6.3"/>
+  <circle cx="256" cy="256" r="58" stroke="url(#shine)" stroke-width="1.85"/>
+  <circle cx="256" cy="256" r="52" stroke="url(#arc)" stroke-width="1.25" opacity=".77"/>
+  <!-- A curved heraldic shield: peaked crest, shoulders, curved sides and unmistakable pointed base. -->
+  <use href="#shield" fill="#183451" stroke="#183451" stroke-width="5.1" stroke-linejoin="round"/>
+  <g clip-path="url(#shield_clip)">
+    <path d="M215 201H256V313H215Z" fill="url(#shield_left)"/>
+    <path d="M256 201H298V313H256Z" fill="url(#shield_right)"/>
+    <path d="M221 224 256 251 256 207Z" fill="#b9f1f0" opacity=".28"/>
+    <path d="M291 223 256 251 256 207Z" fill="#b4c6ff" opacity=".18"/>
+    <path d="M221 251 256 251 256 306Z" fill="#82d8e6" opacity=".11"/>
+    <path d="M291 251 256 251 256 306Z" fill="#c6a9f3" opacity=".12"/>
+    <path d="M256 211V304" stroke="#dcf6ff" stroke-width="1.0" opacity=".5"/>
+    <path d="M226 230 256 251 286 230" stroke="#bbd9ed" stroke-width=".9" opacity=".32"/>
+  </g>
+  <use href="#shield" stroke="url(#shield_edge)" stroke-width="2.65" stroke-linejoin="round"/>
+  <path d="M256 216 Q270 225 284 228 V250 C284 271 273 287 256 298 C239 287 228 271 228 250 V228 Q242 225 256 216Z" stroke="#e0f6ff" stroke-width=".85" stroke-opacity=".48"/>
+</svg>

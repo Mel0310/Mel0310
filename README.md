@@ -141,6 +141,8 @@ Aucune résolution générale de P contre NP ou de Collatz, intelligence génér
 
 [![ÆONLUCIRIS](research/aeonluciris/aeonluciris.gif)](research/aeonluciris/README.md)
 
+**Protéger. Préserver. Relier.** — [Voir la nouvelle animation et les versions du logo](research/aeonluciris/README.md#identité-visuelle) · [Vidéo MP4 (9,4 s)](research/aeonluciris/assets/AEONLUCIRIS_Logo_Anime.mp4).
+
 [Guide et interface](research/aeonluciris/README.md) · [Carnet d’expériences](research/aeonluciris/essais.md) · [Résultats S11](research/aeonluciris/README.md#aeonwatch-s11) · [Télécharger la version HTML (ZIP)](https://raw.githubusercontent.com/Mel0310/Mel0310/main/research/aeonluciris/guide-html.zip)
 
 **2 janvier 2027** — NR01 a retrouvé 94 fichiers identiques. S11 a réussi 13 contrôles sous Windows et Linux. Les simulations ne constituent pas une certification de sécurité.

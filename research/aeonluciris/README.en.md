@@ -6,6 +6,16 @@ Research update: January 2, 2027. Provisional project name.
 
 ÆONLUCIRIS helps people check and protect documents on their own computer. The goal is to make it easy to spot changes, keep a record and encrypt a copy without specialist knowledge.
 
+## Visual identity
+
+<p align="center">
+  <img src="assets/AEONLUCIRIS_Logo_Anime.gif" width="256" alt="ÆONLUCIRIS animation: eight nodes, an eye and a shield assemble, then the motto appears." />
+</p>
+
+**Protect. Preserve. Connect.** — The animation symbolizes protection, continuity and cooperation. It does not represent a security measurement or certification.
+
+[Original MP4 animation (9.4 seconds, silent; French text)](assets/AEONLUCIRIS_Logo_Anime.mp4) · [Static PNG emblem](assets/AEONLUCIRIS_Bouclier.png) · [Vector SVG emblem](assets/AEONLUCIRIS_Bouclier.svg)
+
 ## Start here
 
 ![Windows launcher with AeonCrypt and AeonVault available](lanceur.webp)
