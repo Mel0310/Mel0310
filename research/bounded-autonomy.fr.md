@@ -8,10 +8,10 @@ L'autonomie d'un système ne se réduit ni à l'indépendance de ses application
 
 | Dimension | Exemple | État des preuves |
 |---|---|---|
-| Exécution locale | Résoudre un problème sans solliciter un LLM | Essais bornés rapportés |
+| Exécution locale | Résoudre un problème sans solliciter un LLM | Sorties Windows 27–28 décembre : A269304 6/6, cinq moteurs, Qwen inactif ; essais Linux distincts |
 | Décision et planification | Choisir les moteurs et méthodes selon le but et les limites | Essais de coordination et sélection adaptative |
 | Métacognition | Détecter un échec, distinguer une difficulté technique d'un problème scientifique ouvert | Essais MERA |
-| Composition et apprentissage | Composer des méthodes existantes, vérifier puis réutiliser une configuration | Essais L17.5, validation globale négative |
+| Composition et apprentissage | Composer des méthodes existantes, vérifier puis réutiliser une configuration | Réutilisation de certificats Lean (4/4) documentée ; composition L17.5 fonctionnelle sur deux équations, validation globale négative |
 | Recherche différée | Reprendre un problème mémorisé lors d'un cycle ultérieur | IRIS28.3 et L17.4, essais isolés |
 | Coopération | Transférer des pistes, réfutations et résultats entre IRIS, MathLab et OBSCURA | Tests de transport et boucle scientifique isolés |
 | Formation indépendante d'objectifs, croissance autonome, auto-modification et fonctionnement continu | Déterminer seul de nouveaux objectifs et transformer durablement son propre fonctionnement | Non démontrés |
@@ -43,6 +43,7 @@ Rapports historiques retrouvés, non nouvelle réplication indépendante.
 - Transfert MathLab V0.20 : appels aux filtres 1 044 à 797 en théorie des nombres, 464 à 437 en graphes, 9 à 9 en SAT ; dix scripts de validation rapportés, sans divergence d'exclusion sur ce banc borné.
 - 51C67 : 72 instances d'apprentissage et 72 de test, aucun chevauchement canonique, 72/72 contrôles de confrontation appris ; sélection adaptative affine-hybride. MPE/MEE non sélectionnés automatiquement à ce stade.
 - Rapport original IRIS28.3 : exploration différée reprenant les problèmes ouverts mémorisés au cycle de recherche suivant, processus isolé avec délai, budget et fichier d'arrêt ; aucune promotion. LeftToSolve repris uniquement si recherche mémorisée. Comparaison des stratégies directe/inverse et composition moteur d'équations historique/MERA. Copies Linux isolées, Lean 4.37.1, aucun LLM ; 50/50 nouveaux essais réels après correction d'une assertion d'affichage. Queue50F1 persistante non installée ; compression et mutualisation de la boucle encore à raccorder.
+- Nuit des 27–28 décembre, rapports techniques originaux relus le 2 janvier : IRIS52 52.9 traite A269304 à partir du cache MCP LeftToSolve et du patrimoine (6/6 sous-résultats, cinq moteurs, Qwen inactif) et réutilise quatre certificats Lean valables de profondeur 8 lors d'une demande Collatz. L'accord à profondeur 16 (2 114 classes) et les deux hypothèses réfutées constituent des vérifications bornées distinctes. Le 28 au matin, l'accès direct à GitHub et à l'API LeftToSolve est confirmé séparément. Ces traces Windows sont indépendantes du rapport Linux IRIS28.3, dont la version et la couverture diffèrent. [Détails et limites](evidence.md#nuit-du-27-au-28-décembre-2026--certificats-lean-et-lefttosolve).
 - R26.18.1, exercice synthétique Lucioles : huit calculs initiaux, cinq réutilisés et trois recalculés après correction, huit réutilisés en transfert ; contexte B bloqué si nécessaire.
 
 Distinguer le choix adaptatif de méthode, la planification bornée, la réutilisation de mémoire et l'exploration différée de la formation autonome d'objectifs, d'un fonctionnement continu sans surveillance, d'une intelligence générale ou de l'auto-modification. Ces derniers ne sont pas établis. Rejouer sur tâches inédites avec références fixes, empreintes, traces d'exécution réelles, conditions d'arrêt et coûts. Aucun historique privé publié.
