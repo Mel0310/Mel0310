@@ -25,6 +25,8 @@ This is a conceptual milestone linking mathematical research to local AI design 
 December 22: Personal AI V0.3–V0.10 development on Windows, Matrix interface, V0.7 MathLab research, V0.9 local endpoint 127.0.0.1:8765 and Ollama Qwen3:8b planned; actual first execution date unresolved.
 December 23, 17:54 UTC: prior conversation describes first local V11 launch with Matrix, Ollama and MathLab. At 20:27 UTC a local MathLab–Z3–Lean chain was reported validated (ID 13, Lean compilation exit code 0). Original logs needed; do not generalize to later Windows installations.
 December 25: real Windows benchmark reported 2/10 answers, eight blocked; later prompt changes exposed transport and routing issues. December 27: C5 reported 319/319 controls, zero model calls, 37/37 language/interface checks. These are different bounded benchmarks, not general intelligence evidence.
+Night of December 27–28: original Windows reports inspected on January 2 document four valid compiled Lean 4.37.1 certificates reused for depth-8 classes, agreement of 2,114 parity words and affine classes at depth 16, and a working IRIS52 52.9 cached LeftToSolve A269304 workflow with 6/6 sub-results, five engines and no Qwen in one trace. Direct GitHub and LeftToSolve API responses were separately observed in a terminal log on December 28 at 09:53 Belgian time. These bounded operational tests do not establish automatic certification of every new hypothesis or uninterrupted functionality in later versions. [Details and scope](evidence.md#nuit-du-27-au-28-décembre-2026--certificats-lean-et-lefttosolve).
+
 December 28: cumulative V6 local Personal AI, OBSCURA and MathLab reported on ports 8765, 8766, 8767 respectively.
 
 ## Interpretation
