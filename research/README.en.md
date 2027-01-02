@@ -50,4 +50,4 @@ English: This portfolio documents an experimental research programme, separating
 
 ## ÆONLUCIRIS — Digital protection research
 
-January 2, 2027 — [Research overview and experimental results](aeonluciris/README.en.md). Document integrity, cryptographic agility, usability and resilience. Experimental findings are not security certification.
+[Read the project guide](aeonluciris/README.en.md) · [S11 results](aeonluciris/README.en.md#does-older-evidence-help) — 13 checks passed on Windows and Linux. Simulated results only.

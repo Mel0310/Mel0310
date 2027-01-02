@@ -115,4 +115,8 @@ Aucune résolution générale de P contre NP ou de Collatz, intelligence génér
 
 [Voir le contrat fictif comparé côte à côte](research/aeonluciris/README.md) et découvrir comment ÆONLUCIRIS aide à repérer les changements, à suivre les versions et à chiffrer une copie sur son ordinateur.
 
-**2 janvier 2027** — [Découvrir les recherches et résultats](research/aeonluciris/README.md) · [Document HTML à consulter localement](research/aeonluciris/index.html). Cryptographie expérimentale, intégrité documentaire, ergonomie et résilience. NR01 : 94 fichiers identiques ; S10.1 : 10 contrôles Windows. Les simulations ne constituent pas une certification de sécurité.
+[![ÆONLUCIRIS](research/aeonluciris/aeonluciris.gif)](research/aeonluciris/README.md)
+
+[Guide et interface](research/aeonluciris/README.md) · [Carnet d’expériences](research/aeonluciris/essais.md) · [Résultats S11](research/aeonluciris/README.md#aeonwatch-s11) · [Télécharger la version HTML (ZIP)](https://raw.githubusercontent.com/Mel0310/Mel0310/main/research/aeonluciris/guide-html.zip)
+
+**2 janvier 2027** — NR01 a retrouvé 94 fichiers identiques. S11 a réussi 13 contrôles sous Windows et Linux. Les simulations ne constituent pas une certification de sécurité.

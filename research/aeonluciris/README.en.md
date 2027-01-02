@@ -1,8 +1,16 @@
 # ÆONLUCIRIS — Digital protection and resilience
 
+![Animated Æ shield](aeonluciris.gif)
+
 Research update: January 2, 2027. Provisional project name.
 
 ÆONLUCIRIS helps people check and protect documents on their own computer. The goal is to make it easy to spot changes, keep a record and encrypt a copy without specialist knowledge.
+
+## Start here
+
+![Windows launcher with AeonCrypt and AeonVault available](lanceur.webp)
+
+Choose **AeonVault → Comparer → Exemple** to try the fictional contract. Choose **AeonCrypt** to encrypt a copy. The original remains readable. Test restoration separately before relying on the copy.
 
 ## What changed in the contract?
 
@@ -26,10 +34,18 @@ This experimental research investigates document integrity, recovery, cryptograp
 | A06–A14-F | Local typing and correction exercises | No biometric validation |
 | NR01 | 94 matching file hashes, 79 syntactically valid scripts, 960 matching S09/S10 replays on Windows | Not a complete functional replay |
 | S10.1 | 10 successful checks, eight policies, 2,400 simulated trajectories | No real-world security probability |
-| S11 | Contextual historical memory reactivation | Proposed, not executed |
+| S11 | 13 checks passed on Windows and Linux | No net change in simulated confidentiality |
+
+## Does older evidence help?
+
+S11 retains eight policies and compares a 36-month window with a variant that gives corroborated older evidence 20% weight. Both have a budget of 43 renewals over 516 months. Across 11 scenarios with 300 trajectories each, 403 schedules changed. One simulated confidentiality win and one loss left both policies at 70.27%. Simulated integrity was 80.91% and 81.09%, respectively. These experiments do not establish a general advantage.
+
+All 64 historical rows and 48 paired comparisons matched S10.1. Windows and Linux produced identical results. [Scenario data](s11.json) · [Further experiments in French](essais.md)
+
+### Earlier S10.1 results on eight scenarios
 
 The simulated 12-month memory window achieved 71.08% confidentiality versus 70.83% without memory. No general statistical superiority was established. The 18-month policy uses 28 renewals rather than 43.
 
-[French documentation](README.md) · [HTML overview (French)](index.html)
+[French documentation](README.md) · [Offline French HTML (ZIP)](https://raw.githubusercontent.com/Mel0310/Mel0310/main/research/aeonluciris/guide-html.zip)
 
 No certified security product or new cryptographic primitive is claimed. Private archives, individual data and secrets are excluded. Actual integration with IRIS1414 and MathLab remains pending.

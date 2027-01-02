@@ -1,8 +1,23 @@
 # ÆONLUCIRIS — Protection et résilience numériques
 
+![Bouclier Æ animé · Comparer, vérifier, protéger](aeonluciris.gif)
+
+[English](README.en.md) · [Guide pratique](#guide-pratique) · [Expériences](#questions-de-recherche) · [Bilan S11](#aeonwatch-s11) · [Télécharger le HTML autonome (ZIP)](https://raw.githubusercontent.com/Mel0310/Mel0310/main/research/aeonluciris/guide-html.zip)
+
 Bilan du 2 janvier 2027 · Recherche expérimentale indépendante · Nom de travail provisoire.
 
 ÆONLUCIRIS aide à **vérifier et protéger des documents sur son ordinateur**. Son objectif est de permettre à chacun de repérer une modification, d’en garder une trace et de protéger une copie sans devoir maîtriser la cryptographie. D’après le guide 1.0 RC5, l’analyse reste locale.
+
+## Guide pratique
+
+<details open>
+<summary>Le lanceur sur Windows · version 1.0 RC5</summary>
+
+![Lanceur ÆONLUCIRIS avec AeonCrypt et AeonVault accessibles. Trois autres modules sont en préparation.](lanceur.webp)
+
+</details>
+
+**Par où commencer ?** Ouvrez **AeonVault → Comparer → Exemple** pour essayer le contrat fictif sans utiliser de document personnel. Pour créer directement une copie protégée, ouvrez **AeonCrypt**.
 
 ## Que s’est-il passé entre les deux contrats ?
 
@@ -29,6 +44,15 @@ Le logiciel compte **deux modifications, un ajout et une suppression**. Il compa
 
 Le guide présente **AeonVault et AeonCrypt** comme utilisables dans le lanceur RC5. AeonWatch, AeonCivic et AeonGate y figurent encore à l’état de projets.
 
+### Comment relire un dossier plusieurs mois plus tard ?
+
+1. **Conserver une référence.** Enregistrez une observation du fichier reçu. Elle réunit son empreinte SHA-256, sa taille et sa date. Pour suivre un ensemble de documents, créez un scellé et conservez séparément le dernier scellé de confiance et la clé publique.
+2. **Vérifier la nouvelle version.** Dans l’essai J02, le montant a changé alors que le nom, la taille et la date de modification étaient identiques. L’empreinte a révélé un écart. La comparaison du texte a permis de lire le changement.
+3. **Séparer les faits des suppositions.** Un nom d’auteur dans un document peut être modifié. Une trace de fichier sur une clé USB peut ne concerner qu’un homonyme. La date du scellé dépend de l’horloge locale. Le rapport doit préciser ce qui reste indéterminé.
+4. **Vérifier la restauration.** Le coffre laisse l’original lisible à son emplacement. Restaurez la copie dans un autre dossier et comparez les empreintes. Gardez le mot de passe séparément. Relisez tout rapport HTML avant partage, car il peut contenir des passages du document en clair.
+
+*Source de la présentation du logiciel — Guide d’ÆONLUCIRIS, pages 1 à 5 et 10 à 15. Le mode expert maintient l’accès aux anciens formats.*
+
 ## Questions de recherche
 
 Comment protéger des documents, détecter leurs modifications et conserver leur lisibilité malgré les évolutions technologiques ? Les recherches combinent cryptographie standard, récupération, temporalité, ergonomie et veille défensive. Elles prolongent la méthodologie IRIS1414 : confronter les stratégies, mesurer leurs coûts et conserver les réfutations.
@@ -41,12 +65,36 @@ Comment protéger des documents, détecter leurs modifications et conserver leur
 | A06–A14-F | Exercices locaux de frappe, posture et corrections | Pas de validation biométrique ni de clé dérivée des frappes |
 | NR01 | 94 empreintes identiques, 79 scripts syntaxiquement valides, 960 rejeux S09/S10 identiques sous Windows | Pas de rejeu fonctionnel intégral |
 | S10.1 | 10 contrôles réussis, huit stratégies sur 2 400 trajectoires de 516 mois | Simulation, pas de probabilité réelle de sécurité |
-| S11 | Réactivation contextuelle historique proposée | Non exécutée |
+| S11 | 13 contrôles réussis sous Windows et Linux · 403 calendriers différents sur 3 300 | Bilan net nul sur la confidentialité simulée |
 
 S10.1 compare des stratégies de renouvellement sur des risques artificiels. La fenêtre de 12 mois obtient 71,08 % de confidentialité simulée contre 70,83 % sans mémoire ; aucune supériorité statistique générale n'est établie. La stratégie de 18 mois utilise 28 renouvellements contre 43 pour les autres, avec un compromis différent.
 
-## Démonstration
-[Document HTML de synthèse](index.html) — à télécharger et ouvrir localement si GitHub affiche le code source.
+## AeonWatch S11
+
+**Réutiliser d’anciennes observations aide-t-il à choisir quand renouveler une protection ?** Pour isoler cet effet, deux stratégies prennent les mêmes décisions à partir des 36 derniers mois audités, sauf que la seconde peut réintroduire des observations plus anciennes. Les résultats d’audit arrivent avec trois mois de retard.
+
+- **Témoin** — pour un même contexte, si a observations sur b indiquent un risque élevé, le score vaut (a + 1) / (b + 2).
+- **Réactivation** — le score combine 80 % du score récent et 20 % du score ancien si au moins quatre observations récentes incluent deux alertes ou plus, si le score récent atteint 0,5 et si huit observations anciennes au moins sont disponibles. Sinon le score récent suffit.
+- **Décision** — à partir de six mois, un score de 0,65 peut avancer le renouvellement si les signaux le permettent. À douze mois, il est demandé automatiquement. Le budget autorise au maximum 43 renouvellements en 516 mois.
+
+Les huit stratégies antérieures et ces deux variantes parcourent les mêmes 11 scénarios, avec 300 trajectoires par scénario. Les trois nouveaux cas simulent le retour d’une période de risque élevé, l’inversion des signaux et l’apparition tardive de bruit.
+
+| Indicateur simulé | Témoin récent | Avec réactivation |
+|---|---:|---:|
+| Confidentialité préservée | 70,27 % | 70,27 % |
+| Intégrité préservée | 80,91 % | 81,09 % |
+| Disponibilité moyenne | 86,82 % | 86,82 % |
+| Renouvellements moyens | 43 | 43 |
+
+Le calendrier change dans **403 trajectoires sur 3 300**. Sur la confidentialité, la réactivation gagne une fois lors de crises répétées et perd une fois lors d’un changement de régime. L’écart d’intégrité reste exploratoire. Les pourcentages de S10.1 portent sur huit scénarios et ceux de S11 sur onze. Les comparer directement ferait varier à la fois la méthode et les conditions du test.
+
+**Contrôle de non-régression.** Les 64 lignes et 48 comparaisons historiques de S10.1 sont reproduites à l’identique. Les bilans S11 Windows et Linux concordent sur les 110 lignes, les 66 comparaisons historiques étendues et les 11 comparaisons des nouvelles variantes. Seule la description de Python change. NR01 n’a pas été relancé dans S11.
+
+[Consulter les résultats S11 par scénario](s11.json) · [Lire les essais de stockage, de frappe et de récupération](essais.md)
+
+Ce banc simule des incidents. Il ne chiffre aucun document et ne prédit aucun délai réel de compromission. AeonWatch reste un projet séparé du lanceur RC5.
+
+## Périmètre public
 
 Les expériences ne constituent ni un produit certifié ni une nouvelle primitive cryptographique. Les archives privées, données individuelles et secrets ne sont pas publiés. Le raccordement réel à IRIS1414 et MathLab reste à valider.
 

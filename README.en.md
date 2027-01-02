@@ -160,4 +160,6 @@ La préparation de la publication d'OBSCURA a permis de retrouver et tester des 
 
 [See a side-by-side contract comparison](research/aeonluciris/README.en.md) and learn how ÆONLUCIRIS helps people track changes and encrypt a copy locally.
 
-January 2, 2027 — [Research overview and experimental results](research/aeonluciris/README.en.md). Document integrity, cryptographic agility, usability and resilience. Experimental findings are not security certification.
+[![ÆONLUCIRIS](research/aeonluciris/aeonluciris.gif)](research/aeonluciris/README.en.md)
+
+[Read the project guide](research/aeonluciris/README.en.md) · [S11 results](research/aeonluciris/README.en.md#does-older-evidence-help) — 13 checks passed on Windows and Linux. Simulated results only.

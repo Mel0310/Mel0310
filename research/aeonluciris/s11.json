@@ -1,0 +1,1962 @@
+{
+  "version": "S11",
+  "checks": {
+    "baseline": true,
+    "budget": true,
+    "bounds": true,
+    "repeat": true,
+    "prefix": true,
+    "annual": true,
+    "fixed18": true,
+    "corroboration": true,
+    "weight": true,
+    "rows": true,
+    "paired": true,
+    "coverage": true,
+    "reactivation_visible": true
+  },
+  "conforme": true,
+  "regressions": [],
+  "summary": {
+    "annual": {
+      "confidential": 0.70060606,
+      "integrity": 0.8069697,
+      "availability": 0.86829751,
+      "renewals": 43,
+      "migration_errors": 0.0430303
+    },
+    "nomemory": {
+      "confidential": 0.70333333,
+      "integrity": 0.80545455,
+      "availability": 0.86812896,
+      "renewals": 43,
+      "migration_errors": 0.04212121
+    },
+    "memory": {
+      "confidential": 0.69909091,
+      "integrity": 0.80727273,
+      "availability": 0.86815422,
+      "renewals": 43,
+      "migration_errors": 0.04242424
+    },
+    "window12": {
+      "confidential": 0.70212121,
+      "integrity": 0.81181818,
+      "availability": 0.86824818,
+      "renewals": 43,
+      "migration_errors": 0.0369697
+    },
+    "window36": {
+      "confidential": 0.70030303,
+      "integrity": 0.80818182,
+      "availability": 0.86816537,
+      "renewals": 43,
+      "migration_errors": 0.04181818
+    },
+    "decay36": {
+      "confidential": 0.70090909,
+      "integrity": 0.8069697,
+      "availability": 0.86816772,
+      "renewals": 43,
+      "migration_errors": 0.04212121
+    },
+    "adaptive": {
+      "confidential": 0.70030303,
+      "integrity": 0.81030303,
+      "availability": 0.86815304,
+      "renewals": 43,
+      "migration_errors": 0.04030303
+    },
+    "fixed18": {
+      "confidential": 0.67818182,
+      "integrity": 0.79545455,
+      "availability": 0.89576697,
+      "renewals": 28,
+      "migration_errors": 0.03212121
+    },
+    "recent36": {
+      "confidential": 0.70272727,
+      "integrity": 0.80909091,
+      "availability": 0.86815011,
+      "renewals": 43,
+      "migration_errors": 0.04060606
+    },
+    "reactivation": {
+      "confidential": 0.70272727,
+      "integrity": 0.81090909,
+      "availability": 0.86815069,
+      "renewals": 43,
+      "migration_errors": 0.04030303
+    }
+  },
+  "rows": [
+    {
+      "scenario": "stable",
+      "policy": "annual",
+      "confidential": 0.8433333333333334,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8927067183462531,
+      "renewals": 43,
+      "migration_errors": 0.04
+    },
+    {
+      "scenario": "stable",
+      "policy": "nomemory",
+      "confidential": 0.84,
+      "integrity": 0.8666666666666667,
+      "availability": 0.8927002583979328,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "stable",
+      "policy": "memory",
+      "confidential": 0.8433333333333334,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8927067183462531,
+      "renewals": 43,
+      "migration_errors": 0.04
+    },
+    {
+      "scenario": "stable",
+      "policy": "window12",
+      "confidential": 0.8433333333333334,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8927067183462531,
+      "renewals": 43,
+      "migration_errors": 0.04
+    },
+    {
+      "scenario": "stable",
+      "policy": "window36",
+      "confidential": 0.8433333333333334,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8927067183462531,
+      "renewals": 43,
+      "migration_errors": 0.04
+    },
+    {
+      "scenario": "stable",
+      "policy": "decay36",
+      "confidential": 0.8433333333333334,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8927067183462531,
+      "renewals": 43,
+      "migration_errors": 0.04
+    },
+    {
+      "scenario": "stable",
+      "policy": "adaptive",
+      "confidential": 0.8433333333333334,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8927067183462531,
+      "renewals": 43,
+      "migration_errors": 0.04
+    },
+    {
+      "scenario": "stable",
+      "policy": "fixed18",
+      "confidential": 0.84,
+      "integrity": 0.86,
+      "availability": 0.9209883720930233,
+      "renewals": 28,
+      "migration_errors": 0.04
+    },
+    {
+      "scenario": "stable",
+      "policy": "recent36",
+      "confidential": 0.8433333333333334,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8927067183462531,
+      "renewals": 43,
+      "migration_errors": 0.04
+    },
+    {
+      "scenario": "stable",
+      "policy": "reactivation",
+      "confidential": 0.8433333333333334,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8927067183462531,
+      "renewals": 43,
+      "migration_errors": 0.04
+    },
+    {
+      "scenario": "high",
+      "policy": "annual",
+      "confidential": 0.41333333333333333,
+      "integrity": 0.6466666666666666,
+      "availability": 0.8029457364341085,
+      "renewals": 43,
+      "migration_errors": 0.05333333333333334
+    },
+    {
+      "scenario": "high",
+      "policy": "nomemory",
+      "confidential": 0.42333333333333334,
+      "integrity": 0.69,
+      "availability": 0.8025,
+      "renewals": 43,
+      "migration_errors": 0.016666666666666666
+    },
+    {
+      "scenario": "high",
+      "policy": "memory",
+      "confidential": 0.4266666666666667,
+      "integrity": 0.6833333333333333,
+      "availability": 0.8025064599483204,
+      "renewals": 43,
+      "migration_errors": 0.023333333333333334
+    },
+    {
+      "scenario": "high",
+      "policy": "window12",
+      "confidential": 0.43666666666666665,
+      "integrity": 0.6866666666666666,
+      "availability": 0.8026808785529715,
+      "renewals": 43,
+      "migration_errors": 0.02
+    },
+    {
+      "scenario": "high",
+      "policy": "window36",
+      "confidential": 0.4266666666666667,
+      "integrity": 0.68,
+      "availability": 0.8025064599483204,
+      "renewals": 43,
+      "migration_errors": 0.02666666666666667
+    },
+    {
+      "scenario": "high",
+      "policy": "decay36",
+      "confidential": 0.4266666666666667,
+      "integrity": 0.6733333333333333,
+      "availability": 0.8025129198966408,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "high",
+      "policy": "adaptive",
+      "confidential": 0.4266666666666667,
+      "integrity": 0.6866666666666666,
+      "availability": 0.8025064599483204,
+      "renewals": 43,
+      "migration_errors": 0.02
+    },
+    {
+      "scenario": "high",
+      "policy": "fixed18",
+      "confidential": 0.36,
+      "integrity": 0.64,
+      "availability": 0.8282364341085271,
+      "renewals": 28,
+      "migration_errors": 0.02666666666666667
+    },
+    {
+      "scenario": "high",
+      "policy": "recent36",
+      "confidential": 0.4266666666666667,
+      "integrity": 0.6866666666666666,
+      "availability": 0.8025,
+      "renewals": 43,
+      "migration_errors": 0.02
+    },
+    {
+      "scenario": "high",
+      "policy": "reactivation",
+      "confidential": 0.4266666666666667,
+      "integrity": 0.6866666666666666,
+      "availability": 0.8025,
+      "renewals": 43,
+      "migration_errors": 0.02
+    },
+    {
+      "scenario": "shift",
+      "policy": "annual",
+      "confidential": 0.5933333333333334,
+      "integrity": 0.7566666666666667,
+      "availability": 0.8758979328165374,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "shift",
+      "policy": "nomemory",
+      "confidential": 0.5933333333333334,
+      "integrity": 0.7666666666666667,
+      "availability": 0.8756782945736434,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "shift",
+      "policy": "memory",
+      "confidential": 0.5833333333333334,
+      "integrity": 0.7533333333333333,
+      "availability": 0.8756912144702842,
+      "renewals": 43,
+      "migration_errors": 0.056666666666666664
+    },
+    {
+      "scenario": "shift",
+      "policy": "window12",
+      "confidential": 0.59,
+      "integrity": 0.7666666666666667,
+      "availability": 0.8758268733850129,
+      "renewals": 43,
+      "migration_errors": 0.043333333333333335
+    },
+    {
+      "scenario": "shift",
+      "policy": "window36",
+      "confidential": 0.5833333333333334,
+      "integrity": 0.75,
+      "availability": 0.8756912144702842,
+      "renewals": 43,
+      "migration_errors": 0.06
+    },
+    {
+      "scenario": "shift",
+      "policy": "decay36",
+      "confidential": 0.5833333333333334,
+      "integrity": 0.7533333333333333,
+      "availability": 0.8756976744186046,
+      "renewals": 43,
+      "migration_errors": 0.056666666666666664
+    },
+    {
+      "scenario": "shift",
+      "policy": "adaptive",
+      "confidential": 0.5833333333333334,
+      "integrity": 0.75,
+      "availability": 0.8756847545219638,
+      "renewals": 43,
+      "migration_errors": 0.06
+    },
+    {
+      "scenario": "shift",
+      "policy": "fixed18",
+      "confidential": 0.57,
+      "integrity": 0.74,
+      "availability": 0.9035723514211886,
+      "renewals": 28,
+      "migration_errors": 0.04
+    },
+    {
+      "scenario": "shift",
+      "policy": "recent36",
+      "confidential": 0.5866666666666667,
+      "integrity": 0.7466666666666667,
+      "availability": 0.8756847545219638,
+      "renewals": 43,
+      "migration_errors": 0.06333333333333334
+    },
+    {
+      "scenario": "shift",
+      "policy": "reactivation",
+      "confidential": 0.5833333333333334,
+      "integrity": 0.7466666666666667,
+      "availability": 0.8756847545219638,
+      "renewals": 43,
+      "migration_errors": 0.06333333333333334
+    },
+    {
+      "scenario": "bursts",
+      "policy": "annual",
+      "confidential": 0.7166666666666667,
+      "integrity": 0.84,
+      "availability": 0.8813113695090439,
+      "renewals": 43,
+      "migration_errors": 0.03666666666666667
+    },
+    {
+      "scenario": "bursts",
+      "policy": "nomemory",
+      "confidential": 0.7133333333333334,
+      "integrity": 0.8133333333333334,
+      "availability": 0.8811627906976743,
+      "renewals": 43,
+      "migration_errors": 0.05333333333333334
+    },
+    {
+      "scenario": "bursts",
+      "policy": "memory",
+      "confidential": 0.6933333333333334,
+      "integrity": 0.8233333333333334,
+      "availability": 0.8811886304909561,
+      "renewals": 43,
+      "migration_errors": 0.05333333333333334
+    },
+    {
+      "scenario": "bursts",
+      "policy": "window12",
+      "confidential": 0.7166666666666667,
+      "integrity": 0.84,
+      "availability": 0.8813113695090439,
+      "renewals": 43,
+      "migration_errors": 0.03666666666666667
+    },
+    {
+      "scenario": "bursts",
+      "policy": "window36",
+      "confidential": 0.7066666666666667,
+      "integrity": 0.8333333333333334,
+      "availability": 0.8813113695090439,
+      "renewals": 43,
+      "migration_errors": 0.043333333333333335
+    },
+    {
+      "scenario": "bursts",
+      "policy": "decay36",
+      "confidential": 0.7066666666666667,
+      "integrity": 0.8433333333333334,
+      "availability": 0.8813049095607235,
+      "renewals": 43,
+      "migration_errors": 0.03
+    },
+    {
+      "scenario": "bursts",
+      "policy": "adaptive",
+      "confidential": 0.7033333333333334,
+      "integrity": 0.8466666666666667,
+      "availability": 0.8812080103359172,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "bursts",
+      "policy": "fixed18",
+      "confidential": 0.6933333333333334,
+      "integrity": 0.82,
+      "availability": 0.9091989664082687,
+      "renewals": 28,
+      "migration_errors": 0.023333333333333334
+    },
+    {
+      "scenario": "bursts",
+      "policy": "recent36",
+      "confidential": 0.72,
+      "integrity": 0.83,
+      "availability": 0.8812015503875968,
+      "renewals": 43,
+      "migration_errors": 0.043333333333333335
+    },
+    {
+      "scenario": "bursts",
+      "policy": "reactivation",
+      "confidential": 0.7233333333333334,
+      "integrity": 0.85,
+      "availability": 0.8812015503875968,
+      "renewals": 43,
+      "migration_errors": 0.03666666666666667
+    },
+    {
+      "scenario": "noisy",
+      "policy": "annual",
+      "confidential": 0.8566666666666667,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8989470284237726,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "noisy",
+      "policy": "nomemory",
+      "confidential": 0.8533333333333334,
+      "integrity": 0.87,
+      "availability": 0.8988953488372092,
+      "renewals": 43,
+      "migration_errors": 0.05333333333333334
+    },
+    {
+      "scenario": "noisy",
+      "policy": "memory",
+      "confidential": 0.8566666666666667,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8989470284237726,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "noisy",
+      "policy": "window12",
+      "confidential": 0.8566666666666667,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8989470284237726,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "noisy",
+      "policy": "window36",
+      "confidential": 0.8566666666666667,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8989470284237726,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "noisy",
+      "policy": "decay36",
+      "confidential": 0.8566666666666667,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8989470284237726,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "noisy",
+      "policy": "adaptive",
+      "confidential": 0.8566666666666667,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8989470284237726,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "noisy",
+      "policy": "fixed18",
+      "confidential": 0.85,
+      "integrity": 0.8766666666666667,
+      "availability": 0.9274418604651163,
+      "renewals": 28,
+      "migration_errors": 0.043333333333333335
+    },
+    {
+      "scenario": "noisy",
+      "policy": "recent36",
+      "confidential": 0.8566666666666667,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8989470284237726,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "noisy",
+      "policy": "reactivation",
+      "confidential": 0.8566666666666667,
+      "integrity": 0.8733333333333333,
+      "availability": 0.8989470284237726,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "correlated",
+      "policy": "annual",
+      "confidential": 0.82,
+      "integrity": 0.91,
+      "availability": 0.8778036175710594,
+      "renewals": 43,
+      "migration_errors": 0.023333333333333334
+    },
+    {
+      "scenario": "correlated",
+      "policy": "nomemory",
+      "confidential": 0.8433333333333334,
+      "integrity": 0.9,
+      "availability": 0.8777002583979328,
+      "renewals": 43,
+      "migration_errors": 0.03
+    },
+    {
+      "scenario": "correlated",
+      "policy": "memory",
+      "confidential": 0.82,
+      "integrity": 0.91,
+      "availability": 0.8778036175710594,
+      "renewals": 43,
+      "migration_errors": 0.023333333333333334
+    },
+    {
+      "scenario": "correlated",
+      "policy": "window12",
+      "confidential": 0.82,
+      "integrity": 0.91,
+      "availability": 0.8778036175710594,
+      "renewals": 43,
+      "migration_errors": 0.023333333333333334
+    },
+    {
+      "scenario": "correlated",
+      "policy": "window36",
+      "confidential": 0.82,
+      "integrity": 0.91,
+      "availability": 0.8778036175710594,
+      "renewals": 43,
+      "migration_errors": 0.023333333333333334
+    },
+    {
+      "scenario": "correlated",
+      "policy": "decay36",
+      "confidential": 0.82,
+      "integrity": 0.91,
+      "availability": 0.8778036175710594,
+      "renewals": 43,
+      "migration_errors": 0.023333333333333334
+    },
+    {
+      "scenario": "correlated",
+      "policy": "adaptive",
+      "confidential": 0.82,
+      "integrity": 0.91,
+      "availability": 0.8778036175710594,
+      "renewals": 43,
+      "migration_errors": 0.023333333333333334
+    },
+    {
+      "scenario": "correlated",
+      "policy": "fixed18",
+      "confidential": 0.8166666666666667,
+      "integrity": 0.89,
+      "availability": 0.9056136950904393,
+      "renewals": 28,
+      "migration_errors": 0.02
+    },
+    {
+      "scenario": "correlated",
+      "policy": "recent36",
+      "confidential": 0.82,
+      "integrity": 0.91,
+      "availability": 0.8778036175710594,
+      "renewals": 43,
+      "migration_errors": 0.023333333333333334
+    },
+    {
+      "scenario": "correlated",
+      "policy": "reactivation",
+      "confidential": 0.82,
+      "integrity": 0.91,
+      "availability": 0.8778036175710594,
+      "renewals": 43,
+      "migration_errors": 0.023333333333333334
+    },
+    {
+      "scenario": "reverse",
+      "policy": "annual",
+      "confidential": 0.6233333333333333,
+      "integrity": 0.7566666666666667,
+      "availability": 0.8295284237726098,
+      "renewals": 43,
+      "migration_errors": 0.043333333333333335
+    },
+    {
+      "scenario": "reverse",
+      "policy": "nomemory",
+      "confidential": 0.61,
+      "integrity": 0.75,
+      "availability": 0.8292958656330749,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "reverse",
+      "policy": "memory",
+      "confidential": 0.6133333333333333,
+      "integrity": 0.75,
+      "availability": 0.8293087855297158,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "reverse",
+      "policy": "window12",
+      "confidential": 0.6166666666666667,
+      "integrity": 0.76,
+      "availability": 0.8294315245478036,
+      "renewals": 43,
+      "migration_errors": 0.043333333333333335
+    },
+    {
+      "scenario": "reverse",
+      "policy": "window36",
+      "confidential": 0.6133333333333333,
+      "integrity": 0.75,
+      "availability": 0.8293087855297158,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "reverse",
+      "policy": "decay36",
+      "confidential": 0.62,
+      "integrity": 0.7533333333333333,
+      "availability": 0.8293087855297158,
+      "renewals": 43,
+      "migration_errors": 0.04666666666666667
+    },
+    {
+      "scenario": "reverse",
+      "policy": "adaptive",
+      "confidential": 0.61,
+      "integrity": 0.75,
+      "availability": 0.8293087855297158,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "reverse",
+      "policy": "fixed18",
+      "confidential": 0.61,
+      "integrity": 0.7633333333333333,
+      "availability": 0.8557751937984496,
+      "renewals": 28,
+      "migration_errors": 0.03
+    },
+    {
+      "scenario": "reverse",
+      "policy": "recent36",
+      "confidential": 0.61,
+      "integrity": 0.75,
+      "availability": 0.8292958656330749,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "reverse",
+      "policy": "reactivation",
+      "confidential": 0.61,
+      "integrity": 0.75,
+      "availability": 0.8292958656330749,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "late",
+      "policy": "annual",
+      "confidential": 0.8,
+      "integrity": 0.8466666666666667,
+      "availability": 0.8924612403100775,
+      "renewals": 43,
+      "migration_errors": 0.05333333333333334
+    },
+    {
+      "scenario": "late",
+      "policy": "nomemory",
+      "confidential": 0.79,
+      "integrity": 0.83,
+      "availability": 0.8923837209302325,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "late",
+      "policy": "memory",
+      "confidential": 0.7933333333333333,
+      "integrity": 0.8333333333333334,
+      "availability": 0.8923966408268733,
+      "renewals": 43,
+      "migration_errors": 0.056666666666666664
+    },
+    {
+      "scenario": "late",
+      "policy": "window12",
+      "confidential": 0.8066666666666666,
+      "integrity": 0.84,
+      "availability": 0.8924483204134367,
+      "renewals": 43,
+      "migration_errors": 0.056666666666666664
+    },
+    {
+      "scenario": "late",
+      "policy": "window36",
+      "confidential": 0.7966666666666666,
+      "integrity": 0.84,
+      "availability": 0.8923966408268733,
+      "renewals": 43,
+      "migration_errors": 0.05333333333333334
+    },
+    {
+      "scenario": "late",
+      "policy": "decay36",
+      "confidential": 0.7966666666666666,
+      "integrity": 0.8366666666666667,
+      "availability": 0.8923966408268733,
+      "renewals": 43,
+      "migration_errors": 0.056666666666666664
+    },
+    {
+      "scenario": "late",
+      "policy": "adaptive",
+      "confidential": 0.8,
+      "integrity": 0.8366666666666667,
+      "availability": 0.8923966408268733,
+      "renewals": 43,
+      "migration_errors": 0.05333333333333334
+    },
+    {
+      "scenario": "late",
+      "policy": "fixed18",
+      "confidential": 0.7933333333333333,
+      "integrity": 0.82,
+      "availability": 0.9206847545219639,
+      "renewals": 28,
+      "migration_errors": 0.05333333333333334
+    },
+    {
+      "scenario": "late",
+      "policy": "recent36",
+      "confidential": 0.8,
+      "integrity": 0.8366666666666667,
+      "availability": 0.8923901808785529,
+      "renewals": 43,
+      "migration_errors": 0.05333333333333334
+    },
+    {
+      "scenario": "late",
+      "policy": "reactivation",
+      "confidential": 0.8,
+      "integrity": 0.8366666666666667,
+      "availability": 0.8923966408268733,
+      "renewals": 43,
+      "migration_errors": 0.056666666666666664
+    },
+    {
+      "scenario": "retour",
+      "policy": "annual",
+      "confidential": 0.6833333333333333,
+      "integrity": 0.79,
+      "availability": 0.8718023255813954,
+      "renewals": 43,
+      "migration_errors": 0.043333333333333335
+    },
+    {
+      "scenario": "retour",
+      "policy": "nomemory",
+      "confidential": 0.6933333333333334,
+      "integrity": 0.7966666666666666,
+      "availability": 0.8716279069767442,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "retour",
+      "policy": "memory",
+      "confidential": 0.69,
+      "integrity": 0.8033333333333333,
+      "availability": 0.871640826873385,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "retour",
+      "policy": "window12",
+      "confidential": 0.6933333333333334,
+      "integrity": 0.81,
+      "availability": 0.8717700258397932,
+      "renewals": 43,
+      "migration_errors": 0.02666666666666667
+    },
+    {
+      "scenario": "retour",
+      "policy": "window36",
+      "confidential": 0.69,
+      "integrity": 0.8033333333333333,
+      "availability": 0.871640826873385,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "retour",
+      "policy": "decay36",
+      "confidential": 0.6933333333333334,
+      "integrity": 0.7933333333333333,
+      "availability": 0.8716537467700258,
+      "renewals": 43,
+      "migration_errors": 0.03666666666666667
+    },
+    {
+      "scenario": "retour",
+      "policy": "adaptive",
+      "confidential": 0.6933333333333334,
+      "integrity": 0.8033333333333333,
+      "availability": 0.8716343669250646,
+      "renewals": 43,
+      "migration_errors": 0.03666666666666667
+    },
+    {
+      "scenario": "retour",
+      "policy": "fixed18",
+      "confidential": 0.65,
+      "integrity": 0.7666666666666667,
+      "availability": 0.8993798449612403,
+      "renewals": 28,
+      "migration_errors": 0.03
+    },
+    {
+      "scenario": "retour",
+      "policy": "recent36",
+      "confidential": 0.6966666666666667,
+      "integrity": 0.8066666666666666,
+      "availability": 0.8716343669250646,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "retour",
+      "policy": "reactivation",
+      "confidential": 0.6966666666666667,
+      "integrity": 0.8066666666666666,
+      "availability": 0.8716343669250646,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "annual",
+      "confidential": 0.6433333333333333,
+      "integrity": 0.79,
+      "availability": 0.8487338501291989,
+      "renewals": 43,
+      "migration_errors": 0.05
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "nomemory",
+      "confidential": 0.6566666666666666,
+      "integrity": 0.7933333333333333,
+      "availability": 0.8484948320413437,
+      "renewals": 43,
+      "migration_errors": 0.043333333333333335
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "memory",
+      "confidential": 0.6633333333333333,
+      "integrity": 0.7966666666666666,
+      "availability": 0.8485206718346253,
+      "renewals": 43,
+      "migration_errors": 0.03666666666666667
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "window12",
+      "confidential": 0.64,
+      "integrity": 0.7933333333333333,
+      "availability": 0.8487015503875969,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "window36",
+      "confidential": 0.66,
+      "integrity": 0.7966666666666666,
+      "availability": 0.8485206718346253,
+      "renewals": 43,
+      "migration_errors": 0.03666666666666667
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "decay36",
+      "confidential": 0.6566666666666666,
+      "integrity": 0.79,
+      "availability": 0.8485271317829457,
+      "renewals": 43,
+      "migration_errors": 0.043333333333333335
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "adaptive",
+      "confidential": 0.66,
+      "integrity": 0.8,
+      "availability": 0.8485077519379844,
+      "renewals": 43,
+      "migration_errors": 0.03666666666666667
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "fixed18",
+      "confidential": 0.6033333333333334,
+      "integrity": 0.8033333333333333,
+      "availability": 0.8755813953488373,
+      "renewals": 28,
+      "migration_errors": 0.02666666666666667
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "recent36",
+      "confidential": 0.66,
+      "integrity": 0.8033333333333333,
+      "availability": 0.8485077519379844,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "reactivation",
+      "confidential": 0.66,
+      "integrity": 0.8033333333333333,
+      "availability": 0.8485077519379844,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "annual",
+      "confidential": 0.7133333333333334,
+      "integrity": 0.7933333333333333,
+      "availability": 0.8791343669250645,
+      "renewals": 43,
+      "migration_errors": 0.03
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "nomemory",
+      "confidential": 0.72,
+      "integrity": 0.7833333333333333,
+      "availability": 0.8789793281653746,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "memory",
+      "confidential": 0.7066666666666667,
+      "integrity": 0.78,
+      "availability": 0.8789857881136951,
+      "renewals": 43,
+      "migration_errors": 0.043333333333333335
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "window12",
+      "confidential": 0.7033333333333334,
+      "integrity": 0.7766666666666666,
+      "availability": 0.8791020671834625,
+      "renewals": 43,
+      "migration_errors": 0.03333333333333333
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "window36",
+      "confidential": 0.7066666666666667,
+      "integrity": 0.78,
+      "availability": 0.8789857881136951,
+      "renewals": 43,
+      "migration_errors": 0.043333333333333335
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "decay36",
+      "confidential": 0.7066666666666667,
+      "integrity": 0.7766666666666666,
+      "availability": 0.8789857881136951,
+      "renewals": 43,
+      "migration_errors": 0.04666666666666667
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "adaptive",
+      "confidential": 0.7066666666666667,
+      "integrity": 0.7833333333333333,
+      "availability": 0.8789793281653746,
+      "renewals": 43,
+      "migration_errors": 0.04
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "fixed18",
+      "confidential": 0.6733333333333333,
+      "integrity": 0.77,
+      "availability": 0.9069638242894057,
+      "renewals": 28,
+      "migration_errors": 0.02
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "recent36",
+      "confidential": 0.71,
+      "integrity": 0.7833333333333333,
+      "availability": 0.8789793281653746,
+      "renewals": 43,
+      "migration_errors": 0.03666666666666667
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "reactivation",
+      "confidential": 0.71,
+      "integrity": 0.7833333333333333,
+      "availability": 0.8789793281653746,
+      "renewals": 43,
+      "migration_errors": 0.03666666666666667
+    }
+  ],
+  "paired": [
+    {
+      "scenario": "stable",
+      "policy": "memory",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.01129517484690632,
+        0.017961841513572985
+      ],
+      "wins": 3,
+      "losses": 2
+    },
+    {
+      "scenario": "stable",
+      "policy": "window12",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.01129517484690632,
+        0.017961841513572985
+      ],
+      "wins": 3,
+      "losses": 2
+    },
+    {
+      "scenario": "stable",
+      "policy": "window36",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.01129517484690632,
+        0.017961841513572985
+      ],
+      "wins": 3,
+      "losses": 2
+    },
+    {
+      "scenario": "stable",
+      "policy": "decay36",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.01129517484690632,
+        0.017961841513572985
+      ],
+      "wins": 3,
+      "losses": 2
+    },
+    {
+      "scenario": "stable",
+      "policy": "adaptive",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.01129517484690632,
+        0.017961841513572985
+      ],
+      "wins": 3,
+      "losses": 2
+    },
+    {
+      "scenario": "stable",
+      "policy": "fixed18",
+      "delta": 0,
+      "ci95": [
+        -0.02069473406055838,
+        0.02069473406055838
+      ],
+      "wins": 5,
+      "losses": 5
+    },
+    {
+      "scenario": "high",
+      "policy": "memory",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.0031999999999999993,
+        0.009866666666666666
+      ],
+      "wins": 1,
+      "losses": 0
+    },
+    {
+      "scenario": "high",
+      "policy": "window12",
+      "delta": 0.013333333333333334,
+      "ci95": [
+        -0.01439040224971099,
+        0.041057068916377656
+      ],
+      "wins": 11,
+      "losses": 7
+    },
+    {
+      "scenario": "high",
+      "policy": "window36",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.0031999999999999993,
+        0.009866666666666666
+      ],
+      "wins": 1,
+      "losses": 0
+    },
+    {
+      "scenario": "high",
+      "policy": "decay36",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.0031999999999999993,
+        0.009866666666666666
+      ],
+      "wins": 1,
+      "losses": 0
+    },
+    {
+      "scenario": "high",
+      "policy": "adaptive",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.0031999999999999993,
+        0.009866666666666666
+      ],
+      "wins": 1,
+      "losses": 0
+    },
+    {
+      "scenario": "high",
+      "policy": "fixed18",
+      "delta": -0.06333333333333334,
+      "ci95": [
+        -0.10137826286343729,
+        -0.025288403803229387
+      ],
+      "wins": 8,
+      "losses": 27
+    },
+    {
+      "scenario": "shift",
+      "policy": "memory",
+      "delta": -0.01,
+      "ci95": [
+        -0.024589420580170614,
+        0.004589420580170613
+      ],
+      "wins": 1,
+      "losses": 4
+    },
+    {
+      "scenario": "shift",
+      "policy": "window12",
+      "delta": -0.0033333333333333335,
+      "ci95": [
+        -0.03471617711279924,
+        0.028049510446132575
+      ],
+      "wins": 11,
+      "losses": 12
+    },
+    {
+      "scenario": "shift",
+      "policy": "window36",
+      "delta": -0.01,
+      "ci95": [
+        -0.024589420580170614,
+        0.004589420580170613
+      ],
+      "wins": 1,
+      "losses": 4
+    },
+    {
+      "scenario": "shift",
+      "policy": "decay36",
+      "delta": -0.01,
+      "ci95": [
+        -0.024589420580170614,
+        0.004589420580170613
+      ],
+      "wins": 1,
+      "losses": 4
+    },
+    {
+      "scenario": "shift",
+      "policy": "adaptive",
+      "delta": -0.01,
+      "ci95": [
+        -0.024589420580170614,
+        0.004589420580170613
+      ],
+      "wins": 1,
+      "losses": 4
+    },
+    {
+      "scenario": "shift",
+      "policy": "fixed18",
+      "delta": -0.023333333333333334,
+      "ci95": [
+        -0.058475811078980505,
+        0.01180914441231384
+      ],
+      "wins": 11,
+      "losses": 18
+    },
+    {
+      "scenario": "bursts",
+      "policy": "memory",
+      "delta": -0.02,
+      "ci95": [
+        -0.040570190899045844,
+        0.0005701908990458394
+      ],
+      "wins": 2,
+      "losses": 8
+    },
+    {
+      "scenario": "bursts",
+      "policy": "window12",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.02364665319342425,
+        0.030313319860090917
+      ],
+      "wins": 9,
+      "losses": 8
+    },
+    {
+      "scenario": "bursts",
+      "policy": "window36",
+      "delta": -0.006666666666666667,
+      "ci95": [
+        -0.03592368302714597,
+        0.02259034969381264
+      ],
+      "wins": 9,
+      "losses": 11
+    },
+    {
+      "scenario": "bursts",
+      "policy": "decay36",
+      "delta": -0.006666666666666667,
+      "ci95": [
+        -0.03592368302714597,
+        0.02259034969381264
+      ],
+      "wins": 9,
+      "losses": 11
+    },
+    {
+      "scenario": "bursts",
+      "policy": "adaptive",
+      "delta": -0.01,
+      "ci95": [
+        -0.04136464291159919,
+        0.021364642911599188
+      ],
+      "wins": 10,
+      "losses": 13
+    },
+    {
+      "scenario": "bursts",
+      "policy": "fixed18",
+      "delta": -0.02,
+      "ci95": [
+        -0.05329216097165765,
+        0.013292160971657644
+      ],
+      "wins": 10,
+      "losses": 16
+    },
+    {
+      "scenario": "noisy",
+      "policy": "memory",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.022009619719075016,
+        0.028676286385741684
+      ],
+      "wins": 8,
+      "losses": 7
+    },
+    {
+      "scenario": "noisy",
+      "policy": "window12",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.022009619719075016,
+        0.028676286385741684
+      ],
+      "wins": 8,
+      "losses": 7
+    },
+    {
+      "scenario": "noisy",
+      "policy": "window36",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.022009619719075016,
+        0.028676286385741684
+      ],
+      "wins": 8,
+      "losses": 7
+    },
+    {
+      "scenario": "noisy",
+      "policy": "decay36",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.022009619719075016,
+        0.028676286385741684
+      ],
+      "wins": 8,
+      "losses": 7
+    },
+    {
+      "scenario": "noisy",
+      "policy": "adaptive",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.022009619719075016,
+        0.028676286385741684
+      ],
+      "wins": 8,
+      "losses": 7
+    },
+    {
+      "scenario": "noisy",
+      "policy": "fixed18",
+      "delta": -0.0033333333333333335,
+      "ci95": [
+        -0.030313319860090917,
+        0.02364665319342425
+      ],
+      "wins": 8,
+      "losses": 9
+    },
+    {
+      "scenario": "correlated",
+      "policy": "memory",
+      "delta": -0.023333333333333334,
+      "ci95": [
+        -0.051736180448826385,
+        0.005069513782159717
+      ],
+      "wins": 6,
+      "losses": 13
+    },
+    {
+      "scenario": "correlated",
+      "policy": "window12",
+      "delta": -0.023333333333333334,
+      "ci95": [
+        -0.051736180448826385,
+        0.005069513782159717
+      ],
+      "wins": 6,
+      "losses": 13
+    },
+    {
+      "scenario": "correlated",
+      "policy": "window36",
+      "delta": -0.023333333333333334,
+      "ci95": [
+        -0.051736180448826385,
+        0.005069513782159717
+      ],
+      "wins": 6,
+      "losses": 13
+    },
+    {
+      "scenario": "correlated",
+      "policy": "decay36",
+      "delta": -0.023333333333333334,
+      "ci95": [
+        -0.051736180448826385,
+        0.005069513782159717
+      ],
+      "wins": 6,
+      "losses": 13
+    },
+    {
+      "scenario": "correlated",
+      "policy": "adaptive",
+      "delta": -0.023333333333333334,
+      "ci95": [
+        -0.051736180448826385,
+        0.005069513782159717
+      ],
+      "wins": 6,
+      "losses": 13
+    },
+    {
+      "scenario": "correlated",
+      "policy": "fixed18",
+      "delta": -0.02666666666666667,
+      "ci95": [
+        -0.05426654279669961,
+        0.0009332094633662767
+      ],
+      "wins": 5,
+      "losses": 13
+    },
+    {
+      "scenario": "reverse",
+      "policy": "memory",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.0031999999999999993,
+        0.009866666666666666
+      ],
+      "wins": 1,
+      "losses": 0
+    },
+    {
+      "scenario": "reverse",
+      "policy": "window12",
+      "delta": 0.006666666666666667,
+      "ci95": [
+        -0.017808009952545542,
+        0.031141343285878878
+      ],
+      "wins": 8,
+      "losses": 6
+    },
+    {
+      "scenario": "reverse",
+      "policy": "window36",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.0031999999999999993,
+        0.009866666666666666
+      ],
+      "wins": 1,
+      "losses": 0
+    },
+    {
+      "scenario": "reverse",
+      "policy": "decay36",
+      "delta": 0.01,
+      "ci95": [
+        -0.0012781554031525404,
+        0.02127815540315254
+      ],
+      "wins": 3,
+      "losses": 0
+    },
+    {
+      "scenario": "reverse",
+      "policy": "adaptive",
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "scenario": "reverse",
+      "policy": "fixed18",
+      "delta": 0,
+      "ci95": [
+        -0.029266773578146093,
+        0.029266773578146093
+      ],
+      "wins": 10,
+      "losses": 10
+    },
+    {
+      "scenario": "late",
+      "policy": "memory",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.01129517484690632,
+        0.017961841513572985
+      ],
+      "wins": 3,
+      "losses": 2
+    },
+    {
+      "scenario": "late",
+      "policy": "window12",
+      "delta": 0.016666666666666666,
+      "ci95": [
+        -0.0005444192666522289,
+        0.03387775259998556
+      ],
+      "wins": 6,
+      "losses": 1
+    },
+    {
+      "scenario": "late",
+      "policy": "window36",
+      "delta": 0.006666666666666667,
+      "ci95": [
+        -0.006399999999999999,
+        0.019733333333333332
+      ],
+      "wins": 3,
+      "losses": 1
+    },
+    {
+      "scenario": "late",
+      "policy": "decay36",
+      "delta": 0.006666666666666667,
+      "ci95": [
+        -0.006399999999999999,
+        0.019733333333333332
+      ],
+      "wins": 3,
+      "losses": 1
+    },
+    {
+      "scenario": "late",
+      "policy": "adaptive",
+      "delta": 0.01,
+      "ci95": [
+        -0.004589420580170613,
+        0.024589420580170614
+      ],
+      "wins": 4,
+      "losses": 1
+    },
+    {
+      "scenario": "late",
+      "policy": "fixed18",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.02364665319342425,
+        0.030313319860090917
+      ],
+      "wins": 9,
+      "losses": 8
+    },
+    {
+      "scenario": "retour",
+      "policy": "memory",
+      "delta": -0.0033333333333333335,
+      "ci95": [
+        -0.014662007042638033,
+        0.007995340375971365
+      ],
+      "wins": 1,
+      "losses": 2
+    },
+    {
+      "scenario": "retour",
+      "policy": "window12",
+      "delta": 0,
+      "ci95": [
+        -0.030695251086152026,
+        0.030695251086152026
+      ],
+      "wins": 11,
+      "losses": 11
+    },
+    {
+      "scenario": "retour",
+      "policy": "window36",
+      "delta": -0.0033333333333333335,
+      "ci95": [
+        -0.014662007042638033,
+        0.007995340375971365
+      ],
+      "wins": 1,
+      "losses": 2
+    },
+    {
+      "scenario": "retour",
+      "policy": "decay36",
+      "delta": 0,
+      "ci95": [
+        -0.009254966427137757,
+        0.009254966427137757
+      ],
+      "wins": 1,
+      "losses": 1
+    },
+    {
+      "scenario": "retour",
+      "policy": "adaptive",
+      "delta": 0,
+      "ci95": [
+        -0.009254966427137757,
+        0.009254966427137757
+      ],
+      "wins": 1,
+      "losses": 1
+    },
+    {
+      "scenario": "retour",
+      "policy": "fixed18",
+      "delta": -0.043333333333333335,
+      "ci95": [
+        -0.08173679765742992,
+        -0.004929869009236754
+      ],
+      "wins": 11,
+      "losses": 24
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "memory",
+      "delta": 0.006666666666666667,
+      "ci95": [
+        -0.006399999999999999,
+        0.019733333333333332
+      ],
+      "wins": 3,
+      "losses": 1
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "window12",
+      "delta": -0.016666666666666666,
+      "ci95": [
+        -0.043583083531497,
+        0.010249750198163668
+      ],
+      "wins": 6,
+      "losses": 11
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "window36",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.01129517484690632,
+        0.017961841513572985
+      ],
+      "wins": 3,
+      "losses": 2
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "decay36",
+      "delta": 0,
+      "ci95": [
+        -0.013088499040565884,
+        0.013088499040565884
+      ],
+      "wins": 2,
+      "losses": 2
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "adaptive",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.007995340375971365,
+        0.014662007042638033
+      ],
+      "wins": 2,
+      "losses": 1
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "fixed18",
+      "delta": -0.05333333333333334,
+      "ci95": [
+        -0.08985626555712539,
+        -0.01681040110954128
+      ],
+      "wins": 8,
+      "losses": 24
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "memory",
+      "delta": -0.013333333333333334,
+      "ci95": [
+        -0.02633428290274667,
+        -0.00033238376391999877
+      ],
+      "wins": 0,
+      "losses": 4
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "window12",
+      "delta": -0.016666666666666666,
+      "ci95": [
+        -0.05061906738706577,
+        0.017285734053732443
+      ],
+      "wins": 11,
+      "losses": 16
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "window36",
+      "delta": -0.013333333333333334,
+      "ci95": [
+        -0.02633428290274667,
+        -0.00033238376391999877
+      ],
+      "wins": 0,
+      "losses": 4
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "decay36",
+      "delta": -0.013333333333333334,
+      "ci95": [
+        -0.02633428290274667,
+        -0.00033238376391999877
+      ],
+      "wins": 0,
+      "losses": 4
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "adaptive",
+      "delta": -0.013333333333333334,
+      "ci95": [
+        -0.02633428290274667,
+        -0.00033238376391999877
+      ],
+      "wins": 0,
+      "losses": 4
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "fixed18",
+      "delta": -0.04666666666666667,
+      "ci95": [
+        -0.08557423438446865,
+        -0.007759098948864687
+      ],
+      "wins": 11,
+      "losses": 25
+    }
+  ],
+  "reactivation_vs_recent36": [
+    {
+      "scenario": "stable",
+      "policy": "reactivation",
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "trajectoires_modifiees": 0,
+      "mois_avec_memoire": 0
+    },
+    {
+      "scenario": "high",
+      "policy": "reactivation",
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "trajectoires_modifiees": 0,
+      "mois_avec_memoire": 127503
+    },
+    {
+      "scenario": "shift",
+      "policy": "reactivation",
+      "delta": -0.0033333333333333335,
+      "ci95": [
+        -0.009866666666666666,
+        0.0031999999999999993
+      ],
+      "wins": 0,
+      "losses": 1,
+      "trajectoires_modifiees": 131,
+      "mois_avec_memoire": 63901
+    },
+    {
+      "scenario": "bursts",
+      "policy": "reactivation",
+      "delta": 0.0033333333333333335,
+      "ci95": [
+        -0.0031999999999999993,
+        0.009866666666666666
+      ],
+      "wins": 1,
+      "losses": 0,
+      "trajectoires_modifiees": 144,
+      "mois_avec_memoire": 8446
+    },
+    {
+      "scenario": "noisy",
+      "policy": "reactivation",
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "trajectoires_modifiees": 0,
+      "mois_avec_memoire": 0
+    },
+    {
+      "scenario": "correlated",
+      "policy": "reactivation",
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "trajectoires_modifiees": 0,
+      "mois_avec_memoire": 0
+    },
+    {
+      "scenario": "reverse",
+      "policy": "reactivation",
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "trajectoires_modifiees": 0,
+      "mois_avec_memoire": 56801
+    },
+    {
+      "scenario": "late",
+      "policy": "reactivation",
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "trajectoires_modifiees": 128,
+      "mois_avec_memoire": 18055
+    },
+    {
+      "scenario": "retour",
+      "policy": "reactivation",
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "trajectoires_modifiees": 0,
+      "mois_avec_memoire": 35768
+    },
+    {
+      "scenario": "inversion_signaux",
+      "policy": "reactivation",
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "trajectoires_modifiees": 0,
+      "mois_avec_memoire": 35735
+    },
+    {
+      "scenario": "bruit_tardif",
+      "policy": "reactivation",
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "trajectoires_modifiees": 0,
+      "mois_avec_memoire": 38548
+    }
+  ],
+  "limites": [
+    "Risques artificiels, aucune attaque ni mesure de securite reelle. Aucun lien direct avec IRIS.",
+    "20 % de poids historique, seuils et scenarios exploratoires. Intervalles approximatifs non ajustes.",
+    "Comparaison exacte des 64 lignes et 48 paires S10.1, NR01 non relance."
+  ]
+}

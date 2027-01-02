@@ -54,4 +54,6 @@ Les traductions françaises conservent les chiffres, périmètres et limites des
 
 ## ÆONLUCIRIS — Recherches en protection numérique
 
-**2 janvier 2027** — [Découvrir les recherches et résultats](aeonluciris/README.md) · [Document HTML à consulter localement](aeonluciris/index.html). Cryptographie expérimentale, intégrité documentaire, ergonomie et résilience. NR01 : 94 fichiers identiques ; S10.1 : 10 contrôles Windows. Les simulations ne constituent pas une certification de sécurité.
+[Guide et interface](aeonluciris/README.md) · [Carnet d’expériences](aeonluciris/essais.md) · [Résultats S11](aeonluciris/README.md#aeonwatch-s11) · [Télécharger la version HTML (ZIP)](https://raw.githubusercontent.com/Mel0310/Mel0310/main/research/aeonluciris/guide-html.zip)
+
+**2 janvier 2027** — NR01 a retrouvé 94 fichiers identiques. S11 a réussi 13 contrôles sous Windows et Linux. Les simulations ne constituent pas une certification de sécurité.
