@@ -34,6 +34,14 @@ Ces résultats distinguent **validation formelle bornée, réutilisation de preu
 
 Sources : sorties techniques originales de la nuit du 27 au 28 décembre (rapports Collatz / IRIS52 et coopération A269304) et trace terminal du 28 décembre à 09 h 53, heure belge ; archives privées consultées, non redistribuées. Voir [chronologie](origins-and-local-ai.fr.md) et [méthode](methodology.md).
 
+## Autre jalon de certification : 21 décembre 2026
+
+Le compte rendu d'échange du 21 décembre à 21 h 11 (heure belge), conservé dans le corpus historique, rapporte une recompilation de **13/13 théorèmes avec Lean 4.37.1** : quatre dans le module Chiffres, cinq dans Retours, trois dans Trajectoire et une extension. Pour A182560, il rapporte une preuve locale de l'existence d'indices de zéros arbitrairement grands, avec le témoin n = 6 × 4^B pour toute borne naturelle B. Le résultat était décrit comme déjà connu sur LeftToSolve, sans revendication de priorité.
+
+Ce compte rendu est une trace historique de certification à conserver. Il est distinct des sorties techniques originales retrouvées pour les quatre certificats Collatz à profondeur 8 et ne doit pas être additionné à ces derniers comme un nouveau comptage de preuves distinctes. Les fichiers Lean, le journal de compilation exact et le manifeste correspondants n'ont pas été réinspectés ou recompilés lors de la présente révision. La preuve concerne la définition locale formalisée ; vérifier l'identité de l'énoncé et les axiomes avant tout transfert externe.
+
+**English:** a recovered conversation report dated December 21 describes 13/13 Lean theorem compilations, including an A182560 extension (arbitrarily large zero indices, witness n = 6 × 4^B). The original Lean sources and compiler logs were not re-inspected in this revision. The four Collatz certificates documented by original later technical outputs are a distinct result; do not aggregate counts or claim external priority.
+
 ## Validation future
 Publier les protocoles reproductibles après contrôle des droits et des dépendances. Comparer les coûts de bout en bout, y compris le routage, la mémoire et les contrôles. Les économies d'appels ne sont pas des économies électriques mesurées.
 
