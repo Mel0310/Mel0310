@@ -72,7 +72,7 @@ Les rapprochements bibliographiques ne prouvent ni une filiation historique dire
 |---|---|---|
 | MERA V2, 28 décembre | Changement adaptatif de méthode sur Collatz et A269304 | Pas de stratégie optimale générale |
 | 51C67 | 72/72 contrôles d'apprentissage stratégique | Domaine expérimental borné |
-| IRIS28.3, 27 décembre | 50/50 essais Linux sans LLM dans des copies isolées ; reprise différée | File persistante non raccordée, pas de certification Windows |
+| IRIS28.3, 27 décembre | 50/50 essais Linux sans LLM dans des copies isolées ; reprise différée | File persistante non raccordée ; cette version non vérifiée sous Windows dans ce rapport (distinct des certificats historiques du 28) |
 | L17.4, 1er janvier | Reprise d'un cycle scientifique, arrêt et budget ; six catégories de contrôle réussies | Consolidation simulée, aucune promotion |
 | L17.5, 1er janvier | Deux équations résolues par composition puis réutilisation de moteurs, zéro appel LLM | Validation globale de la candidate négative |
 
