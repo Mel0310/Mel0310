@@ -18,6 +18,14 @@ Artificial intelligence · Mathematics · Algorithmic reasoning
 
 [Research portfolio](research/README.md) · [Architecture](research/architecture.md) · [Methodology](research/methodology.md) · [Evidence](research/evidence.md) · [History](research/history.md)
 
+## Scientific positioning / Positionnement scientifique
+
+From truth maintenance (1979) and cognitive architectures to metareasoning, adaptive solvers and neuro-symbolic systems, prior research has explored mechanisms related to IRIS1414. Its design hypothesis combines heterogeneous local engines, confrontation of representations, revisable memory, conditional cooperation and bounded research resumption, with optional LLM support.
+
+**[Scientific positioning: timeline, diagrams, references and testable differences](research/scientific-positioning.md)** · **[Version française](research/scientific-positioning.fr.md)**.
+
+The comparative literature note does not claim direct historical influence, scientific priority or general superiority. It identifies concrete experiments to test the proposed differences.
+
 ## Bounded cognitive autonomy / Autonomie cognitive bornée
 
 IRIS1414 investigates more than local answers without a language model: **execution autonomy, adaptive method selection and bounded research autonomy**. The intended decision loop selects useful engines, recognizes limitations, composes existing methods when appropriate, verifies outputs, and resumes recorded open investigations under explicit budgets and stop conditions.
