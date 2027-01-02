@@ -72,6 +72,14 @@ Un terrain élémentaire ultérieur illustre l'enjeu : XOR-SAT admet une résolu
 
 Les expérimentations historiques donnent des exemples bornés : 29A–29B (0/3 puis 3/3, mais méthode rétrograde corrigée plus coûteuse que la référence directe), 51C66 (80/80 essais et cinq cadrages), 51C67 (72/72 contrôles rapportés). Voir les [résultats historiques et leurs limites](research-highlights.fr.md) et les [recherches XOR](xor-research.fr.md). Le raccordement complet dans une version locale actuelle doit être vérifié par des rejeux ; aucune efficacité universelle n'est revendiquée.
 
+### Mise en œuvre documentée : nuit du 27 au 28 décembre 2026
+
+Les rapports techniques originaux retrouvés et relus le 2 janvier 2027 documentent une application de la démarche à Collatz : 2 114 mots de parité et 2 114 classes affines concordent à la profondeur 16, deux hypothèses sont réfutées, puis le moteur réutilise quatre certificats Lean 4.37.1 compilés et valables pour le lot de profondeur 8. La politique de certification décide de ne pas recompiler lorsque les sources et la version de Lean sont identiques. Ces résultats illustrent une confrontation effective et la réutilisation de preuves, au-delà d'une proposition conceptuelle.
+
+Le raccordement LeftToSolve a aussi été utilisé : récupération de l'énoncé A269304 et sa formulation Lean depuis le cache MCP, consultation du patrimoine et exécution de moteurs de fusion et de composition affine ; 6/6 sous-résultats, cinq moteurs et Qwen inactif dans une trace de la nuit. L'accès réseau direct à GitHub et à l'API LeftToSolve est confirmé séparément le 28 décembre au matin. Les quatre certificats concernent Collatz à profondeur 8, non le théorème général A269304 ni celui de Collatz ; la certification automatique de toute nouvelle hypothèse et le raccordement des versions actuelles doivent être contrôlés séparément.
+
+[Résultats précis, sources et périmètre](evidence.md#nuit-du-27-au-28-décembre-2026--certificats-lean-et-lefttosolve).
+
 ### English summary — Retrograde confrontation and secondary investigation
 
 Ask: **If the hypothesis were true, why would it be true? If it were false, why would it be false?** Explore both branches, their conditions, predicted consequences, obstacles and counterexamples independently. Identify shared research questions as well as branch-specific findings. A shared question is a candidate for a secondary investigation, not proof of either hypothesis. Test the candidate independently, preserve evidence and costs, and integrate only validated mechanisms within their domains. The December 20–21, 2026 P versus NP discussions illustrate this process: both branches led to questions about exact structural compression, constraint decomposition and local-to-global validity. These questions subsequently informed the proposed design of local AI engines without resolving P versus NP. See the [English historical chronology](origins-and-local-ai.md).
