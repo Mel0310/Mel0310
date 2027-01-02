@@ -113,4 +113,6 @@ Aucune résolution générale de P contre NP ou de Collatz, intelligence génér
 
 ## ÆONLUCIRIS — Recherches en protection numérique
 
+[Voir le contrat fictif comparé côte à côte](research/aeonluciris/README.md) et découvrir comment ÆONLUCIRIS aide à repérer les changements, à suivre les versions et à chiffrer une copie sur son ordinateur.
+
 **2 janvier 2027** — [Découvrir les recherches et résultats](research/aeonluciris/README.md) · [Document HTML à consulter localement](research/aeonluciris/index.html). Cryptographie expérimentale, intégrité documentaire, ergonomie et résilience. NR01 : 94 fichiers identiques ; S10.1 : 10 contrôles Windows. Les simulations ne constituent pas une certification de sécurité.

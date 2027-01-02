@@ -158,4 +158,6 @@ La préparation de la publication d'OBSCURA a permis de retrouver et tester des 
 
 ## ÆONLUCIRIS — Digital protection research
 
+[See a side-by-side contract comparison](research/aeonluciris/README.en.md) and learn how ÆONLUCIRIS helps people track changes and encrypt a copy locally.
+
 January 2, 2027 — [Research overview and experimental results](research/aeonluciris/README.en.md). Document integrity, cryptographic agility, usability and resilience. Experimental findings are not security certification.

@@ -2,7 +2,35 @@
 
 Bilan du 2 janvier 2027 · Recherche expérimentale indépendante · Nom de travail provisoire.
 
-## Comprendre le projet
+ÆONLUCIRIS aide à **vérifier et protéger des documents sur son ordinateur**. Son objectif est de permettre à chacun de repérer une modification, d’en garder une trace et de protéger une copie sans devoir maîtriser la cryptographie. D’après le guide 1.0 RC5, l’analyse reste locale.
+
+## Que s’est-il passé entre les deux contrats ?
+
+Vous recevez un contrat qui ressemble à celui que vous avez relu. Dans **Comparer**, choisissez l’original à gauche et le fichier reçu à droite, puis cliquez sur **Analyser**. Le filtre **Écarts seuls** permet de passer directement aux passages concernés.
+
+![Deux contrats côte à côte dans ÆONLUCIRIS. Le texte retiré est barré à gauche et le nouveau texte est souligné à droite.](contrat-guide-rc5-p4.png)
+
+*Extrait du Guide d’ÆONLUCIRIS, version 1.0 RC5, page 4, 1er janvier 2027. Contrat fictif.*
+
+| Passage | Original | Version examinée |
+|---|---|---|
+| Article 2 · Montant | 1 500 € | **9 500 €** |
+| Article 3 · Durée | 12 mois | **36 mois** |
+| Article 4 · Résiliation | Sans indemnité. | Mention supprimée |
+| Article 5 | Absent | Titre d’une nouvelle clause |
+
+Le logiciel compte **deux modifications, un ajout et une suppression**. Il compare le texte extrait des fichiers Word (.docx), PDF et TXT. La mise en page, les images et les notes de bas de page restent hors comparaison. Un scan sans texte exploitable ne permet pas de conclure que les versions sont identiques.
+
+## Que faire ensuite ?
+
+- **Examiner les indices.** Les métadonnées indiquent ce que le fichier déclare sur son auteur ou ses dates. La page Parcours rassemble les traces locales disponibles. Ces indices seuls ne permettent pas d’attribuer la modification à une personne.
+- **Documenter le constat.** Dans AeonVault, on peut regrouper les versions dans un dossier, suivre les observations et exporter un rapport. Un scellé signé sert à vérifier plus tard si les fichiers correspondent encore à la référence.
+- **Protéger une copie.** AeonCrypt crée une copie chiffrée par mot de passe. Le coffre protège son contenu. Le scellé permet de vérifier son intégrité par rapport à la version scellée.
+
+Le guide présente **AeonVault et AeonCrypt** comme utilisables dans le lanceur RC5. AeonWatch, AeonCivic et AeonGate y figurent encore à l’état de projets.
+
+## Questions de recherche
+
 Comment protéger des documents, détecter leurs modifications et conserver leur lisibilité malgré les évolutions technologiques ? Les recherches combinent cryptographie standard, récupération, temporalité, ergonomie et veille défensive. Elles prolongent la méthodologie IRIS1414 : confronter les stratégies, mesurer leurs coûts et conserver les réfutations.
 
 ## Résultats et limites
