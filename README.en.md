@@ -14,6 +14,18 @@ Artificial intelligence · Mathematics · Algorithmic reasoning
 
 [New French homepage / Nouvel accueil français](README.md) · [French discovery guide](research/decouvrir.fr.md)
 
+## People behind the journey / Les personnes derrière l'aventure
+
+**Bastien Blocteur — Long-standing friend and collaborator.** I thank Bastien for his personal support, encouragement and involvement in early reflections and entrepreneurial initiatives since 2025.
+
+**Carlos Chapman — Conceptual inspiration and support.** I thank Carlos for his support, ongoing interest in my work and for giving me the idea of integrating multiple perspectives into my research approach. This inspiration became one of IRIS1414's methodological foundations: comparing interpretations, seeking contradictions and moving beyond a single viewpoint.
+
+Although I now pursue independent research, this journey has also benefited from their ideas and support. Thank you both.
+
+— Melvin Michiels
+
+**En français :** [Remerciements sur la page principale](README.md#les-personnes-derrière-laventure) · [Histoire et attribution](research/history.md#attribution) · [Fondements philosophiques](research/philosophy.md)
+
 ## Research documentation / Documentation scientifique
 
 [Research portfolio](research/README.md) · [Architecture](research/architecture.md) · [Methodology](research/methodology.md) · [Evidence](research/evidence.md) · [History](research/history.md)
