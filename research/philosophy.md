@@ -6,6 +6,14 @@ IRIS1414 prolonge une démarche conceptuelle engagée depuis 2024 : étudier com
 
 La philosophie précède l'architecture. Plusieurs de ses principes ont été opérationnalisés et évalués sur des périmètres expérimentaux ; leur validité universelle n'est pas revendiquée.
 
+### Une inspiration humaine : le multiperspectivisme
+
+Melvin Michiels remercie **Carlos Chapman**, qui lui a donné l'idée d'intégrer le multiperspectivisme à sa propre démarche de recherche. Cette inspiration a contribué à orienter IRIS1414 vers la confrontation de plusieurs cadres d'interprétation, la recherche de contradictions et l'examen critique des présupposés.
+
+Cette attribution concerne la genèse de la démarche du projet ; elle ne constitue pas une revendication de paternité générale de la notion ni d'un résultat scientifique particulier.
+
+[Histoire et attribution](history.md#attribution) · [Remerciements](../README.md#les-personnes-derrière-laventure)
+
 ## Principes
 
 - Confrontation rétrograde : examiner une proposition et sa négation, les conditions nécessaires et suffisantes, les contre-exemples et le noyau commun.
