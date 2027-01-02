@@ -47,3 +47,7 @@ English: This portfolio documents an experimental research programme, separating
 
 - [Experimental scientific cooperation / Raccordements scientifiques expérimentaux](ecosystem-cooperation.md): six communication directions tested in isolation, local consultations without Qwen, adaptive research replay, benchmark results and limitations.
 - OBSCURA: public laboratory under construction / laboratoire public en construction; functional consolidation and security verification pending.
+
+## ÆONLUCIRIS — Digital protection research
+
+January 2, 2027 — [Research overview and experimental results](aeonluciris/README.en.md). Document integrity, cryptographic agility, usability and resilience. Experimental findings are not security certification.
