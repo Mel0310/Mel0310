@@ -27,6 +27,16 @@ Cette attribution concerne la genèse de la démarche du projet ; elle ne consti
 - Sobriété computationnelle : mesurer les coûts, mutualiser lorsque cela est justifié, démutualiser lorsque les conditions changent.
 - Révision et transparence : journaliser les erreurs, conserver les résultats négatifs, tester les corrections et prévenir les régressions.
 
+## De la contradiction à la recherche secondaire
+
+« Si c'était vrai, pourquoi cela serait-il vrai ? Si c'était faux, pourquoi cela serait-il faux ? »
+
+La confrontation rétrograde invite à examiner séparément les raisons et conditions des deux hypothèses, puis à identifier les questions communes qui subsistent malgré leur opposition. Le multiperspectivisme ne se réduit donc pas à juxtaposer des avis : il vise également à ouvrir des recherches nouvelles, à éprouver des mécanismes communs et à conserver les pistes propres à chaque branche.
+
+La recherche secondaire ne valide pas une hypothèse par simple convergence des raisonnements. Elle confronte chaque piste aux preuves, contre-exemples et observations pertinents, dans un domaine explicite. Une conclusion peut être réfutée ou rester indéterminée.
+
+Cette démarche a été illustrée lors des échanges des 20–21 décembre 2026 sur P contre NP et a orienté la réflexion sur les moteurs d'IA locale. [Protocole détaillé et exemple historique](methodology.md#confrontation-rétrograde-et-recherche-secondaire) · [Chronologie](origins-and-local-ai.fr.md).
+
 ## Applications historiques — 19 décembre 2026
 
 Les comptes rendus historiques SME et SIE illustrent la confrontation du système à ses propres hypothèses. Ces chiffres sont rapportés dans les échanges historiques et n'ont pas été rejoués indépendamment pour cette publication.
