@@ -133,6 +133,8 @@ Ces observations sont historiques et bornées à leurs protocoles ; elles ne con
 
 [Résultats scientifiques en français](research/research-highlights.fr.md) · [Résultats et limites](research/evidence.md) · [Validations à prioriser](research/validations.fr.md)
 
+**Jalon de la nuit du 27 au 28 décembre 2026 :** les sorties techniques originales attestent la réutilisation de **4 certificats Lean valables** (sur quatre classes Collatz à profondeur 8), la concordance de 2 114 classes à profondeur 16, et un traitement A269304 via le cache MCP LeftToSolve avec 6/6 sous-résultats et cinq moteurs sans Qwen. L'accès direct à GitHub et à l'API LeftToSolve a également été constaté le 28 au matin. [Résultats documentés et limites](research/evidence.md#nuit-du-27-au-28-décembre-2026--certificats-lean-et-lefttosolve).
+
 ## Actualités de recherche
 
 - **31 décembre 2026** — [Langage, métacognition et continuité des connaissances](research/2026-12-31-progress.fr.md).
