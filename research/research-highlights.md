@@ -1,6 +1,6 @@
 # Research highlights / Résultats scientifiques marquants
 
-Updated / Mise à jour : 2026-12-30.
+Updated / Mise à jour : 2027-01-02.
 
 [🇫🇷 Version française intégrale](research-highlights.fr.md)
 
@@ -29,6 +29,7 @@ La confrontation rétrograde n'est pas présumée supérieure : le moteur direct
 - **P versus NP:** affine residue classes, structural decomposition, SAT, Tseitin/parity experiments, and falsification of candidate invariants. See [Evidence](evidence.md) for the rank identity. The general problem remains open.
 - **Collatz:** finite residue-class elimination, collision and descent experiments, and related sequences. A historical depth-20 result reports approximately 97.39% elimination in its tested classification; this is not a proof of convergence.
 - **LeftToSolve:** historical work includes A262922, A182560, A351871 and A269304, formal verification and exploratory sequence analysis. Contribution and acceptance status must be checked against upstream records before claiming external validation.
+- **Dec 27–28 results documented in recovered original outputs:** Collatz, 2,114 matching classes at depth 16, two falsified hypotheses, four valid compiled Lean certificates reused for depth-8 classes on Windows; A269304, 6/6 sub-results, five engines without Qwen and MCP cache retrieval of the statement. Direct LeftToSolve API access separately confirmed on Dec 28 morning. [Evidence, scope and limitations](evidence.md#nuit-du-27-au-28-décembre-2026--certificats-lean-et-lefttosolve).
 - **Cycle 617:** historical verifier reports 960 task-instance answers, 300 disjoint base classes and regression/integrity checks against cycle 615. Transfer is conditional; solver-only baselines can be faster.
 - **MathLab V0.20:** reported filter calls changed from 1,044 to 797 in number theory, 464 to 437 in graph theory, and 9 to 9 in SAT, without reported divergence in exclusions. No universal transfer advantage follows.
 
@@ -58,7 +59,7 @@ Resource research distinguishes exact reuse, adaptive selection, compression, an
 
 ## 5. Reproducibility roadmap / Feuille de route
 
-1. Recover versioned protocols, manifests and original certificates.
+1. Preserve the recovered Dec 27–28 original outputs and complete versioned protocols, manifests, Lean sources and compiled objects for independent replay.
 2. Distinguish proof, finite computational observation, failed hypothesis and open question.
 3. Re-run independent baselines and held-out tests; report failures and total costs.
 4. Verify upstream contributions and third-party licenses.
