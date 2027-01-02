@@ -2,6 +2,7 @@
 
 - Depuis 2024 : origine conceptuelle de la confrontation rétrograde, selon l'historique du projet ; pièces anciennes à consolider.
 - 15–19 décembre 2026 : historique Git local OBSCURA, 24 commits attribués à Codex dans les métadonnées. L'intégrité Git a été contrôlée localement selon le journal fourni.
+- 20–21 décembre 2026 : échanges sur les branches P = NP et P ≠ NP, recherche de pistes communes (décomposition, compression exacte, validité locale et globale) et demande de transposition dans l'IA locale. Jalon conceptuel reconstitué à partir d'échanges datés, sans exécution ou validation générale revendiquée. [Chronologie détaillée](origins-and-local-ai.fr.md) · [Recherche secondaire](methodology.md#confrontation-rétrograde-et-recherche-secondaire).
 - 25 décembre : cycles de recherche MathLab, résultats auxiliaires et réfutations.
 - 26–29 décembre : tests de raisonnement contextuel, corrections, non-régression et audits de raccordement.
 - 27–28 décembre : traces de consultation LeftToSolve et de coopération scientifique.
