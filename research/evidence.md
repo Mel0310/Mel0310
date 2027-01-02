@@ -14,6 +14,26 @@ Les chiffres ci-dessous proviennent des archives et journaux historiques examin�
 ## Exemple mathématique
 Pour un système affine compatible sur F₂, avec matrice A = [A_X A_Y], le nombre de classes de résidus distinctes et réalisables de A_X x dans l'image de A_Y (après translation par un résidu réalisable) est 2^(rang(A_X)+rang(A_Y)-rang(A)). Cela découle de la dimension de l'intersection des images. Le résultat ne s'étend pas automatiquement aux contraintes non linéaires.
 
+## Nuit du 27 au 28 décembre 2026 — certificats Lean et LeftToSolve
+
+Des sorties techniques originales conservées pour cette nuit ont été relues le 2 janvier 2027. Elles documentent des réalisations historiques sous Windows distinctes des hypothèses de recherche et des versions ultérieures.
+
+| Mécanisme | Résultat consigné | Périmètre précis |
+|---|---|---|
+| Confrontation Collatz | 2 114 survivants sur 65 536 mots de parité à la profondeur 16, concordant avec 2 114 classes affines ; deux hypothèses testées réfutées sur deux | Frontière finie, pas de preuve générale de Collatz |
+| Lean 4.37.1 | 4 classes du lot 1 (profondeur 8), 4 certificats compilés valables, module mutualisé valide, décision de réutiliser ; aucun nouveau lancement nécessaire | Réutilisation de certificats existants sous Windows avec mêmes sources et version ; ne certifie pas les 2 114 classes de profondeur 16 |
+| Réutilisation FAE | 22 393 appels de calcul contre 928, résultats identiques dans le banc rapporté | 95,9 % d'appels évités dans ce banc, pas une mesure de consommation électrique |
+| LeftToSolve A269304 | Énoncé et formulation Lean récupérés par le lecteur de cache MCP ; patrimoine local, fusions exacte et asynchrone et composition affine mobilisés par IRIS52 52.9 | 6/6 sous-résultats, 5 moteurs, 439 ms, Qwen inactif dans un rapport de la nuit ; lecture du cache et traitement métier démontrés, pas nouvelle certification Lean de cette conjecture |
+| Accès externe le 28 décembre au matin | Réponses effectives de GitHub CLI et de l'API statistique LeftToSolve depuis le PC (63 917 entrées et 131 agents au moment de la requête) | Accès réseau constaté séparément ; le lecteur historique de l'orchestrateur ne démontre pas à lui seul une collecte dynamique automatique ou une contribution acceptée |
+
+Sur A269304, les calculs historiques rapportent une fusion de deux trajectoires testées (départs 1000 et 1003, terme commun 1225) et 13 transitions affines concordantes ; un registre local signale également une famille de collisions vérifiée sur 816 instances. Le succès de la lecture de l'énoncé et de son traitement ne signifie pas que l'énoncé Lean fourni par LeftToSolve a été démontré.
+
+Ces résultats distinguent **validation formelle bornée, réutilisation de preuves, vérification numérique et raccordement opérationnel**. Ils ne sont pas de simples propositions de conception. Les sorties historiques des 27–28 décembre ont été inspectées ; les fichiers Lean sources et les objets compilés doivent encore être rejoués pour effectuer une nouvelle certification indépendante. Aucune publication ou acceptation externe ni résolution de Collatz, A269304 ou P contre NP n'est revendiquée.
+
+**English summary:** original December 27–28, 2026 local outputs inspected on January 2 document agreement between parity words and affine classes at depth 16 (2,114 each), four valid compiled Lean 4.37.1 certificates reused at depth 8, and a working cached LeftToSolve A269304 workflow (6/6 sub-results, five engines, 439 ms, no Qwen). Direct GitHub and LeftToSolve API access was separately verified on December 28 in the user's terminal. These achievements are bounded; they are not new independent re-certifications or a general solution of the open problems.
+
+Sources : sorties techniques originales de la nuit du 27 au 28 décembre (rapports Collatz / IRIS52 et coopération A269304) et trace terminal du 28 décembre à 09 h 53, heure belge ; archives privées consultées, non redistribuées. Voir [chronologie](origins-and-local-ai.fr.md) et [méthode](methodology.md).
+
 ## Validation future
 Publier les protocoles reproductibles après contrôle des droits et des dépendances. Comparer les coûts de bout en bout, y compris le routage, la mémoire et les contrôles. Les économies d'appels ne sont pas des économies électriques mesurées.
 
