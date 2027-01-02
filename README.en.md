@@ -73,6 +73,8 @@ Reported historical milestones include MERA V2 adaptive selection, 51C67 (72/72 
 
 These are historical, bounded results, not newly replicated benchmarks or claims of general mathematical breakthroughs. / Ces résultats historiques sont bornés à leurs protocoles ; ils ne constituent ni un nouveau rejeu ni une revendication de résolution des grands problèmes ouverts.
 
+**December 27–28, 2026 milestone:** original local reports document four valid compiled Lean certificates reused for depth-8 Collatz classes, agreement of 2,114 classes at depth 16, and a cached LeftToSolve A269304 workflow with 6/6 sub-results and five engines without Qwen. Direct GitHub and LeftToSolve API access was observed separately on December 28. [Documented evidence and scope](research/evidence.md#nuit-du-27-au-28-décembre-2026--certificats-lean-et-lefttosolve).
+
 ## English
 
 I develop experimental systems at the intersection of artificial intelligence, mathematics and algorithmic reasoning. My research explores how local computational engines, symbolic methods and structured knowledge can cooperate while reducing unnecessary reliance on language models.
