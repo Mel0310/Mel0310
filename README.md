@@ -110,6 +110,14 @@ L'intérêt n'est pas la difficulté du calcul : c'est l'interprétation de la d
 
 [Fondements philosophiques](research/philosophy.md) · [Méthodologie](research/methodology.md)
 
+## Si c'était vrai ? Si c'était faux ?
+
+**La confrontation rétrograde et la recherche secondaire** constituent une démarche centrale : chercher pourquoi une hypothèse pourrait être vraie, puis pourquoi elle pourrait être fausse, et comparer les pistes révélées dans les deux branches. Si elles convergent vers une question commune, l'explorer indépendamment du verdict initial.
+
+Cette méthode a été appliquée lors des échanges des 20–21 décembre 2026 sur P contre NP : les deux branches ont soulevé des questions communes sur la mutualisation des contraintes, la décomposition et la compression structurelle exacte. Ces travaux ont ensuite orienté la conception de moteurs d'IA locale. Ils ne constituent pas une résolution de P contre NP.
+
+[Comprendre le protocole et le schéma de recherche secondaire](research/methodology.md#confrontation-rétrograde-et-recherche-secondaire) · [Retrouver le jalon historique des 20–21 décembre](research/origins-and-local-ai.fr.md)
+
 ## Quelques résultats historiques
 
 | Expérience | Ce qui a été rapporté | Ce que cela ne démontre pas |
