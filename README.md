@@ -20,6 +20,22 @@ Je développe des systèmes expérimentaux qui font coopérer des outils spécia
 
 [Comprendre le projet sans connaissances techniques](research/decouvrir.fr.md) · [Glossaire](research/glossaire.fr.md) · [Documentation scientifique](research/README.md)
 
+## Les personnes derrière l'aventure
+
+### Bastien Blocteur — Ami et collaborateur historique
+
+Je tiens à remercier Bastien pour son accompagnement, son soutien humain et sa participation aux premières réflexions et initiatives entrepreneuriales depuis 2025. Son aide dépasse le cadre des recherches et mérite d'être reconnue.
+
+### Carlos Chapman — Inspiration conceptuelle et soutien
+
+Je remercie Carlos pour son accompagnement, son intérêt continu pour mes travaux et pour m'avoir donné l'idée d'intégrer le multiperspectivisme à ma démarche. Cette inspiration est devenue l'un des fondements méthodologiques d'IRIS1414 : confronter plusieurs perspectives, rechercher les contradictions et dépasser les limites d'une interprétation unique.
+
+Même si je poursuis aujourd'hui mes recherches de manière indépendante, cette aventure s'est aussi construite grâce aux échanges, aux idées et au soutien de ces personnes. **Merci à tous les deux.**
+
+— Melvin Michiels
+
+[Histoire et attribution](research/history.md#attribution) · [Fondements philosophiques](research/philosophy.md)
+
 ## IRIS1414 dans l'histoire de l'intelligence artificielle
 
 De la maintenance de la vérité (1979) aux architectures cognitives, au métaraisonnement, aux solveurs adaptatifs et aux systèmes neuro-symboliques, de nombreux travaux ont étudié des mécanismes proches de ceux explorés par IRIS1414.
