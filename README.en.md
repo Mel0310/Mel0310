@@ -38,6 +38,14 @@ From truth maintenance (1979) and cognitive architectures to metareasoning, adap
 
 The comparative literature note does not claim direct historical influence, scientific priority or general superiority. It identifies concrete experiments to test the proposed differences.
 
+## If it were true? If it were false? / Si c'était vrai ? Si c'était faux ?
+
+IRIS1414 studies **retrograde confrontation and secondary investigation**: examine why a hypothesis might be true and why it might be false, then identify research questions shared by both branches. Investigate these questions independently of the initial verdict. A shared research direction is not proof; branch-specific findings must also be retained.
+
+The December 20–21, 2026 P versus NP discussions led to common questions about constraint decomposition, exact structural compression and local-to-global validity. These questions subsequently informed proposed local AI mechanisms. P versus NP remains unresolved.
+
+[Full method and diagram / Méthode et schéma détaillés](research/methodology.md#confrontation-rétrograde-et-recherche-secondaire) · [English historical chronology](research/origins-and-local-ai.md) · [Chronologie française](research/origins-and-local-ai.fr.md)
+
 ## Bounded cognitive autonomy / Autonomie cognitive bornée
 
 IRIS1414 investigates more than local answers without a language model: **execution autonomy, adaptive method selection and bounded research autonomy**. The intended decision loop selects useful engines, recognizes limitations, composes existing methods when appropriate, verifies outputs, and resumes recorded open investigations under explicit budgets and stop conditions.
