@@ -14,7 +14,7 @@
 | LeftToSolve | Corpus externe et confrontation scientifique |
 
 ## Statut
-L'archive R62 contient notamment des modules d'orchestration, de coordination, de représentation, de recherche et de continuité. La présence d'un module ne démontre pas son activation ni son intégration complète. Le routage sémantique était désactivé dans la configuration R62 examinée. Les mécanismes de recherche externe nécessitent une validation de bout en bout.
+L'archive R62 contient notamment des modules d'orchestration, de coordination, de représentation, de recherche et de continuité. La présence d'un module ne démontre pas son activation ni son intégration complète. Le routage sémantique était désactivé dans la configuration R62 examinée. La chaîne historique A269304 (27–28 décembre) a mobilisé le lecteur de cache MCP LeftToSolve, le patrimoine et les moteurs locaux ; l'accès réseau direct à GitHub et à l'API LeftToSolve a été constaté séparément le 28 au matin. La collecte dynamique automatique de l'orchestrateur et la validation de bout en bout de la version actuelle restent à tester. Les quatre certificats Lean valables réutilisés pour des classes Collatz et le banc FAE sont des acquis bornés, pas de simples fonctions projetées. [Rapports et limites](evidence.md#nuit-du-27-au-28-décembre-2026--certificats-lean-et-lefttosolve).
 
 Objectif : privilégier les moteurs locaux et réserver les modèles de langage à des fonctions auxiliaires lorsque cela est approprié. Cet objectif n'est pas une garantie d'autonomie générale.
 
